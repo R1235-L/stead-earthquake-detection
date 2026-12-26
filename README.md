@@ -12,6 +12,47 @@ Given a 60-second, three-component seismic recording, the selected model gives:
 The model **detects** earthquakes that are already in a recording; it does not predict future earthquakes.
 A Flask web tool (`app/`) runs it on any recording file.
 
+## The web tool
+
+Give it a recording (a STEAD or INSTANCE name, or a MiniSEED, SAC or CSV file of at least 60 s on three
+components). A 60-second window slides every second over the recording and the model answers for each.
+
+![Input page of the web tool](docs/images/app_input.png)
+
+*Input page: the name of a recording, or a file.*
+
+![Result for a real earthquake recorded in Cyprus](docs/images/app_result_earthquake.png)
+
+*A real M4.2 earthquake recorded by station AKMS of the Cyprus Geological Survey (15 March 2023), never used in
+training: probability 1.0000, the remark, and the P and S arrival times picked by the model, next to the analyst
+times given in the file.*
+
+![Signal and model response](docs/images/app_chart_earthquake.png)
+
+*The same recording: the signal (vertical component) above, the model's response below, with the P (red) and
+S (blue) probability curves and the picked arrivals.*
+
+![Result for a noise window](docs/images/app_result_noise.png)
+
+*A noise window from the same station: probability 0.0001, "Low probability of earthquake occurrence".*
+
+## How it works
+
+![From the data to the web tool](docs/images/pipeline.png)
+
+*The work, from the raw data to the web tool.*
+
+![Model input](docs/images/input_example.png)
+
+*The input: 60 s on three components (E, N, Z) at 100 Hz. Left, an earthquake (label 1) with its analyst P and S
+arrivals; right, noise (label 0).*
+
+![Architecture of the selected model](docs/images/architecture.png)
+
+*The selected model (`src/phase.py`): a convolutional encoder reduces the 6,000 samples to 93 steps, a bidirectional
+LSTM with attention gives the earthquake probability, and a decoder with skip connections (as in PhaseNet) gives,
+at every sample, the probability of a P arrival, an S arrival or nothing.*
+
 ## Results
 
 Three models were trained on the same split of STEAD (Mousavi et al., 2019): a Random Forest on 45 hand-made
@@ -29,6 +70,15 @@ real stations. On the STEAD test set it picks the P wave with an F1 of 0.982 (me
 S wave with an F1 of 0.961 (0.073 s). Known limit: far from the source (50-150 km), about 15% of S picks are off by
 2 s or more.
 
+![Errors on the STEAD test set](docs/images/choice_stead.png)
+
+![False alarms when only the edges change](docs/images/choice_edges.png)
+
+![Earthquakes found on real stations](docs/images/choice_real.png)
+
+*Why the CNN-BiLSTM was selected: on STEAD the 1D CNN makes fewer errors (top), but it relies on the tapered
+edges of STEAD recordings (middle), and on real stations the CNN-BiLSTM finds the most earthquakes (bottom).*
+
 ## Repository structure
 
 | Folder | Content |
@@ -38,7 +88,7 @@ S wave with an F1 of 0.961 (0.073 s). Known limit: far from the source (50-150 k
 | `app/` | Web tool (Flask): give it a recording, it returns the probability, the remark and the P and S times (see `app/README.md`) |
 | `models/` | Trained PyTorch weights; the web tool uses `cnn_bilstm_phase_regional.pt` |
 | `results/` | Figures and metrics (CSV, JSON) of every model and test |
-| `docs/` | Dataset overview and input/output workbooks, note on the S-wave limits |
+| `docs/` | Dataset overview and input/output workbooks, note on the S-wave limits, README images (`docs/images/`) |
 | `kaggle/` | Script that packs the code for a Kaggle upload |
 
 Where the inputs enter the models and the outputs come out: `src/data.py` (`read_waveform`, `preprocess`),
