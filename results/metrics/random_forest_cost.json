@@ -1,0 +1,7 @@
+{
+  "model_file_mb": 51.8,
+  "inference_ms_per_trace": 2.962,
+  "train_seconds_total": 917.8000000000002,
+  "n_trees": 300,
+  "n_features": 45
+}

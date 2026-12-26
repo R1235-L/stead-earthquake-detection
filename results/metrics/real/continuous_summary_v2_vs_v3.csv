@@ -1,0 +1,3 @@
+model,events detected,events,median latency after P (s),unexplained triggers,hours monitored,false alarms per hour
+"Model 3 v2: CNN + BiLSTM, realistic shifts",18,20,6.464084029197693,17,26.234722222222224,0.6479961882577161
+Model 3 v3: CNN + BiLSTM + P/S picking,18,20,7.571046590805054,18,26.234722222222224,0.6861136110964052

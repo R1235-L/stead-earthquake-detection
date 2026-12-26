@@ -1,0 +1,13 @@
+model,test,missed earthquakes,false alarms
+Model 1: Random Forest,original traces,60,64
+Model 2: CNN 1D,original traces,6,3
+Model 3 v3 (before regional fine-tuning),original traces,4,13
+Model 3 v3 regional (selected),original traces,3,12
+Model 1: Random Forest,same 3 s taper on all traces,57,201
+Model 2: CNN 1D,same 3 s taper on all traces,7,345
+Model 3 v3 (before regional fine-tuning),same 3 s taper on all traces,2,16
+Model 3 v3 regional (selected),same 3 s taper on all traces,2,27
+Model 1: Random Forest,first and last 1 s set to zero,63,136
+Model 2: CNN 1D,first and last 1 s set to zero,62,9
+Model 3 v3 (before regional fine-tuning),first and last 1 s set to zero,2,19
+Model 3 v3 regional (selected),first and last 1 s set to zero,2,26

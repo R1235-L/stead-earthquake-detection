@@ -1,0 +1,146 @@
+rule,set,distance,S analyst,S within 0.5 s,S within 1 s,S off by 2 s or more,S missing,S median signed error (s)
+most votes (engine now),all sets,all,1355,0.506,0.698,0.103,0.03,0.253
+most votes (engine now),all sets,< 50 km,550,0.604,0.775,0.087,0.025,0.148
+most votes (engine now),all sets,50-100 km,572,0.467,0.678,0.103,0.023,0.368
+most votes (engine now),all sets,100-150 km,190,0.379,0.579,0.132,0.068,0.449
+most votes (engine now),all sets,>= 150 km,43,0.326,0.512,0.163,0.023,0.661
+most votes (engine now),Cyprus train,all,1164,0.508,0.702,0.099,0.028,0.263
+most votes (engine now),Cyprus train,< 50 km,482,0.608,0.768,0.085,0.027,0.143
+most votes (engine now),Cyprus train,50-100 km,483,0.464,0.689,0.101,0.019,0.38
+most votes (engine now),Cyprus train,100-150 km,164,0.378,0.579,0.128,0.061,0.457
+most votes (engine now),Cyprus train,>= 150 km,35,0.343,0.543,0.114,0.029,0.604
+most votes (engine now),Cyprus val,all,191,0.492,0.675,0.126,0.042,0.23
+most votes (engine now),Cyprus val,< 50 km,68,0.574,0.824,0.103,0.015,0.169
+most votes (engine now),Cyprus val,50-100 km,89,0.483,0.618,0.112,0.045,0.24
+most votes (engine now),Cyprus val,100-150 km,26,0.385,0.577,0.154,0.115,0.306
+most votes (engine now),Cyprus val,>= 150 km,8,0.25,0.375,0.375,0.0,1.515
+earliest with >= 0 x best votes,all sets,all,1355,0.501,0.699,0.11,0.03,0.161
+earliest with >= 0 x best votes,all sets,< 50 km,550,0.585,0.764,0.089,0.025,0.095
+earliest with >= 0 x best votes,all sets,50-100 km,572,0.47,0.691,0.11,0.023,0.239
+earliest with >= 0 x best votes,all sets,100-150 km,190,0.389,0.579,0.153,0.068,0.24
+earliest with >= 0 x best votes,all sets,>= 150 km,43,0.326,0.512,0.186,0.023,0.532
+earliest with >= 0 x best votes,Cyprus train,all,1164,0.505,0.704,0.105,0.028,0.16
+earliest with >= 0 x best votes,Cyprus train,< 50 km,482,0.589,0.759,0.085,0.027,0.096
+earliest with >= 0 x best votes,Cyprus train,50-100 km,483,0.47,0.702,0.108,0.019,0.247
+earliest with >= 0 x best votes,Cyprus train,100-150 km,164,0.402,0.591,0.146,0.061,0.241
+earliest with >= 0 x best votes,Cyprus train,>= 150 km,35,0.314,0.514,0.143,0.029,0.604
+earliest with >= 0 x best votes,Cyprus val,all,191,0.476,0.665,0.141,0.042,0.167
+earliest with >= 0 x best votes,Cyprus val,< 50 km,68,0.559,0.794,0.118,0.015,0.091
+earliest with >= 0 x best votes,Cyprus val,50-100 km,89,0.472,0.629,0.124,0.045,0.194
+earliest with >= 0 x best votes,Cyprus val,100-150 km,26,0.308,0.5,0.192,0.115,0.22
+earliest with >= 0 x best votes,Cyprus val,>= 150 km,8,0.375,0.5,0.375,0.0,0.411
+earliest with >= 0.25 x best votes,all sets,all,1355,0.501,0.699,0.11,0.03,0.161
+earliest with >= 0.25 x best votes,all sets,< 50 km,550,0.585,0.764,0.089,0.025,0.095
+earliest with >= 0.25 x best votes,all sets,50-100 km,572,0.47,0.691,0.11,0.023,0.239
+earliest with >= 0.25 x best votes,all sets,100-150 km,190,0.389,0.579,0.153,0.068,0.24
+earliest with >= 0.25 x best votes,all sets,>= 150 km,43,0.326,0.512,0.186,0.023,0.532
+earliest with >= 0.25 x best votes,Cyprus train,all,1164,0.505,0.704,0.105,0.028,0.16
+earliest with >= 0.25 x best votes,Cyprus train,< 50 km,482,0.589,0.759,0.085,0.027,0.096
+earliest with >= 0.25 x best votes,Cyprus train,50-100 km,483,0.47,0.702,0.108,0.019,0.247
+earliest with >= 0.25 x best votes,Cyprus train,100-150 km,164,0.402,0.591,0.146,0.061,0.241
+earliest with >= 0.25 x best votes,Cyprus train,>= 150 km,35,0.314,0.514,0.143,0.029,0.604
+earliest with >= 0.25 x best votes,Cyprus val,all,191,0.476,0.665,0.141,0.042,0.167
+earliest with >= 0.25 x best votes,Cyprus val,< 50 km,68,0.559,0.794,0.118,0.015,0.091
+earliest with >= 0.25 x best votes,Cyprus val,50-100 km,89,0.472,0.629,0.124,0.045,0.194
+earliest with >= 0.25 x best votes,Cyprus val,100-150 km,26,0.308,0.5,0.192,0.115,0.22
+earliest with >= 0.25 x best votes,Cyprus val,>= 150 km,8,0.375,0.5,0.375,0.0,0.411
+earliest with >= 0.5 x best votes,all sets,all,1355,0.508,0.706,0.101,0.03,0.185
+earliest with >= 0.5 x best votes,all sets,< 50 km,550,0.584,0.76,0.085,0.025,0.103
+earliest with >= 0.5 x best votes,all sets,50-100 km,572,0.484,0.699,0.1,0.023,0.28
+earliest with >= 0.5 x best votes,all sets,100-150 km,190,0.4,0.611,0.132,0.068,0.306
+earliest with >= 0.5 x best votes,all sets,>= 150 km,43,0.326,0.512,0.186,0.023,0.604
+earliest with >= 0.5 x best votes,Cyprus train,all,1164,0.509,0.708,0.097,0.028,0.185
+earliest with >= 0.5 x best votes,Cyprus train,< 50 km,482,0.587,0.753,0.083,0.027,0.103
+earliest with >= 0.5 x best votes,Cyprus train,50-100 km,483,0.482,0.708,0.097,0.019,0.293
+earliest with >= 0.5 x best votes,Cyprus train,100-150 km,164,0.402,0.616,0.128,0.061,0.304
+earliest with >= 0.5 x best votes,Cyprus train,>= 150 km,35,0.314,0.514,0.143,0.029,0.604
+earliest with >= 0.5 x best votes,Cyprus val,all,191,0.497,0.691,0.126,0.042,0.193
+earliest with >= 0.5 x best votes,Cyprus val,< 50 km,68,0.559,0.809,0.103,0.015,0.124
+earliest with >= 0.5 x best votes,Cyprus val,50-100 km,89,0.494,0.652,0.112,0.045,0.23
+earliest with >= 0.5 x best votes,Cyprus val,100-150 km,26,0.385,0.577,0.154,0.115,0.306
+earliest with >= 0.5 x best votes,Cyprus val,>= 150 km,8,0.375,0.5,0.375,0.0,0.975
+earliest with >= 0.75 x best votes,all sets,all,1355,0.514,0.708,0.097,0.03,0.205
+earliest with >= 0.75 x best votes,all sets,< 50 km,550,0.596,0.771,0.082,0.025,0.122
+earliest with >= 0.75 x best votes,all sets,50-100 km,572,0.488,0.696,0.098,0.023,0.3
+earliest with >= 0.75 x best votes,all sets,100-150 km,190,0.395,0.605,0.121,0.068,0.316
+earliest with >= 0.75 x best votes,all sets,>= 150 km,43,0.326,0.512,0.163,0.023,0.661
+earliest with >= 0.75 x best votes,Cyprus train,all,1164,0.515,0.711,0.092,0.028,0.206
+earliest with >= 0.75 x best votes,Cyprus train,< 50 km,482,0.6,0.763,0.079,0.027,0.119
+earliest with >= 0.75 x best votes,Cyprus train,50-100 km,483,0.484,0.706,0.095,0.019,0.319
+earliest with >= 0.75 x best votes,Cyprus train,100-150 km,164,0.396,0.61,0.116,0.061,0.325
+earliest with >= 0.75 x best votes,Cyprus train,>= 150 km,35,0.343,0.543,0.114,0.029,0.604
+earliest with >= 0.75 x best votes,Cyprus val,all,191,0.503,0.686,0.126,0.042,0.194
+earliest with >= 0.75 x best votes,Cyprus val,< 50 km,68,0.574,0.824,0.103,0.015,0.129
+earliest with >= 0.75 x best votes,Cyprus val,50-100 km,89,0.506,0.64,0.112,0.045,0.23
+earliest with >= 0.75 x best votes,Cyprus val,100-150 km,26,0.385,0.577,0.154,0.115,0.306
+earliest with >= 0.75 x best votes,Cyprus val,>= 150 km,8,0.25,0.375,0.375,0.0,1.515
+earliest with height >= 0.3,all sets,all,1355,0.498,0.694,0.105,0.03,0.23
+earliest with height >= 0.3,all sets,< 50 km,550,0.589,0.765,0.089,0.025,0.128
+earliest with height >= 0.3,all sets,50-100 km,572,0.465,0.682,0.103,0.023,0.336
+earliest with height >= 0.3,all sets,100-150 km,190,0.374,0.568,0.142,0.068,0.329
+earliest with height >= 0.3,all sets,>= 150 km,43,0.326,0.512,0.163,0.023,0.661
+earliest with height >= 0.3,Cyprus train,all,1164,0.5,0.698,0.1,0.028,0.229
+earliest with height >= 0.3,Cyprus train,< 50 km,482,0.593,0.759,0.085,0.027,0.126
+earliest with height >= 0.3,Cyprus train,50-100 km,483,0.462,0.694,0.099,0.019,0.37
+earliest with height >= 0.3,Cyprus train,100-150 km,164,0.372,0.567,0.14,0.061,0.358
+earliest with height >= 0.3,Cyprus train,>= 150 km,35,0.343,0.543,0.114,0.029,0.604
+earliest with height >= 0.3,Cyprus val,all,191,0.487,0.67,0.136,0.042,0.23
+earliest with height >= 0.3,Cyprus val,< 50 km,68,0.559,0.809,0.118,0.015,0.167
+earliest with height >= 0.3,Cyprus val,50-100 km,89,0.483,0.618,0.124,0.045,0.239
+earliest with height >= 0.3,Cyprus val,100-150 km,26,0.385,0.577,0.154,0.115,0.306
+earliest with height >= 0.3,Cyprus val,>= 150 km,8,0.25,0.375,0.375,0.0,1.515
+earliest with height >= 0.5,all sets,all,1355,0.504,0.697,0.102,0.03,0.261
+earliest with height >= 0.5,all sets,< 50 km,550,0.6,0.771,0.089,0.025,0.146
+earliest with height >= 0.5,all sets,50-100 km,572,0.465,0.678,0.101,0.023,0.37
+earliest with height >= 0.5,all sets,100-150 km,190,0.384,0.584,0.126,0.068,0.45
+earliest with height >= 0.5,all sets,>= 150 km,43,0.326,0.512,0.163,0.023,0.661
+earliest with height >= 0.5,Cyprus train,all,1164,0.506,0.701,0.098,0.028,0.267
+earliest with height >= 0.5,Cyprus train,< 50 km,482,0.604,0.763,0.087,0.027,0.143
+earliest with height >= 0.5,Cyprus train,50-100 km,483,0.462,0.689,0.099,0.019,0.383
+earliest with height >= 0.5,Cyprus train,100-150 km,164,0.384,0.585,0.122,0.061,0.462
+earliest with height >= 0.5,Cyprus train,>= 150 km,35,0.343,0.543,0.114,0.029,0.604
+earliest with height >= 0.5,Cyprus val,all,191,0.492,0.675,0.126,0.042,0.23
+earliest with height >= 0.5,Cyprus val,< 50 km,68,0.574,0.824,0.103,0.015,0.169
+earliest with height >= 0.5,Cyprus val,50-100 km,89,0.483,0.618,0.112,0.045,0.24
+earliest with height >= 0.5,Cyprus val,100-150 km,26,0.385,0.577,0.154,0.115,0.306
+earliest with height >= 0.5,Cyprus val,>= 150 km,8,0.25,0.375,0.375,0.0,1.515
+highest peak,all sets,all,1355,0.505,0.698,0.104,0.03,0.261
+highest peak,all sets,< 50 km,550,0.596,0.769,0.085,0.025,0.14
+highest peak,all sets,50-100 km,572,0.469,0.682,0.105,0.023,0.376
+highest peak,all sets,100-150 km,190,0.389,0.584,0.137,0.068,0.449
+highest peak,all sets,>= 150 km,43,0.326,0.512,0.186,0.023,0.661
+highest peak,Cyprus train,all,1164,0.507,0.702,0.101,0.028,0.265
+highest peak,Cyprus train,< 50 km,482,0.6,0.761,0.083,0.027,0.134
+highest peak,Cyprus train,50-100 km,483,0.466,0.694,0.104,0.019,0.387
+highest peak,Cyprus train,100-150 km,164,0.39,0.585,0.134,0.061,0.455
+highest peak,Cyprus train,>= 150 km,35,0.343,0.543,0.143,0.029,0.604
+highest peak,Cyprus val,all,191,0.492,0.675,0.126,0.042,0.24
+highest peak,Cyprus val,< 50 km,68,0.574,0.824,0.103,0.015,0.169
+highest peak,Cyprus val,50-100 km,89,0.483,0.618,0.112,0.045,0.265
+highest peak,Cyprus val,100-150 km,26,0.385,0.577,0.154,0.115,0.306
+highest peak,Cyprus val,>= 150 km,8,0.25,0.375,0.375,0.0,1.515
+votes x height,all sets,all,1355,0.506,0.7,0.1,0.03,0.264
+votes x height,all sets,< 50 km,550,0.598,0.771,0.087,0.025,0.143
+votes x height,all sets,50-100 km,572,0.472,0.684,0.098,0.023,0.379
+votes x height,all sets,100-150 km,190,0.384,0.584,0.126,0.068,0.45
+votes x height,all sets,>= 150 km,43,0.326,0.512,0.163,0.023,0.661
+votes x height,Cyprus train,all,1164,0.509,0.704,0.095,0.028,0.268
+votes x height,Cyprus train,< 50 km,482,0.602,0.763,0.085,0.027,0.14
+votes x height,Cyprus train,50-100 km,483,0.47,0.696,0.095,0.019,0.389
+votes x height,Cyprus train,100-150 km,164,0.384,0.585,0.122,0.061,0.462
+votes x height,Cyprus train,>= 150 km,35,0.343,0.543,0.114,0.029,0.604
+votes x height,Cyprus val,all,191,0.492,0.675,0.126,0.042,0.24
+votes x height,Cyprus val,< 50 km,68,0.574,0.824,0.103,0.015,0.169
+votes x height,Cyprus val,50-100 km,89,0.483,0.618,0.112,0.045,0.265
+votes x height,Cyprus val,100-150 km,26,0.385,0.577,0.154,0.115,0.306
+votes x height,Cyprus val,>= 150 km,8,0.25,0.375,0.375,0.0,1.515
+ceiling: best passing cluster,all sets,all,1355,0.563,0.759,0.074,0.03,0.23
+ceiling: best passing cluster,all sets,< 50 km,550,0.649,0.827,0.055,0.025,0.14
+ceiling: best passing cluster,all sets,50-100 km,572,0.531,0.747,0.075,0.023,0.319
+ceiling: best passing cluster,all sets,100-150 km,190,0.458,0.653,0.105,0.068,0.329
+ceiling: best passing cluster,all sets,>= 150 km,43,0.349,0.535,0.163,0.023,0.532
+"ceiling: best cluster, weak ones too",all sets,all,1355,0.658,0.848,0.049,0.004,0.19
+"ceiling: best cluster, weak ones too",all sets,< 50 km,550,0.716,0.893,0.033,0.0,0.14
+"ceiling: best cluster, weak ones too",all sets,50-100 km,572,0.636,0.841,0.044,0.005,0.237
+"ceiling: best cluster, weak ones too",all sets,100-150 km,190,0.589,0.774,0.084,0.016,0.266
+"ceiling: best cluster, weak ones too",all sets,>= 150 km,43,0.488,0.698,0.163,0.0,0.402

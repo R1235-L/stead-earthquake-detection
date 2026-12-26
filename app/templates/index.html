@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Earthquake Monitor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('plotly_js') }}"></script>
+  <script>
+    function drawChart(id, fig) {
+      // no zoom with the mouse wheel: scrolling the page over a chart used to zoom it by accident
+      Plotly.newPlot(id, fig.data, fig.layout, {responsive: true, displaylogo: false, scrollZoom: false});
+    }
+  </script>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>Earthquake Monitor</h1>
+    <p class="subtitle">Give the model a seismic recording from anywhere: it finds the earthquakes and picks their P and S arrivals.</p>
+    <div class="badges">
+      <span class="badge">Model: <strong>{{ model_name }}</strong></span>
+      <span class="badge">Decision threshold: <strong>{{ threshold }}</strong></span>
+      <span class="badge">Experimental tool, not an official earthquake service</span>
+    </div>
+  </header>
+
+  {% if error %}<div class="error">{{ error }}</div>{% endif %}
+
+  <section class="card shown">
+    <h2>Seismic recording</h2>
+    <p class="help">Give the model a recording with three components (East, North, vertical), at least 60 s long: a STEAD or
+       INSTANCE recording by its name, or a file from any source (another dataset, a laboratory, a colleague). A 60 s window slides
+       every second over the recording and the model answers for each. Fill in one of the two, then click Analyse.</p>
+    <form method="post" action="/analyse" enctype="multipart/form-data" class="inputs">
+      <div class="way">
+        <h3>The name of a recording (STEAD, or INSTANCE from Italy)</h3>
+        <p class="hint">STEAD: copy a name from the trace_name column of test.csv, merge.csv or HDFView (e.g. BBGB.NC_20150413154804_EV).
+           Data from elsewhere: copy a name from data/INSTANCE/instance_list.csv (e.g. 11030611.IV.OFFI..HH).
+           The signal and its true label are read from the dataset files on this PC.</p>
+        <input name="name" value="{{ form.name }}" class="wide" placeholder="BBGB.NC_20150413154804_EV" spellcheck="false">
+      </div>
+      <div class="way">
+        <h3>Or a file</h3>
+        <p class="hint"><strong>MiniSEED</strong>, <strong>SAC</strong> or any other format ObsPy reads, or a <strong>CSV</strong> with
+           columns E, N, Z (the files written by <code>python -m src.export_trace</code> work as they are).</p>
+        <input type="file" name="file" class="wide" accept=".mseed,.miniseed,.ms,.sac,.csv,.txt,.gse,.gse2">
+      </div>
+      <button>Analyse</button>
+    </form>
+    <p class="hint">A 60 s recording takes a few seconds; one hour about a minute. Files up to 200 MB. The true label is shown next to
+       the model's answer for a STEAD or INSTANCE name, and for a CSV that carries it ("# trace_category:" and "# p_arrival_sample:" lines).</p>
+
+    {% for r in results or [] %}
+    {% set i = loop.index %}
+    <div class="result">
+      <h2>{{ r.label }}</h2>
+      {% if r.note %}<div class="warn">{{ r.note }}</div>{% endif %}
+      {% if r.truth %}<div class="truth">True label {{ r.truth.where }}: <strong>{{ r.truth.category }}</strong>{% if r.truth.p %} · P at
+        <strong>{{ r.truth.p }}</strong>{% endif %}{% if r.truth.s %} · S at <strong>{{ r.truth.s }}</strong>{% endif %}
+        · the model's answer is below: compare the verdict and the P and S times.
+        {% if r.truth.role %}<br>Role in the project: {{ r.truth.role }}.{% endif %}</div>{% endif %}
+      <div class="verdict {{ r.verdict }}">
+        <div class="prob">{{ '%.4f'|format(r.probability) }}</div>
+        <div class="verdict-text">
+          <div class="pred">{% if r.verdict == 'quake' %}{{ r.events|length }} earthquake{{ 's' if r.events|length != 1 }} detected{% elif r.verdict == 'maybe' %}Possible earthquake signal, no arrival timed{% else %}No earthquake detected{% endif %}</div>
+          <div class="remark">{{ r.remark }}</div>
+          <div class="by">Highest probability over the recording · {{ model_name }}</div>
+        </div>
+      </div>
+      {% if r.clipped %}<div class="warn"><strong>Station saturated:</strong> the recording is clipped (the digitiser reached its
+        limit and the signal is stuck at one value) for {{ r.clipped.seconds }} s in total, from {{ r.clipped.first }} UTC (components
+        {{ r.clipped.components }}). This happens close to a strong earthquake. The P usually arrives before the saturation and stays
+        reliable; arrival times inside clipped parts, especially S, are not (the model never learnt clipped signals).</div>{% endif %}
+      {% if r.low_rate %}<div class="warn">The data are sampled at {{ r.low_rate }} and were resampled to 100 Hz: frequencies above
+        {{ (r.low_rate[:-3]|float / 2)|round(0)|int }} Hz are missing, while the model was trained on 100 Hz data. Results are less reliable
+        (more uncertain signals and false alarms).</div>{% endif %}
+
+      <div class="tiles">
+        <div class="tile"><div class="k">File</div><div class="v">{{ r.file }}</div></div>
+        <div class="tile"><div class="k">Start (UTC)</div><div class="v">{{ r.start }}</div></div>
+        <div class="tile"><div class="k">Duration</div><div class="v">{{ r.duration }}</div></div>
+        <div class="tile"><div class="k">Channels</div><div class="v">{{ r.channels }}</div></div>
+        <div class="tile"><div class="k">Sampling rate</div><div class="v">{{ r.rate }}</div></div>
+        <div class="tile"><div class="k">60 s windows analysed</div><div class="v">{{ r.windows }} (every {{ r.step }} s)</div></div>
+      </div>
+
+      <h3>Earthquakes found</h3>
+      <p class="hint">P and S are the arrival times picked by the model. Distance is a rough estimate from S - P (8 km per
+         second); S is given only when enough windows agree on it.
+         <a download="{{ r.csv_name }}" href="data:text/csv;base64,{{ r.csv }}">Download the list (CSV)</a></p>
+      <div class="tablewrap"><table>
+        <tr><th>#</th><th>P arrival (UTC)</th><th>S arrival</th><th>S - P</th><th>Distance (approx.)</th><th>Probability</th><th>Windows agreeing on P</th><th>Remark</th></tr>
+        {% for e in r.events %}
+        <tr><td>{{ e.n }}</td>
+            <td>{{ e.p_time }}</td><td>{{ e.s_time }}{% if e.clipped %}<br><span class="scheck late" title="The station is saturated (clipped) around this arrival: the S time is unreliable.">&#9888; clipped: S unreliable</span>{% endif %}</td>
+            <td>{% if e.s_minus_p is not none %}{{ '%.2f'|format(e.s_minus_p) }} s{% else %}-{% endif %}</td>
+            <td>{% if e.distance is not none %}~{{ '%.0f'|format(e.distance) }} km{% else %}-{% endif %}</td>
+            <td>{{ '%.4f'|format(e.probability) }}</td><td>{{ e.votes }}</td><td>{{ e.remark }}</td></tr>
+        {% else %}
+        <tr><td colspan="8">No earthquake: low probability of earthquake occurrence during the whole recording.</td></tr>
+        {% endfor %}
+      </table></div>
+
+      {% if r.untimed %}
+      <h3>Uncertain signals: high probability but no P arrival timed</h3>
+      <p class="hint">The probability went above the threshold, but no P arrival was picked consistently by the windows. This can be an
+         earthquake too distant for the model to time its waves (it was trained mostly on earthquakes within 300 km), or noise.
+         Check the signal on the chart.</p>
+      <div class="tablewrap"><table>
+        <tr><th>From (UTC)</th><th>To</th><th>Highest probability</th><th>Windows above the threshold</th></tr>
+        {% for u in r.untimed %}<tr><td>{{ u.start }}</td><td>{{ u.end }}</td><td>{{ '%.4f'|format(u.probability) }}</td><td>{{ u.windows }}</td></tr>{% endfor %}
+      </table></div>
+      {% endif %}
+
+      <h3>Interactive chart</h3>
+      <p class="hint">Top: the signal (vertical component, band-pass 1-45 Hz) with the detected P (red) and S (blue). The red and blue
+         curves are, for every instant, the model's probability that the P or the S wave arrives then (average of the 60 s windows that
+         contain that instant): they rise and fall back under each wave, and their peaks give the P and S times. Longer than 60 s: they
+         are in the middle panel, exactly under the signal, and the bottom panel is the probability of earthquake of each 60 s window,
+         drawn at the window's END (so it starts 60 s after the recording, and it falls a few seconds after the P has left the window:
+         the model recognises an earthquake by its beginning). A recording of exactly 60 s (any STEAD recording) is a single window:
+         its earthquake probability is the pale bar, with the red and blue curves over it. Drag to zoom, double-click to reset.</p>
+      <div id="chart{{ i }}" class="chart"></div>
+      <script>drawChart("chart{{ i }}", {{ r.fig|safe }});</script>
+
+      <h3>Static image</h3>
+      <div class="images single">
+        <figure><img src="data:image/png;base64,{{ r.png }}" alt="signal and probability"><figcaption>Signal and probability over time (dotted lines: detected P)</figcaption></figure>
+      </div>
+    </div>
+    {% endfor %}
+
+  </section>
+
+  {% if elapsed %}<p class="time">Read and analysed in {{ '%.1f'|format(elapsed) }} s</p>{% endif %}
+</div>
+</body>
+</html>

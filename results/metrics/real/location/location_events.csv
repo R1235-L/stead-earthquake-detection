@@ -1,0 +1,341 @@
+case,event_id,magnitude,stations_given,located,error_km,depth_err_km,origin_err_s,latitude,longitude,depth_km,rms_s,stations,gap_deg,dropped
+"analyst picks, all stations",20240103_0000328,2.3,17,True,2.7,-9.8,1.04,34.74,32.415,0.0,0.71,17.0,260.0,KO.IKL S
+"analyst picks, all stations",20240107_0000290,2.8,24,True,1.8,13.0,-0.29,35.436,33.955,28.0,1.01,24.0,108.0,
+"analyst picks, all stations",20240121_0000039,2.6,14,True,5.3,5.0,-2.45,34.956,34.016,44.0,0.63,14.0,226.0,
+"analyst picks, all stations",20240128_0000071,2.2,22,True,6.8,18.6,0.07,35.479,33.378,26.0,1.12,21.0,97.0,CQ.PARA P; CQ.AKMS S
+"analyst picks, all stations",20240130_0000068,2.8,13,True,4.6,16.6,0.7,35.476,33.318,24.0,0.55,12.0,90.0,KO.LFK P
+"analyst picks, all stations",20240131_0000094,2.6,25,True,20.4,-4.299999999999997,-0.79,35.209,33.955,36.0,0.77,23.0,146.0,KO.LFK P; KO.TAHT P; CQ.LEF1 S
+"analyst picks, all stations",20240201_0000163,2.2,12,True,1.5,8.100000000000001,-0.83,34.54,32.225,32.0,0.76,11.0,297.0,CQ.DERY P
+"analyst picks, all stations",20240225_0000196,2.2,17,True,17.7,-5.100000000000001,-0.5,35.161,33.755,44.0,1.12,17.0,96.0,
+"analyst picks, all stations",20240225_0000297,3.2,14,True,7.4,13.2,-0.19,34.601,32.195,37.0,0.65,13.0,292.0,CQ.DERY P
+"analyst picks, all stations",20240301_0000116,2.3,19,True,13.5,-6.9,-0.22,35.807,33.778,0.0,0.98,16.0,95.0,KO.LFK P; KO.BOZY P; KO.MERS P
+"analyst picks, all stations",20240301_0000121,2.4,11,True,1.9,-7.6,1.11,35.923,33.938,0.0,0.39,10.0,120.0,KO.LEF P
+"analyst picks, all stations",20240301_0000136,2.3,11,True,4.0,-7.5,1.15,35.872,33.948,0.0,0.49,11.0,108.0,
+"analyst picks, all stations",20240301_0000256,2.2,2,False,,,,,,,,,,
+"analyst picks, all stations",20240303_0000109,2.5,10,True,4.4,-10.8,3.1,35.889,33.648,0.0,0.44,9.0,162.0,KO.LEF P
+"analyst picks, all stations",20240304_0000155,2.3,2,False,,,,,,,,,,
+"analyst picks, all stations",20240309_0000024,3.5,15,True,4.7,17.0,-1.77,35.206,34.413,44.0,0.49,15.0,205.0,
+"analyst picks, all stations",20240314_0000068,2.3,17,True,1.8,6.600000000000001,-1.58,34.465,33.027,37.0,0.8,16.0,147.0,CQ.OSC1 S; CQ.OSC1 P
+"analyst picks, all stations",20240314_0000113,2.7,19,True,4.7,-4.0,-1.67,35.115,33.597,43.0,0.75,19.0,76.0,KO.MERS S
+"analyst picks, all stations",20240401_0000271,2.3,19,True,5.8,21.5,-0.34,34.501,33.475,35.0,0.97,18.0,245.0,KO.LFK S; CQ.MVOU P
+"analyst picks, all stations",20240405_0000164,3.0,16,True,11.6,17.0,-3.77,34.582,33.986,44.0,0.53,15.0,254.0,KO.AKIN P
+"analyst picks, all stations",20240410_0000206,2.3,14,True,5.8,19.0,-1.05,35.731,32.393,44.0,0.96,13.0,157.0,KO.LFK P
+"analyst picks, all stations",20240416_0000077,2.3,19,True,10.8,3.0,-0.09,34.521,33.035,44.0,0.65,17.0,259.0,CQ.OSC2 P; CQ.OSC2 S; CQ.OSC1 S; CQ.OSC1 P
+"analyst picks, all stations",20240419_0000350,3.4,25,True,5.8,12.899999999999999,-1.31,34.33,32.257,35.0,0.81,25.0,159.0,
+"analyst picks, all stations",20240430_0000329,3.2,26,True,8.6,-2.0,-2.04,35.401,32.563,43.0,0.59,26.0,134.0,
+"analyst picks, all stations",20240502_0000306,2.5,15,True,11.7,-4.200000000000003,-0.68,34.531,32.265,44.0,0.68,15.0,293.0,
+"analyst picks, all stations",20240514_0000105,3.0,23,True,4.6,-6.7,1.6,34.701,32.338,0.0,0.8,23.0,257.0,
+"analyst picks, all stations",20240528_0000271,2.9,30,True,6.9,10.0,-2.18,34.821,33.863,44.0,0.79,28.0,207.0,KO.TAHT S; KO.MERS S; KO.KRTS P; CQ.OSC1 P
+"analyst picks, all stations",20240602_0000305,2.2,14,True,15.3,-6.899999999999999,0.66,35.341,32.615,44.0,0.86,14.0,249.0,
+"analyst picks, all stations",20240629_0000213,2.4,13,True,6.8,28.8,-0.72,35.216,33.696,43.0,0.62,13.0,115.0,
+"analyst picks, all stations",20240705_0000109,2.4,17,True,2.2,-9.0,0.84,34.611,32.908,9.0,0.93,14.0,230.0,KO.LMOS S; KO.AKIN P; CQ.ALEF P; CQ.MVOU P
+"analyst picks, all stations",20240709_0000216,3.2,32,True,0.9,10.5,0.55,34.841,32.715,20.0,0.45,32.0,98.0,
+"analyst picks, all stations",20240712_0000067,4.0,31,True,13.5,10.0,-2.02,34.31,32.797,20.0,0.94,31.0,181.0,CQ.PARA S; CQ.POL9 S; KO.BOZY S
+"analyst picks, all stations",20240712_0000087,2.5,19,True,4.1,-8.3,0.77,34.28,32.767,0.0,0.81,19.0,182.0,
+"analyst picks, all stations",20240720_0000295,2.3,8,True,9.0,11.8,-2.05,34.31,32.207,39.0,0.7,8.0,162.0,
+"analyst picks, all stations",20240725_0000088,2.5,12,True,22.4,25.0,1.33,34.976,32.688,44.0,0.31,12.0,258.0,
+"analyst picks, all stations",20240727_0000192,2.6,11,True,7.3,39.9,-0.05,35.606,32.453,44.0,0.54,11.0,193.0,
+"analyst picks, all stations",20240805_0000239,2.2,8,True,3.8,3.6000000000000014,0.57,35.882,32.686,20.0,0.21,8.0,181.0,
+"analyst picks, all stations",20240808_0000097,2.2,16,True,1.5,1.8999999999999986,0.23,34.901,32.148,18.0,0.55,16.0,243.0,
+"analyst picks, all stations",20240808_0000107,3.0,30,True,7.6,-14.7,-0.07,34.84,32.087,3.0,0.71,30.0,162.0,KO.AKIN S
+"analyst picks, all stations",20240808_0000258,3.3,38,True,14.2,0.10000000000000142,-1.15,35.171,33.785,44.0,0.73,38.0,78.0,KO.IKL S; CQ.LEF1 S
+"analyst picks, all stations",20240809_0000014,2.6,11,True,9.7,1.0,-0.15,34.506,33.986,28.0,0.39,11.0,294.0,KO.HDMB S; KO.LMOS S
+"analyst picks, all stations",20240822_0000110,2.6,24,True,4.9,16.7,0.39,35.681,32.288,36.0,0.95,24.0,170.0,GE.CSS S; CQ.MVOU S
+"analyst picks, all stations",20240825_0000225,3.3,7,True,18.9,4.0,-0.15,34.812,33.823,44.0,0.44,7.0,269.0,
+"analyst picks, all stations",20240825_0000254,2.3,16,True,150.1,21.6,-21.31,36.071,33.106,44.0,1.31,7.0,130.0,KO.AKIN P; KO.AKDN P; KO.MAGT P; CQ.NATA S; CQ.PAF1 S; CQ.APOL S; GE.CSS P; CQ.ALEF P; CQ.XYLS P; CQ.ATHA S; CQ.ASGA P; CQ.MVOU S; CQ.TROD P; CQ.AKMS S; CQ.TROD S; GE.CSS S; KO.SEYD P
+"analyst picks, all stations",20240829_0000037,2.5,14,True,21.0,7.0,0.79,35.246,33.108,44.0,0.98,14.0,110.0,
+"analyst picks, all stations",20240902_0000236,2.3,31,True,13.4,26.1,-1.17,35.171,33.215,43.0,0.73,31.0,55.0,KO.MERS S; KO.SLFK S
+"analyst picks, all stations",20240903_0000084,2.6,25,True,1.8,6.0,-0.87,35.519,32.388,36.0,0.9,24.0,162.0,CQ.PARA P
+"analyst picks, all stations",20240903_0000233,4.9,43,True,4.4,-0.1999999999999993,0.77,34.671,32.216,11.0,0.96,43.0,253.0,
+"analyst picks, all stations",20240920_0000039,2.5,23,True,2.3,-9.7,1.17,34.635,33.187,8.0,0.93,22.0,143.0,CQ.OSC1 S; CQ.OSC1 P; CQ.DERY S; CQ.PARA S; KO.HSY S; KO.AKDN S
+"analyst picks, all stations",20240920_0000065,3.0,27,True,11.1,-6.0,0.32,34.641,33.183,8.0,0.81,27.0,213.0,CQ.ATHA S; CQ.DERY S; CQ.PAF1 S; CQ.PARA S
+"analyst picks, all stations",20240924_0000209,2.4,28,True,5.1,4.199999999999999,-1.11,34.791,33.115,33.0,0.79,28.0,114.0,KO.AKIN S
+"analyst picks, all stations",20240928_0000205,4.3,12,True,24.0,33.5,3.45,34.766,32.723,44.0,0.59,12.0,275.0,
+"analyst picks, all stations",20241014_0000261,2.4,11,True,10.1,-2.3000000000000007,-0.54,34.491,32.205,25.0,0.71,10.0,300.0,CQ.ATHA P
+"analyst picks, all stations",20241019_0000261,2.6,14,True,8.2,13.0,-0.72,34.621,32.205,43.0,0.79,13.0,290.0,CQ.PARA P
+"analyst picks, all stations",20241024_0000264,3.0,28,True,2.0,-2.6999999999999993,0.46,34.741,33.248,13.0,0.7,28.0,180.0,CQ.DERY S
+"analyst picks, all stations",20241028_0000222,3.8,29,True,28.7,18.3,1.61,35.411,34.133,44.0,1.04,27.0,174.0,KO.TAHT S; KO.TAHT P; KO.KRTS P
+"analyst picks, all stations",20241104_0000268,2.7,29,True,1.6,7.1,0.4,34.855,32.703,17.0,0.78,29.0,112.0,CQ.DERY S; CQ.PARA S
+"analyst picks, all stations",20241116_0000090,3.3,21,True,12.4,-13.899999999999999,2.11,34.631,32.673,9.0,1.02,21.0,220.0,
+"analyst picks, all stations",20241116_0000094,3.9,22,True,3.0,-6.1,-0.25,34.511,32.625,5.0,0.82,22.0,261.0,CQ.PAF1 S; CQ.ATHA S
+"analyst picks, all stations",20241116_0000095,3.9,18,True,9.1,-12.8,-0.5,34.441,32.595,0.0,0.87,18.0,282.0,
+"analyst picks, all stations",20241116_0000120,2.2,10,True,3.2,-16.9,0.54,34.601,32.695,0.0,1.06,10.0,237.0,
+"analyst picks, all stations",20241116_0000124,2.8,18,True,1.1,-7.9,0.8,34.511,32.625,0.0,0.76,17.0,273.0,KO.HSY S; CQ.PAF1 P
+"analyst picks, all stations",20241116_0000125,2.7,23,True,16.7,-17.0,2.84,34.681,32.685,3.0,1.15,23.0,196.0,
+"analyst picks, all stations",20241116_0000127,2.3,16,True,3.4,-18.7,1.57,34.541,32.675,5.0,1.06,16.0,253.0,
+"analyst picks, all stations",20241117_0000098,3.9,15,True,22.3,-10.0,3.75,34.816,32.756,8.0,0.4,15.0,260.0,
+"analyst picks, all stations",20241117_0000243,2.7,30,True,5.1,-0.9000000000000004,-0.35,34.711,33.098,15.0,0.61,27.0,168.0,CQ.DERY S; CQ.PARA S; CQ.DERY P; CQ.PARA P; CQ.PAF1 P
+"analyst picks, all stations",20241124_0000063,2.3,2,False,,,,,,,,,,
+"analyst picks, all stations",20241128_0000030,2.5,12,True,16.1,-2.0,3.2,35.126,32.396,3.0,0.45,12.0,265.0,
+"analyst picks, all stations",20241202_0000248,4.1,29,True,12.6,-4.2,2.5,34.631,33.303,2.0,0.83,27.0,225.0,CQ.DERY S; KO.AKDN S; CQ.PARA S; CQ.PARA P; CQ.PAR1 P
+"analyst picks, all stations",20241205_0000250,4.5,35,True,18.5,4.799999999999997,0.22,34.711,33.818,44.0,0.72,32.0,232.0,KO.TAHT P; KO.KOZT P; KO.CEYT P; KO.IKL S
+"analyst picks, all stations",20241206_0000315,2.3,10,True,18.0,-1.0,0.28,35.576,32.593,44.0,0.75,10.0,179.0,
+"analyst picks, all stations",20241221_0000182,2.2,11,True,2.8,4.299999999999997,-1.98,35.122,34.406,44.0,0.47,11.0,220.0,
+"analyst picks, all stations",20241224_0000180,4.5,21,True,20.0,34.0,2.93,34.906,32.176,44.0,0.45,21.0,258.0,
+"analyst picks, all stations",20241224_0000224,2.4,6,True,11.5,4.0,-0.97,34.802,32.056,23.0,0.05,6.0,308.0,
+"analyst picks, all stations",20241229_0000203,2.8,21,True,11.8,-5.0,1.99,34.691,33.448,2.0,0.74,21.0,210.0,
+"analyst picks, all stations",20250114_0000166,2.7,22,True,10.4,11.399999999999999,0.02,34.531,32.228,40.0,0.64,21.0,279.0,CQ.PARA P
+"analyst picks, all stations",20250123_0000086,2.8,29,True,8.1,13.0,-0.48,35.581,32.538,43.0,0.87,28.0,141.0,KO.KOZT P; CQ.MVOU S
+"analyst picks, all stations",20250128_0000290,2.4,16,True,19.4,-26.0,1.44,35.406,32.918,44.0,0.85,14.0,136.0,KO.AKDN P; KO.HSY P
+"analyst picks, all stations",20250131_0000028,2.3,26,True,12.1,1.0,0.16,34.911,31.988,8.0,0.64,26.0,244.0,
+"analyst picks, all stations",20250203_0000332,2.4,12,True,5.9,-16.0,0.89,35.232,32.338,3.0,0.27,12.0,243.0,
+"analyst picks, all stations",20250215_0000162,2.3,11,True,2.2,-2.3,1.83,35.326,33.726,4.0,0.46,11.0,80.0,
+"analyst picks, all stations",20250302_0000096,3.0,22,True,7.7,-6.6,0.71,34.821,33.005,8.0,0.54,19.0,68.0,CQ.DERY S; KO.SLFK P; KO.IKL P; CQ.PARA S; KO.LMOS P
+"analyst picks, all stations",20250311_0000252,2.5,21,True,4.0,14.2,-1.59,35.861,32.278,44.0,1.01,21.0,167.0,CQ.MVOU S
+"analyst picks, all stations",20250320_0000238,2.6,22,True,6.8,9.5,-1.17,34.501,33.258,44.0,0.76,21.0,244.0,KO.TAHT P
+"analyst picks, all stations",20250323_0000077,2.5,27,True,10.8,-3.1000000000000014,-0.97,35.091,33.343,44.0,0.75,27.0,57.0,
+"analyst picks, all stations",20250324_0000060,3.2,38,True,10.7,7.0,-0.18,34.901,32.948,44.0,0.84,36.0,52.0,KO.CEYT P; KO.TAHT P
+"analyst picks, all stations",20250324_0000118,2.6,25,True,5.0,-6.0,-0.73,34.881,32.933,44.0,0.82,25.0,56.0,
+"analyst picks, all stations",20250401_0000038,3.1,11,True,25.0,30.0,-3.24,34.676,32.513,40.0,0.63,11.0,282.0,KO.LMOS S
+"analyst picks, all stations",20250415_0000162,2.5,25,True,12.0,13.7,-1.83,34.751,33.168,31.0,0.99,24.0,171.0,CQ.PARA P; CQ.PARA S
+"analyst picks, all stations",20250427_0000208,3.3,12,True,3.3,19.0,-1.93,34.512,34.023,44.0,0.43,12.0,258.0,
+"analyst picks, all stations",20250501_0000196,2.7,14,True,15.0,-6.0,-3.24,34.766,32.548,44.0,0.79,12.0,275.0,KO.LEF P; KO.KARA P
+"analyst picks, all stations",20250506_0000301,3.4,33,True,10.0,27.8,0.87,34.671,33.878,44.0,0.89,33.0,222.0,KO.SEYD S; KO.HDMB S
+"analyst picks, all stations",20250510_0000044,3.3,13,True,15.7,10.700000000000003,0.24,35.216,33.253,44.0,0.94,13.0,114.0,
+"analyst picks, all stations",20250519_0000274,2.5,25,True,9.6,4.0,-1.25,34.891,33.836,44.0,0.82,24.0,196.0,KO.TAHT P
+"analyst picks, all stations",20250523_0000026,2.5,25,True,2.2,5.600000000000001,-1.68,34.971,33.878,37.0,0.79,25.0,170.0,
+"analyst picks, all stations",20250605_0000055,4.3,9,True,21.5,-17.0,-0.16,35.802,32.406,44.0,0.61,9.0,210.0,
+"analyst picks, all stations",20250611_0000019,2.3,24,True,2.7,9.5,0.62,35.511,33.445,26.0,1.14,23.0,88.0,KO.HSY P; CQ.PARA S
+"analyst picks, all stations",20250623_0000117,4.3,27,True,8.9,31.9,0.51,34.601,34.138,38.0,0.85,27.0,230.0,KO.IKL S
+"analyst picks, all stations",20250710_0000114,2.6,8,True,22.7,14.0,0.43,34.386,32.823,44.0,0.31,8.0,313.0,
+"analyst picks, all stations",20250714_0000059,2.5,12,True,9.6,-21.5,-0.43,35.832,32.258,44.0,0.45,12.0,199.0,
+"analyst picks, all stations",20250717_0000284,2.4,13,True,21.0,1.7000000000000028,-0.68,35.076,33.096,44.0,0.63,13.0,179.0,
+"analyst picks, all stations",20250725_0000051,2.3,23,True,5.6,5.200000000000003,-1.83,35.195,32.745,44.0,0.9,23.0,101.0,
+"analyst picks, all stations",20250801_0000198,2.4,16,True,5.4,7.5,-1.46,34.951,33.885,44.0,0.95,16.0,180.0,
+"analyst picks, all stations",20250820_0000416,2.8,15,True,21.4,-29.0,0.11,35.446,33.723,44.0,0.95,15.0,79.0,
+"analyst picks, all stations",20250830_0000109,2.3,19,True,51.9,9.0,-4.75,34.871,32.075,16.0,0.72,19.0,265.0,
+"analyst picks, all stations",20250906_0000297,3.9,34,True,12.3,0.8999999999999986,-1.28,34.871,33.246,44.0,0.85,33.0,100.0,KO.TAHT P
+"analyst picks, all stations",20250915_0000087,2.3,8,True,11.9,13.8,-0.32,34.539,32.215,44.0,0.62,8.0,298.0,
+"analyst picks, all stations",20250928_0000457,2.3,14,True,9.3,13.0,-0.86,34.751,33.825,40.0,0.57,14.0,228.0,
+"analyst picks, all stations",20251001_0000182,2.5,26,True,21.0,27.0,-1.76,35.171,33.805,44.0,1.0,26.0,77.0,
+"analyst picks, all stations",20251014_0000079,2.3,8,True,1.4,15.0,0.3,35.962,32.686,24.0,0.53,8.0,179.0,
+"analyst picks, all stations",20251024_0000148,2.5,24,True,8.4,-11.9,-0.91,34.879,34.295,0.0,0.86,24.0,218.0,
+"analyst picks, all stations",20251025_0000005,2.3,11,True,14.3,-3.0,-0.42,35.206,33.386,44.0,0.56,11.0,97.0,
+"analyst picks, all stations",20251025_0000185,2.3,26,True,0.6,11.0,-2.82,35.201,33.838,44.0,0.83,26.0,99.0,CQ.ALEF S
+"analyst picks, all stations",20251112_0000180,5.2,41,True,11.3,20.8,1.06,34.851,32.576,31.0,0.86,41.0,108.0,CQ.DERY S; CQ.PAR1 S
+"model picks, all stations",20240103_0000328,2.3,10,True,4.1,-9.8,0.6,34.779,32.385,0.0,1.13,10.0,260.0,CQ.XYLS S; CQ.MVOU S
+"model picks, all stations",20240107_0000290,2.8,15,True,5.1,21.0,-0.9,35.416,33.895,36.0,1.0,14.0,102.0,CQ.AKMS S; CQ.ASGA S; KO.EREN P; KO.TAHT S
+"model picks, all stations",20240121_0000039,2.6,9,True,57.7,5.0,4.43,35.439,34.256,44.0,1.13,8.0,257.0,KO.LEF S; KO.LEF P; KO.EREN S; KO.HDMB S; KO.KOZT S
+"model picks, all stations",20240128_0000071,2.2,15,True,9.5,8.6,0.03,35.496,33.328,16.0,0.8,14.0,94.0,KO.MERS S; KO.HDMB S; CQ.PARA P
+"model picks, all stations",20240130_0000068,2.8,7,True,11.6,-7.4,2.36,35.532,33.198,0.0,1.28,5.0,124.0,KO.LFK P; KO.LFK S; KO.IKL P
+"model picks, all stations",20240131_0000094,2.6,17,True,19.4,-3.299999999999997,-0.65,35.199,33.955,37.0,1.03,15.0,173.0,KO.LFK P; KO.LFK S; KO.HSY S; KO.HDMB P
+"model picks, all stations",20240201_0000163,2.2,10,True,4.7,20.1,-1.29,34.589,32.215,44.0,0.47,10.0,296.0,CQ.DERY S
+"model picks, all stations",20240225_0000196,2.2,14,True,22.6,-5.100000000000001,-1.15,35.219,33.775,44.0,0.79,13.0,90.0,CQ.APOL P
+"model picks, all stations",20240225_0000297,3.2,11,True,5.5,20.2,-1.07,34.591,32.175,44.0,0.9,10.0,295.0,CQ.DERY P
+"model picks, all stations",20240301_0000116,2.3,14,True,14.2,8.1,-0.32,35.807,33.768,15.0,0.98,12.0,100.0,KO.LFK S; KO.LFK P; GE.CSS S; KO.SEYD P; KO.HDMB S
+"model picks, all stations",20240301_0000121,2.4,6,True,7.9,-7.6,1.75,35.943,34.018,0.0,0.98,6.0,139.0,KO.MERS S
+"model picks, all stations",20240301_0000136,2.3,4,True,4.8,-7.5,1.56,35.889,33.946,0.0,0.75,4.0,159.0,KO.EREN S
+"model picks, all stations",20240301_0000256,2.2,2,False,,,,,,,,,,
+"model picks, all stations",20240303_0000109,2.5,6,True,11.1,4.199999999999999,0.59,35.859,33.494,15.0,0.74,4.0,231.0,KO.SEYD P; KO.HDMB P; KO.HDMB S
+"model picks, all stations",20240304_0000155,2.3,1,False,,,,,,,,,,
+"model picks, all stations",20240309_0000024,3.5,9,True,41.8,5.0,2.57,35.539,34.546,32.0,1.03,8.0,210.0,KO.LEF S; KO.LEF P; KO.HDMB S
+"model picks, all stations",20240314_0000068,2.3,14,True,4.0,13.600000000000001,-2.66,34.445,33.027,44.0,0.78,14.0,148.0,CQ.OSC1 S; CQ.DERY S
+"model picks, all stations",20240314_0000113,2.7,17,True,6.2,-3.0,-1.94,35.125,33.617,44.0,0.82,17.0,79.0,CQ.TROD S; CQ.OSC2 S; KO.MERS S; KO.HDMB S
+"model picks, all stations",20240401_0000271,2.3,16,True,14.4,-13.5,-1.68,34.321,33.465,0.0,0.93,13.0,267.0,KO.IKL S; CQ.MVOU S; CQ.ATHA P; GE.CSS P; CQ.MVOU P; CQ.APOL S
+"model picks, all stations",20240405_0000164,3.0,6,True,47.2,-27.0,3.56,35.072,33.746,0.0,0.81,5.0,236.0,KO.LFK S; KO.LFK P; KO.EREN S; KO.IKL S
+"model picks, all stations",20240410_0000206,2.3,13,True,4.5,19.0,-0.86,35.711,32.365,44.0,0.87,12.0,242.0,KO.LFK P; KO.LFK S; CQ.MVOU S
+"model picks, all stations",20240416_0000077,2.3,15,True,6.7,2.0,-2.21,34.37,33.007,43.0,0.92,14.0,200.0,CQ.OSC2 P; CQ.OSC2 S; KO.HDMB S; KO.IKL S
+"model picks, all stations",20240419_0000350,3.4,19,True,9.5,-3.1000000000000014,-0.92,34.3,32.277,19.0,0.75,19.0,161.0,KO.MERS S; KO.KRMN S; KO.IKL S; KO.HDMB S; GE.CSS S
+"model picks, all stations",20240430_0000329,3.2,19,True,13.6,-7.0,-2.04,35.441,32.595,38.0,1.0,18.0,150.0,KO.CEYT S; KO.TAHT S; KO.LFK P
+"model picks, all stations",20240502_0000306,2.5,11,True,10.4,-4.200000000000003,0.17,34.601,32.245,44.0,0.61,10.0,288.0,KO.IKL S; KO.LFK P
+"model picks, all stations",20240514_0000105,3.0,13,True,2.0,-6.7,0.19,34.681,32.275,0.0,1.09,11.0,277.0,KO.EREN P; KO.HDMB P
+"model picks, all stations",20240528_0000271,2.9,19,True,11.9,10.0,-3.97,34.72,33.937,44.0,0.83,19.0,193.0,KO.TAHT S; KO.KARA S; KO.MERS S; KO.HDMB S; KO.KRMN S; KO.IKL S
+"model picks, all stations",20240602_0000305,2.2,11,True,7.1,-6.899999999999999,-1.48,35.481,32.555,44.0,0.78,11.0,269.0,
+"model picks, all stations",20240629_0000213,2.4,8,True,10.1,29.8,0.38,35.302,33.746,44.0,1.16,7.0,113.0,KO.MERS P; KO.EREN S
+"model picks, all stations",20240705_0000109,2.4,12,True,10.2,-15.0,1.55,34.721,32.925,3.0,0.92,11.0,149.0,KO.HSY S; CQ.MVOU S; CQ.AKMS S; KO.HDMB P
+"model picks, all stations",20240709_0000216,3.2,19,True,2.8,14.5,0.06,34.861,32.695,24.0,0.81,18.0,87.0,KO.EREN S; KO.MAGT S; KO.MERS S; KO.HDMB P
+"model picks, all stations",20240712_0000067,4.0,22,True,6.8,-10.0,-0.39,34.41,32.727,0.0,1.01,22.0,171.0,KO.MERS S; CQ.ATHA S; KO.HSY S; KO.MAGT S; CQ.DERY S; CQ.NATA S; CQ.AKMS S; CQ.ALEF S
+"model picks, all stations",20240712_0000087,2.5,15,True,7.3,-8.3,0.9,34.29,32.837,0.0,1.03,14.0,184.0,KO.LFK S; KO.LMOS S; KO.LFK P; KO.HSY S; CQ.PARA S; CQ.APOL S
+"model picks, all stations",20240720_0000295,2.3,8,True,8.3,-7.199999999999999,-0.99,34.31,32.197,20.0,0.54,8.0,162.0,
+"model picks, all stations",20240725_0000088,2.5,7,True,23.7,17.0,2.24,35.04,32.586,36.0,0.9,7.0,275.0,KO.MERS S
+"model picks, all stations",20240727_0000192,2.6,6,True,12.8,39.9,0.61,35.592,32.566,44.0,0.64,6.0,211.0,KO.HSY S
+"model picks, all stations",20240805_0000239,2.2,5,True,7.6,14.600000000000001,-1.75,35.832,32.576,31.0,1.18,5.0,193.0,
+"model picks, all stations",20240808_0000097,2.2,10,True,7.9,-2.1000000000000014,1.36,34.921,32.215,14.0,0.97,10.0,250.0,
+"model picks, all stations",20240808_0000107,3.0,16,True,10.4,-5.699999999999999,-1.07,34.83,32.057,12.0,1.15,15.0,164.0,KO.MERS S; KO.IKL S; KO.EREN P
+"model picks, all stations",20240808_0000258,3.3,20,True,14.9,0.10000000000000142,-1.52,35.231,33.785,44.0,1.12,19.0,111.0,KO.MERS S; KO.HSY S; KO.HSY P
+"model picks, all stations",20240809_0000014,2.6,9,True,66.8,-3.0,7.41,34.992,33.766,24.0,1.05,8.0,247.0,KO.LFK S; KO.HSY S; KO.LFK P; KO.EREN S
+"model picks, all stations",20240822_0000110,2.6,15,True,5.1,19.7,0.25,35.651,32.288,39.0,0.68,15.0,172.0,CQ.ASGA S; KO.SEYD S; CQ.MVOU S
+"model picks, all stations",20240825_0000225,3.3,4,True,36.6,4.0,1.46,34.982,33.793,44.0,0.98,4.0,261.0,KO.HSY S
+"model picks, all stations",20240825_0000254,2.3,8,True,141.7,5.600000000000001,-19.21,36.071,32.506,28.0,0.63,4.0,181.0,KO.HDMB S; CQ.NATA S; CQ.APOL S; KO.IKL P; CQ.XYLS P; CQ.ASGA P; CQ.TROD S; CQ.TROD P; CQ.ASGA S
+"model picks, all stations",20240829_0000037,2.5,9,True,26.1,3.0,2.1,35.302,33.178,40.0,1.36,9.0,132.0,KO.SEYD S
+"model picks, all stations",20240902_0000236,2.3,17,True,9.2,19.1,-0.48,35.211,33.215,36.0,1.04,17.0,77.0,
+"model picks, all stations",20240903_0000084,2.6,15,True,2.8,-10.0,0.01,35.539,32.408,20.0,1.15,15.0,160.0,KO.HSY S; CQ.PARA S
+"model picks, all stations",20240903_0000233,4.9,17,True,10.7,11.8,0.07,34.791,32.148,23.0,1.0,14.0,293.0,KO.TAHT S; KO.MERS P; KO.KRMN P; KO.SEYD P
+"model picks, all stations",20240920_0000039,2.5,17,True,4.1,-3.6999999999999993,0.77,34.665,33.207,14.0,1.02,13.0,161.0,KO.MAGT S; CQ.OSC1 S; KO.HSY S; CQ.OSC1 P; CQ.DERY S; KO.MAGT P; CQ.DERY P; KO.HSY P
+"model picks, all stations",20240920_0000065,3.0,19,True,5.8,-5.0,0.85,34.691,33.165,9.0,1.32,19.0,198.0,KO.LFK S; KO.MAGT S; KO.HSY S; KO.LEF S; CQ.PARA S
+"model picks, all stations",20240924_0000209,2.4,18,True,9.3,2.1999999999999993,-1.12,34.751,33.105,31.0,0.96,18.0,175.0,KO.LMOS S; KO.HDMB S
+"model picks, all stations",20240928_0000205,4.3,7,True,10.3,22.5,1.1,34.542,32.566,33.0,0.8,7.0,299.0,KO.KRMN S; KO.LMOS S; KO.HDMB S
+"model picks, all stations",20241014_0000261,2.4,6,True,7.4,16.7,-1.16,34.619,32.195,44.0,0.6,6.0,297.0,
+"model picks, all stations",20241019_0000261,2.6,9,True,7.7,14.0,-0.94,34.631,32.185,44.0,0.48,9.0,292.0,
+"model picks, all stations",20241024_0000264,3.0,19,True,5.3,-2.6999999999999993,0.17,34.711,33.238,13.0,0.96,19.0,196.0,KO.SEYD S; KO.LMOS S; KO.KRMN S; KO.HDMB S; CQ.DERY S; KO.MAGT S
+"model picks, all stations",20241028_0000222,3.8,21,True,36.5,18.3,2.32,35.411,34.035,44.0,1.04,19.0,136.0,KO.TAHT S; KO.TAHT P; KO.LFK S; KO.LFK P; KO.HSY S
+"model picks, all stations",20241104_0000268,2.7,19,True,2.6,13.1,-0.18,34.859,32.685,23.0,1.17,19.0,131.0,KO.MAGT S; CQ.DERY S; CQ.PARA S
+"model picks, all stations",20241116_0000090,3.3,14,True,18.5,-14.899999999999999,2.18,34.681,32.705,8.0,1.29,13.0,217.0,KO.MAGT S; KO.LEF S; KO.HSY S; KO.MAGT P; GE.CSS S; CQ.TROD S; CQ.ALEF S
+"model picks, all stations",20241116_0000094,3.9,14,True,5.4,0.9000000000000004,0.1,34.551,32.645,12.0,1.31,14.0,267.0,KO.HSY S; CQ.ATHA S; CQ.DERY S; CQ.MVOU S
+"model picks, all stations",20241116_0000095,3.9,15,True,6.8,-12.8,-0.25,34.461,32.595,0.0,1.05,14.0,280.0,KO.MAGT S; CQ.ATHA S; KO.LMOS S; KO.EREN P
+"model picks, all stations",20241116_0000120,2.2,9,True,12.1,9.100000000000001,-2.79,34.521,32.685,26.0,0.78,8.0,270.0,CQ.MVOU S; CQ.NATA S; CQ.MVOU P; GE.CSS S
+"model picks, all stations",20241116_0000124,2.8,13,True,16.6,7.1,1.79,34.641,32.695,15.0,1.47,12.0,244.0,KO.HSY S; GE.CSS S; CQ.XYLS S; KO.HDMB P
+"model picks, all stations",20241116_0000125,2.7,15,True,4.3,-20.0,1.04,34.561,32.635,0.0,1.32,14.0,262.0,KO.MAGT S; CQ.PARA S; CQ.XYLS P
+"model picks, all stations",20241116_0000127,2.3,9,True,6.8,-15.7,-0.15,34.461,32.625,8.0,0.75,9.0,279.0,KO.LMOS S
+"model picks, all stations",20241117_0000098,3.9,9,True,14.6,-18.0,3.1,34.752,32.718,0.0,0.85,9.0,279.0,KO.EREN S; KO.MAGT S; KO.HSY S; KO.LEF S
+"model picks, all stations",20241117_0000243,2.7,22,True,3.3,-11.9,0.65,34.751,33.068,4.0,1.08,22.0,168.0,KO.KRMN S; KO.MAGT S; KO.EREN S; CQ.DERY S; CQ.PARA S; KO.SEYD S
+"model picks, all stations",20241124_0000063,2.3,1,False,,,,,,,,,,
+"model picks, all stations",20241128_0000030,2.5,6,True,11.1,-5.0,1.2,34.972,32.206,0.0,1.24,6.0,292.0,KO.HSY S
+"model picks, all stations",20241202_0000248,4.1,20,True,25.7,4.8,3.85,34.751,33.225,11.0,1.12,20.0,185.0,KO.KARA S; KO.MAGT S; CQ.DERY S; KO.LEF S; CQ.ATHA S; KO.MERS S; CQ.TROD S; CQ.AKMS S; GE.CSS S
+"model picks, all stations",20241205_0000250,4.5,25,True,15.6,4.799999999999997,0.03,34.681,33.815,44.0,0.98,21.0,239.0,KO.KOZT S; KO.CEYT S; KO.TAHT S; KO.KARA S; KO.MERS S; KO.KRMN S; KO.HDMB S; KO.LMOS S; KO.IKL S; KO.CEYT P; KO.KOZT P; KO.TAHT P; KO.KARA P
+"model picks, all stations",20241206_0000315,2.3,6,True,20.1,-2.0,0.68,35.572,32.636,43.0,0.63,6.0,195.0,KO.HSY S
+"model picks, all stations",20241221_0000182,2.2,6,True,17.4,4.299999999999997,-1.17,35.252,34.433,44.0,1.33,5.0,208.0,KO.TAHT S; KO.EREN P
+"model picks, all stations",20241224_0000180,4.5,13,True,21.2,34.0,2.89,34.922,32.176,44.0,1.17,13.0,287.0,KO.TAHT S; KO.KARA S; KO.MAGT S
+"model picks, all stations",20241224_0000224,2.4,3,True,2.5,-15.0,-0.15,34.922,32.016,4.0,0.7,3.0,304.0,
+"model picks, all stations",20241229_0000203,2.8,17,True,20.8,-7.0,3.57,34.779,33.408,0.0,1.35,17.0,203.0,CQ.ATHA S; KO.EREN S; KO.SEYD S; CQ.TROD S; KO.LEF S; CQ.NATA S; CQ.DERY S; CQ.XYLS S
+"model picks, all stations",20250114_0000166,2.7,13,True,9.7,13.399999999999999,-0.32,34.581,32.175,42.0,0.84,13.0,285.0,KO.HDMB S; KO.LMOS S
+"model picks, all stations",20250123_0000086,2.8,20,True,11.7,14.0,-0.58,35.581,32.578,44.0,0.96,18.0,142.0,KO.SEYD S; KO.HSY S; CQ.PARA P; KO.HSY P; CQ.PARA S
+"model picks, all stations",20250128_0000290,2.4,11,True,27.2,-26.0,2.59,35.472,32.948,44.0,0.99,10.0,142.0,KO.TAHT S; KO.KARA S; KO.SEYD S; KO.HSY S; KO.TAHT P
+"model picks, all stations",20250131_0000028,2.3,17,True,16.5,-7.0,-0.34,34.911,31.935,0.0,1.0,16.0,273.0,KO.HDMB P; KO.HSY S
+"model picks, all stations",20250203_0000332,2.4,8,True,33.3,21.0,-3.24,34.942,32.098,40.0,1.13,8.0,281.0,KO.HSY S
+"model picks, all stations",20250215_0000162,2.3,8,True,6.9,-6.3,3.17,35.38,33.786,0.0,1.2,7.0,99.0,KO.LEF P; KO.EREN S; KO.LEF S
+"model picks, all stations",20250302_0000096,3.0,19,True,9.3,7.4,-0.66,34.811,33.035,22.0,0.74,15.0,127.0,KO.EREN S; CQ.DERY S; KO.MAGT S; CQ.PARA S; CQ.DERY P; CQ.PARA P; KO.EREN P; KO.LFK S; KO.MAGT P; KO.HSY S
+"model picks, all stations",20250311_0000252,2.5,15,True,14.6,14.2,-0.69,35.866,32.405,44.0,0.93,13.0,180.0,KO.SEYD S; KO.SEYD P; KO.LMOS S; KO.EREN P
+"model picks, all stations",20250320_0000238,2.6,16,True,2.2,9.5,-1.48,34.461,33.275,44.0,0.8,15.0,249.0,KO.TAHT S; KO.LMOS S; KO.TAHT P
+"model picks, all stations",20250323_0000077,2.5,19,True,5.2,-3.1000000000000014,-0.86,35.041,33.355,44.0,0.7,19.0,98.0,KO.HDMB S; CQ.TROD S; KO.LMOS S; KO.IKL S
+"model picks, all stations",20250324_0000060,3.2,22,True,7.9,7.0,-0.07,34.851,32.938,44.0,1.01,21.0,95.0,KO.SEYD S; KO.TAHT S; KO.KARA S; KO.IKL S; KO.LMOS S; KO.HDMB S; KO.TAHT P; CQ.PARA S
+"model picks, all stations",20250324_0000118,2.6,18,True,9.6,-6.0,-0.48,34.841,32.945,44.0,1.01,17.0,99.0,KO.IKL S; KO.LMOS S; KO.HDMB S; CQ.DERY P
+"model picks, all stations",20250401_0000038,3.1,8,True,22.3,-10.0,-1.51,34.792,32.406,0.0,1.07,7.0,295.0,KO.MAGT S; KO.IKL S; KO.HDMB P
+"model picks, all stations",20250415_0000162,2.5,18,True,10.9,1.6999999999999993,-0.51,34.761,33.165,19.0,1.02,18.0,178.0,KO.HDMB S; KO.MAGT S; KO.IKL S; KO.LMOS S; CQ.PARA S
+"model picks, all stations",20250427_0000208,3.3,9,True,2.6,19.0,-1.0,34.522,34.006,44.0,0.68,9.0,258.0,KO.KARA S; KO.TAHT S; KO.HDMB S; KO.LMOS S; KO.LEF S
+"model picks, all stations",20250501_0000196,2.7,8,True,37.2,-6.0,2.95,35.172,32.816,44.0,0.89,8.0,196.0,KO.KARA S; KO.HSY S
+"model picks, all stations",20250506_0000301,3.4,23,True,16.2,27.8,1.74,34.681,33.808,44.0,0.79,20.0,238.0,KO.CEYT S; KO.TAHT S; KO.KARA S; KO.SEYD S; KO.HDMB S; KO.LMOS S; KO.IKL S; KO.CEYT P; KO.KARA P; KO.TAHT P
+"model picks, all stations",20250510_0000044,3.3,8,True,16.3,10.700000000000003,0.48,35.212,33.216,44.0,1.0,8.0,157.0,KO.HSY S
+"model picks, all stations",20250519_0000274,2.5,21,True,9.9,4.0,-2.53,34.741,33.936,44.0,0.92,21.0,217.0,KO.TAHT S; KO.HDMB S; KO.MERS S; KO.LMOS S; KO.IKL S; CQ.ALEF S
+"model picks, all stations",20250523_0000026,2.5,18,True,3.5,6.600000000000001,-1.83,34.961,33.896,38.0,1.05,18.0,177.0,KO.MERS S; KO.HDMB S; KO.LMOS S; KO.EREN S
+"model picks, all stations",20250605_0000055,4.3,9,True,20.3,-17.0,-0.72,35.832,32.386,44.0,1.07,9.0,211.0,KO.MERS S
+"model picks, all stations",20250611_0000019,2.3,19,True,3.3,-12.5,1.11,35.521,33.435,4.0,1.11,18.0,89.0,CQ.NATA S; CQ.APOL S; CQ.AKMS S; KO.MERS S; KO.HSY P; KO.HSY S
+"model picks, all stations",20250623_0000117,4.3,18,True,11.0,24.9,-0.72,34.521,34.238,31.0,0.79,18.0,237.0,KO.CEYT S; KO.TAHT S; KO.MERS S; CQ.ATHA S; CQ.ALEF S; KO.IKL S
+"model picks, all stations",20250710_0000114,2.6,5,True,19.2,10.0,2.07,34.482,32.643,40.0,1.21,5.0,324.0,
+"model picks, all stations",20250714_0000059,2.5,9,True,16.9,-21.5,-0.12,35.842,32.338,44.0,1.26,9.0,195.0,KO.SEYD S
+"model picks, all stations",20250717_0000284,2.4,9,True,28.6,1.7000000000000028,0.03,35.142,33.036,44.0,0.95,8.0,172.0,KO.MERS S; KO.HDMB P
+"model picks, all stations",20250725_0000051,2.3,17,True,3.9,5.200000000000003,-1.61,35.179,32.735,44.0,1.09,17.0,100.0,KO.MERS S; KO.IKL S
+"model picks, all stations",20250801_0000198,2.4,13,True,12.6,3.5,-1.48,34.876,33.926,40.0,0.67,13.0,222.0,KO.HDMB S; KO.LMOS S; KO.IKL S
+"model picks, all stations",20250820_0000416,2.8,10,True,28.3,-33.0,1.41,35.51,33.726,40.0,1.2,9.0,76.0,KO.LEF S; KO.LEF P
+"model picks, all stations",20250830_0000109,2.3,13,True,53.8,14.0,-5.88,34.881,32.005,21.0,0.8,13.0,272.0,
+"model picks, all stations",20250906_0000297,3.9,25,True,11.3,0.8999999999999986,-1.13,34.861,33.238,44.0,0.87,22.0,95.0,KO.KOZT S; KO.TAHT S; KO.CEYT S; KO.SEYD S; KO.MERS S; KO.HDMB S; KO.TAHT P; KO.KOZT P; KO.LMOS S; KO.CEYT P; KO.IKL S; KO.MAGT S
+"model picks, all stations",20250915_0000087,2.3,8,True,14.8,13.8,0.31,34.559,32.235,44.0,0.47,8.0,295.0,
+"model picks, all stations",20250928_0000457,2.3,12,True,6.5,14.0,-1.28,34.731,33.855,41.0,0.53,12.0,236.0,
+"model picks, all stations",20251001_0000182,2.5,18,True,17.8,27.0,-1.75,35.199,33.795,44.0,1.03,18.0,80.0,KO.LFK S
+"model picks, all stations",20251014_0000079,2.3,4,True,3.4,-9.0,0.18,35.922,32.666,0.0,0.94,4.0,182.0,
+"model picks, all stations",20251024_0000148,2.5,16,True,3.3,-10.9,0.76,34.939,34.215,1.0,0.82,14.0,252.0,CQ.TROD S; KO.IKL S; CQ.MVOU P; GE.CSS P
+"model picks, all stations",20251025_0000005,2.3,6,True,24.2,-3.0,0.43,35.272,33.286,44.0,0.85,6.0,144.0,KO.HSY S
+"model picks, all stations",20251025_0000185,2.3,21,True,5.7,11.0,-2.48,35.151,33.828,44.0,1.09,21.0,98.0,KO.MERS S; KO.HDMB S; KO.LMOS S
+"model picks, all stations",20251112_0000180,5.2,17,True,18.4,16.8,2.32,34.931,32.595,27.0,0.99,16.0,152.0,KO.EREN S; KO.LFK S; CQ.DERY S; KO.MERS S; KO.MAGT S; KO.KRMN P
+"model picks, live stations",20240103_0000328,2.3,1,False,,,,,,,,,,
+"model picks, live stations",20240107_0000290,2.8,3,True,5.6,-13.0,-0.68,35.491,33.913,2.0,0.59,3.0,193.0,
+"model picks, live stations",20240121_0000039,2.6,2,False,,,,,,,,,,
+"model picks, live stations",20240128_0000071,2.2,2,False,,,,,,,,,,
+"model picks, live stations",20240130_0000068,2.8,3,False,,,,,,,,,,
+"model picks, live stations",20240131_0000094,2.6,5,True,10.7,-1.2999999999999972,-1.1,34.941,34.023,39.0,1.05,4.0,301.0,KO.LFK P; KO.LFK S
+"model picks, live stations",20240201_0000163,2.2,1,False,,,,,,,,,,
+"model picks, live stations",20240225_0000196,2.2,3,True,19.2,-5.100000000000001,-0.73,35.181,33.763,44.0,0.08,3.0,194.0,
+"model picks, live stations",20240225_0000297,3.2,1,False,,,,,,,,,,
+"model picks, live stations",20240301_0000116,2.3,4,True,14.4,23.1,-0.45,35.771,33.813,30.0,0.48,3.0,260.0,KO.LFK S; KO.LFK P; GE.CSS S
+"model picks, live stations",20240301_0000121,2.4,2,False,,,,,,,,,,
+"model picks, live stations",20240301_0000136,2.3,1,False,,,,,,,,,,
+"model picks, live stations",20240301_0000256,2.2,1,False,,,,,,,,,,
+"model picks, live stations",20240303_0000109,2.5,1,False,,,,,,,,,,
+"model picks, live stations",20240304_0000155,2.3,1,False,,,,,,,,,,
+"model picks, live stations",20240309_0000024,3.5,2,False,,,,,,,,,,
+"model picks, live stations",20240314_0000068,2.3,1,False,,,,,,,,,,
+"model picks, live stations",20240314_0000113,2.7,2,False,,,,,,,,,,
+"model picks, live stations",20240401_0000271,2.3,4,True,15.8,-2.5,-1.77,34.311,33.443,11.0,0.74,3.0,302.0,GE.CSS P
+"model picks, live stations",20240405_0000164,3.0,3,True,181.5,14.0,-5.16,36.222,33.293,41.0,0.86,3.0,296.0,
+"model picks, live stations",20240410_0000206,2.3,3,False,,,,,,,,,,
+"model picks, live stations",20240416_0000077,2.3,2,False,,,,,,,,,,
+"model picks, live stations",20240419_0000350,3.4,3,True,32.8,-22.1,4.87,34.611,32.473,0.0,0.43,3.0,328.0,KO.LEF S
+"model picks, live stations",20240430_0000329,3.2,4,True,5.6,-1.0,-3.7,35.411,32.483,44.0,1.03,3.0,310.0,KO.LFK P
+"model picks, live stations",20240502_0000306,2.5,3,True,16.7,-4.200000000000003,-2.12,34.441,32.253,44.0,0.54,3.0,336.0,
+"model picks, live stations",20240514_0000105,3.0,3,False,,,,,,,,,,
+"model picks, live stations",20240528_0000271,2.9,3,True,10.6,10.0,-1.92,34.821,33.823,44.0,0.5,3.0,267.0,
+"model picks, live stations",20240602_0000305,2.2,1,False,,,,,,,,,,
+"model picks, live stations",20240629_0000213,2.4,4,True,49.4,19.8,-0.85,34.822,33.723,34.0,0.37,3.0,273.0,KO.EREN S; KO.EREN P
+"model picks, live stations",20240705_0000109,2.4,1,False,,,,,,,,,,
+"model picks, live stations",20240709_0000216,3.2,5,True,6.3,-7.5,0.48,34.781,32.703,2.0,0.42,5.0,308.0,KO.EREN S; KO.MAGT S
+"model picks, live stations",20240712_0000067,4.0,5,True,3.7,0.0,0.42,34.401,32.813,10.0,0.73,5.0,313.0,KO.HSY S; KO.MAGT S
+"model picks, live stations",20240712_0000087,2.5,3,True,68.9,33.7,-0.02,34.612,32.103,42.0,0.96,3.0,350.0,
+"model picks, live stations",20240720_0000295,2.3,1,False,,,,,,,,,,
+"model picks, live stations",20240725_0000088,2.5,3,True,19.7,-19.0,-1.66,34.83,32.297,0.0,0.02,3.0,340.0,
+"model picks, live stations",20240727_0000192,2.6,4,True,22.6,7.9,0.62,35.722,32.553,12.0,0.11,3.0,299.0,KO.HSY S; KO.HSY P
+"model picks, live stations",20240805_0000239,2.2,2,False,,,,,,,,,,
+"model picks, live stations",20240808_0000097,2.2,2,False,,,,,,,,,,
+"model picks, live stations",20240808_0000107,3.0,3,True,38.5,-12.7,2.58,34.571,32.321,5.0,1.39,3.0,353.0,
+"model picks, live stations",20240808_0000258,3.3,4,True,36.3,0.10000000000000142,-1.85,34.871,33.833,44.0,1.0,4.0,276.0,
+"model picks, live stations",20240809_0000014,2.6,5,True,25.1,-14.0,2.62,34.632,33.893,13.0,1.33,4.0,285.0,KO.LFK P
+"model picks, live stations",20240822_0000110,2.6,2,False,,,,,,,,,,
+"model picks, live stations",20240825_0000225,3.3,3,True,14.3,-33.0,-1.56,34.562,33.893,7.0,0.63,3.0,304.0,
+"model picks, live stations",20240829_0000037,2.5,4,True,9.2,7.0,0.56,34.992,33.143,44.0,0.82,4.0,223.0,
+"model picks, live stations",20240902_0000236,2.3,3,True,20.4,24.1,-0.31,35.111,33.193,41.0,0.51,3.0,174.0,
+"model picks, live stations",20240903_0000084,2.6,3,True,39.3,9.0,-1.95,35.221,32.163,39.0,0.57,3.0,339.0,
+"model picks, live stations",20240903_0000233,4.9,1,False,,,,,,,,,,
+"model picks, live stations",20240920_0000039,2.5,4,True,37.1,26.3,-3.82,34.35,32.987,44.0,0.39,3.0,324.0,GE.CSS S; GE.CSS P
+"model picks, live stations",20240920_0000065,3.0,6,True,43.3,30.0,-5.5,34.372,32.913,44.0,0.7,5.0,311.0,GE.CSS S; KO.EREN S; GE.CSS P
+"model picks, live stations",20240924_0000209,2.4,5,True,20.6,-24.8,-1.13,34.651,33.073,4.0,0.41,5.0,286.0,
+"model picks, live stations",20240928_0000205,4.3,4,True,5.4,32.5,0.81,34.582,32.543,43.0,0.83,4.0,323.0,
+"model picks, live stations",20241014_0000261,2.4,1,False,,,,,,,,,,
+"model picks, live stations",20241019_0000261,2.6,1,False,,,,,,,,,,
+"model picks, live stations",20241024_0000264,3.0,4,True,10.3,-15.7,-0.81,34.671,33.203,0.0,1.24,4.0,278.0,
+"model picks, live stations",20241028_0000222,3.8,6,True,12.7,18.3,0.74,35.211,34.283,44.0,1.18,5.0,268.0,KO.LFK P; KO.LEF S; KO.LFK S
+"model picks, live stations",20241104_0000268,2.7,5,True,10.6,10.1,-1.0,34.781,32.663,20.0,1.0,5.0,312.0,KO.MAGT S
+"model picks, live stations",20241116_0000090,3.3,4,True,51.5,-22.9,-8.42,34.271,32.133,0.0,0.72,3.0,340.0,KO.HSY S; GE.CSS S; KO.MAGT P
+"model picks, live stations",20241116_0000094,3.9,2,False,,,,,,,,,,
+"model picks, live stations",20241116_0000095,3.9,4,True,13.2,-12.8,0.72,34.421,32.667,0.0,0.92,4.0,329.0,KO.MAGT S
+"model picks, live stations",20241116_0000120,2.2,1,False,,,,,,,,,,
+"model picks, live stations",20241116_0000124,2.8,3,True,53.6,36.1,3.05,34.931,32.893,44.0,1.08,3.0,262.0,GE.CSS S
+"model picks, live stations",20241116_0000125,2.7,3,True,17.1,-8.0,-2.17,34.501,32.483,12.0,0.85,3.0,326.0,KO.MAGT S
+"model picks, live stations",20241116_0000127,2.3,2,False,,,,,,,,,,
+"model picks, live stations",20241117_0000098,3.9,4,True,60.8,-18.0,-7.09,34.402,32.083,0.0,1.21,4.0,339.0,
+"model picks, live stations",20241117_0000243,2.7,3,False,,,,,,,,,,
+"model picks, live stations",20241128_0000030,2.5,3,True,44.7,-5.0,-3.4,34.702,32.033,0.0,0.6,3.0,351.0,KO.LEF S
+"model picks, live stations",20241202_0000248,4.1,4,True,15.7,13.8,1.82,34.621,33.143,20.0,1.27,4.0,286.0,KO.LEF S
+"model picks, live stations",20241205_0000250,4.5,5,True,9.7,3.799999999999997,-0.28,34.641,33.873,43.0,0.94,5.0,283.0,
+"model picks, live stations",20241206_0000315,2.3,3,True,75.7,-1.0,3.18,34.832,32.853,44.0,0.89,3.0,290.0,
+"model picks, live stations",20241221_0000182,2.2,4,True,5.6,-0.7000000000000028,-0.26,35.062,34.353,39.0,0.92,4.0,290.0,
+"model picks, live stations",20241224_0000180,4.5,5,True,10.3,-10.0,1.38,34.702,32.043,0.0,0.35,5.0,343.0,KO.MAGT S
+"model picks, live stations",20241224_0000224,2.4,2,False,,,,,,,,,,
+"model picks, live stations",20241229_0000203,2.8,3,True,24.2,-3.0,4.23,34.801,33.383,4.0,0.12,3.0,263.0,KO.EREN S; KO.LEF S
+"model picks, live stations",20250114_0000166,2.7,3,True,14.4,-24.6,-1.56,34.381,32.153,4.0,0.4,3.0,339.0,
+"model picks, live stations",20250123_0000086,2.8,6,True,10.3,14.0,-1.43,35.671,32.513,44.0,1.34,6.0,302.0,
+"model picks, live stations",20250128_0000290,2.4,5,True,58.5,-26.0,1.72,34.802,33.143,44.0,1.16,5.0,263.0,KO.MAGT S
+"model picks, live stations",20250131_0000028,2.3,6,True,21.3,-7.0,0.14,34.801,31.983,0.0,0.62,6.0,340.0,KO.HSY S
+"model picks, live stations",20250203_0000332,2.4,4,True,66.3,-19.0,-5.81,34.652,31.983,0.0,1.17,4.0,351.0,
+"model picks, live stations",20250215_0000162,2.3,4,True,7.3,7.7,2.66,35.37,33.797,14.0,1.24,3.0,160.0,KO.LEF P; KO.EREN S; KO.LEF S
+"model picks, live stations",20250302_0000096,3.0,6,True,27.4,-14.6,-1.43,34.681,32.843,0.0,0.95,6.0,300.0,GE.CSS S
+"model picks, live stations",20250311_0000252,2.5,4,True,21.0,14.2,0.9,35.801,32.453,44.0,1.22,4.0,306.0,
+"model picks, live stations",20250320_0000238,2.6,4,True,15.7,-26.5,-2.44,34.301,33.293,8.0,0.47,4.0,307.0,
+"model picks, live stations",20250323_0000077,2.5,5,True,0.9,-3.1000000000000014,-0.76,34.991,33.373,44.0,0.71,5.0,163.0,
+"model picks, live stations",20250324_0000060,3.2,5,True,12.6,7.0,-0.86,34.741,32.923,44.0,0.85,5.0,289.0,
+"model picks, live stations",20250324_0000118,2.6,5,True,21.5,-18.0,-0.13,34.731,32.923,32.0,0.85,5.0,290.0,KO.MAGT S
+"model picks, live stations",20250401_0000038,3.1,4,True,13.6,-10.0,0.72,34.762,32.593,0.0,0.83,4.0,322.0,KO.MAGT S
+"model picks, live stations",20250415_0000162,2.5,5,True,30.8,-17.3,-3.14,34.571,33.093,0.0,1.11,5.0,292.0,
+"model picks, live stations",20250427_0000208,3.3,5,True,12.9,19.0,1.03,34.602,33.913,44.0,0.5,5.0,287.0,KO.LEF S
+"model picks, live stations",20250501_0000196,2.7,5,True,17.5,-6.0,0.98,34.802,32.843,44.0,0.8,5.0,294.0,
+"model picks, live stations",20250506_0000301,3.4,5,True,11.1,12.8,2.66,34.701,33.893,29.0,1.11,5.0,280.0,
+"model picks, live stations",20250510_0000044,3.3,5,True,25.1,10.700000000000003,-1.25,34.852,33.273,44.0,0.89,5.0,249.0,
+"model picks, live stations",20250519_0000274,2.5,6,True,9.5,4.0,-2.16,34.741,33.913,44.0,0.82,6.0,278.0,
+"model picks, live stations",20250523_0000026,2.5,6,True,13.2,-1.3999999999999986,-1.69,34.851,33.913,30.0,1.22,6.0,265.0,KO.EREN S
+"model picks, live stations",20250605_0000055,4.3,5,True,25.3,-17.0,-0.33,35.832,32.443,44.0,1.16,5.0,306.0,
+"model picks, live stations",20250611_0000019,2.3,5,True,15.8,27.5,1.08,35.381,33.473,44.0,1.15,5.0,182.0,KO.EREN S
+"model picks, live stations",20250623_0000117,4.3,1,False,,,,,,,,,,
+"model picks, live stations",20250710_0000114,2.6,4,True,21.2,-19.0,2.5,34.322,32.823,11.0,0.92,4.0,318.0,
+"model picks, live stations",20250714_0000059,2.5,5,True,28.0,-25.5,1.16,35.842,32.463,40.0,0.85,5.0,306.0,KO.HSY S
+"model picks, live stations",20250717_0000284,2.4,5,True,2.0,0.7000000000000028,-1.15,34.892,33.103,43.0,0.55,5.0,250.0,
+"model picks, live stations",20250725_0000051,2.3,6,True,15.0,3.200000000000003,-1.35,35.011,32.763,42.0,0.29,6.0,297.0,
+"model picks, live stations",20250801_0000198,2.4,4,True,20.1,-5.5,-1.48,34.811,33.961,31.0,0.4,4.0,272.0,
+"model picks, live stations",20250820_0000416,2.8,5,True,22.6,-29.0,1.11,35.46,33.737,44.0,1.09,4.0,187.0,KO.LEF S; KO.LEF P
+"model picks, live stations",20250830_0000109,2.3,4,True,63.2,-7.0,-5.53,34.771,32.043,0.0,0.54,4.0,339.0,
+"model picks, live stations",20250906_0000297,3.9,6,True,6.6,-0.10000000000000142,-1.25,34.801,33.203,43.0,1.04,6.0,260.0,
+"model picks, live stations",20250915_0000087,2.3,1,False,,,,,,,,,,
+"model picks, live stations",20250928_0000457,2.3,1,False,,,,,,,,,,
+"model picks, live stations",20251001_0000182,2.5,6,True,27.5,27.0,-1.85,35.121,33.843,44.0,1.05,6.0,216.0,
+"model picks, live stations",20251014_0000079,2.3,1,False,,,,,,,,,,
+"model picks, live stations",20251024_0000148,2.5,4,True,2.2,-7.9,0.45,34.921,34.191,4.0,0.93,4.0,275.0,
+"model picks, live stations",20251025_0000005,2.3,4,True,19.7,-15.0,0.09,34.902,33.383,32.0,1.02,4.0,239.0,
+"model picks, live stations",20251025_0000185,2.3,6,True,15.3,10.0,-3.01,35.081,33.913,43.0,0.96,6.0,230.0,KO.LEF S
+"model picks, live stations",20251112_0000180,5.2,6,True,16.6,-10.2,-1.57,34.681,32.363,0.0,0.93,6.0,332.0,KO.HSY S

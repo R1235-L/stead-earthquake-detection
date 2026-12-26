@@ -1,0 +1,4 @@
+case,events,located,median_error_km,within_10_km,within_20_km,p90_error_km,median_abs_depth_err_km,median_abs_origin_err_s,median_gap_deg
+"analyst picks, all stations",114,111,8.6,0.577,0.874,21.0,9.5,0.87,182.0
+"model picks, all stations",114,111,10.4,0.468,0.793,28.3,9.5,1.11,195.0
+"model picks, live stations",112,77,17.1,0.182,0.558,52.34,12.8,1.43,294.0

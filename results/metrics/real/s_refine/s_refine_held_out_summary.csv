@@ -1,0 +1,7 @@
+set,S timed at,S compared,S given,within_0.5_s,within_1_s,median_abs_s,median_signed_s,off_by_2_s_or_more,P unchanged
+"Geological Survey package, 2023-2025",peak (before),130,130,0.454,0.654,0.59,0.315,0.123,True
+"Geological Survey package, 2023-2025",rising edge 0.5 (after),130,130,0.523,0.708,0.47,-0.01,0.123,True
+"raw test, October 2026 (whole 4 min)",peak (before),34,34,0.353,0.529,0.939,0.317,0.382,True
+"raw test, October 2026 (whole 4 min)",rising edge 0.5 (after),34,34,0.294,0.471,1.116,0.06,0.353,True
+both sets,peak (before),164,164,0.433,0.628,0.685,0.315,0.177,True
+both sets,rising edge 0.5 (after),164,164,0.476,0.659,0.585,0.005,0.171,True

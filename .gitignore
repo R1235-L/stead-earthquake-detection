@@ -1,0 +1,35 @@
+# Data and heavy files: STEAD is 98 GB, and the real-station recordings are not redistributed here
+*.hdf5
+*.h5
+*.zip
+*.npy
+*.npz
+*.mseed
+data/*
+!data/README.md
+
+# Model weights: the small PyTorch models are published; the Random Forest (50 MB pickle) and the
+# two Cyprus fine-tunings (not adopted) are not
+models/random_forest.joblib
+models/cnn_bilstm_phase_cyprus*.pt
+
+# Python and notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+
+# Kaggle upload staging folder (rebuilt by kaggle/prepare_upload.py)
+kaggle/_upload/
+
+# Flask app cache (rebuilt automatically)
+app/stead_cache.npz
+
+# Not published: old versions, working exports, personal and internal documents
+archive/
+exports/
+docs/logbook/
+docs/SESSION_HANDOFF.md
+
+# Internship report: kept private until it has been graded (similarity checkers index public pages)
+rapport/

@@ -1,0 +1,4 @@
+test,missed earthquakes,false alarms,f1
+original traces,8,16,0.997
+same 3 s taper on all traces,5,22,0.9966
+first and last 1 s set to zero,5,19,0.997

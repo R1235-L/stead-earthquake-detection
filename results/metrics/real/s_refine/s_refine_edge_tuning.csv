@@ -1,0 +1,5 @@
+setting,S,within_0.5_s,within_1_s,median_abs_s,median_signed_s,off_by_2_s_or_more
+model S (no refinement),811,0.52,0.709,0.452,0.283,0.109
+rising edge of the S curve at 0.3 x peak,811,0.522,0.745,0.467,-0.182,0.092
+rising edge of the S curve at 0.5 x peak,811,0.555,0.752,0.435,-0.032,0.089
+rising edge of the S curve at 0.7 x peak,811,0.554,0.748,0.412,0.068,0.095

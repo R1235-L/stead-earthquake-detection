@@ -1,0 +1,17 @@
+set,distance,model,S analyst,S within 0.5 s,S within 1 s,S off by 2 s or more,S missing,S median abs error (s),S median signed error (s)
+2 Geological Survey package,< 50 km,Cyprus fine-tuned,31,0.581,0.903,0.032,0.0,0.355,0.03
+2 Geological Survey package,< 50 km,regional model (app now),31,0.581,0.806,0.0,0.0,0.24,0.06
+2 Geological Survey package,50-100 km,Cyprus fine-tuned,66,0.515,0.682,0.136,0.03,0.427,0.19
+2 Geological Survey package,50-100 km,regional model (app now),66,0.455,0.652,0.136,0.015,0.57,0.31
+2 Geological Survey package,100-150 km,Cyprus fine-tuned,30,0.267,0.433,0.167,0.067,1.035,0.93
+2 Geological Survey package,100-150 km,regional model (app now),30,0.3,0.467,0.2,0.033,1.09,0.96
+2 Geological Survey package,>= 150 km,Cyprus fine-tuned,6,0.333,0.5,0.333,0.0,0.83,0.295
+2 Geological Survey package,>= 150 km,regional model (app now),6,0.333,0.5,0.167,0.167,0.62,0.08
+3 Cyprus test earthquakes,< 50 km,Cyprus fine-tuned,240,0.704,0.846,0.042,0.008,0.25,0.126
+3 Cyprus test earthquakes,< 50 km,regional model (app now),239,0.64,0.782,0.054,0.013,0.297,0.149
+3 Cyprus test earthquakes,50-100 km,Cyprus fine-tuned,315,0.514,0.654,0.117,0.016,0.455,0.159
+3 Cyprus test earthquakes,50-100 km,regional model (app now),312,0.478,0.628,0.147,0.035,0.51,0.3
+3 Cyprus test earthquakes,100-150 km,Cyprus fine-tuned,109,0.477,0.67,0.165,0.028,0.518,0.32
+3 Cyprus test earthquakes,100-150 km,regional model (app now),107,0.402,0.589,0.168,0.065,0.62,0.608
+3 Cyprus test earthquakes,>= 150 km,Cyprus fine-tuned,65,0.385,0.723,0.031,0.123,0.56,-0.01
+3 Cyprus test earthquakes,>= 150 km,regional model (app now),58,0.414,0.707,0.034,0.086,0.615,0.03

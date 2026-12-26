@@ -1,0 +1,41 @@
+segment,station,magnitude,distance_km,model,detected,max_p,windows_covering_p,windows_detecting,latency_s
+event_00,EREN,3.3,128.5,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.99898463,12,11,8.427582263946533
+event_00,EREN,3.3,128.5,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9981706142425537,12,11,8.427582263946533
+event_01,LEF,3.1,32.4,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.99995387,12,12,4.15102481842041
+event_01,LEF,3.1,32.4,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999394416809082,12,12,4.15102481842041
+event_02,LEF,3.2,111.5,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.99995196,12,11,5.777224063873291
+event_02,LEF,3.2,111.5,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999024868011475,12,10,10.777224063873291
+event_03,HSY,3.3,29.4,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.99995327,12,11,7.683566093444824
+event_03,HSY,3.3,29.4,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999517202377319,12,11,7.683566093444824
+event_04,EREN,3.5,64.2,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.9999074,12,11,8.164344072341919
+event_04,EREN,3.5,64.2,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999711513519287,12,11,8.164344072341919
+event_05,LEF,3.1,49.4,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.9999801,12,11,6.233994960784912
+event_05,LEF,3.1,49.4,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999901056289673,12,11,6.233994960784912
+event_06,LEF,3.1,37.9,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.99997175,12,12,2.9124109745025635
+event_06,LEF,3.1,37.9,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999505281448364,12,11,7.9124109745025635
+event_07,LEF,3.7,97.2,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.9999651,12,11,8.527701139450073
+event_07,LEF,3.7,97.2,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999581575393677,12,11,8.527701139450073
+event_08,LEF,3.9,69.3,"Model 3 v2: CNN + BiLSTM, realistic shifts",False,,0,0,
+event_08,LEF,3.9,69.3,Model 3 v3: CNN + BiLSTM + P/S picking,False,,0,0,
+event_09,EREN,3.7,129.3,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.9962627,12,9,17.694575786590576
+event_09,EREN,3.7,129.3,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9882204532623291,12,11,7.694575786590576
+event_10,MAGT,3.7,57.8,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.9998111,12,11,4.836058139801025
+event_10,MAGT,3.7,57.8,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999818801879883,12,11,4.836058139801025
+event_11,LEF,3.7,52.9,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.99992514,12,12,0.8074328899383545
+event_11,LEF,3.7,52.9,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999492168426514,12,12,0.8074328899383545
+event_12,LEF,3.7,37.7,"Model 3 v2: CNN + BiLSTM, realistic shifts",False,,0,0,
+event_12,LEF,3.7,37.7,Model 3 v3: CNN + BiLSTM + P/S picking,False,,0,0,
+event_13,LEF,3.7,37.6,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.9999207,12,11,7.458527088165283
+event_13,LEF,3.7,37.6,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9998912811279297,12,11,7.458527088165283
+event_14,EREN,4.3,107.1,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.99910104,12,11,6.471729040145874
+event_14,EREN,4.3,107.1,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9984514713287354,12,11,6.471729040145874
+event_15,LEF,4.5,84.2,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.999912,12,11,5.392080783843994
+event_15,LEF,4.5,84.2,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999339580535889,12,11,5.392080783843994
+event_16,LEF,4.8,139.6,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.99996245,12,12,3.6253387928009033
+event_16,LEF,4.8,139.6,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999817609786987,12,12,3.6253387928009033
+event_17,MAGT,4.5,68.3,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.99988794,12,11,7.755050897598267
+event_17,MAGT,4.5,68.3,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9998513460159302,12,11,7.755050897598267
+event_18,LEF,5.2,48.5,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.9995783,12,11,6.456439018249512
+event_18,LEF,5.2,48.5,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9998899698257446,12,11,6.456439018249512
+event_19,LEF,5.3,40.2,"Model 3 v2: CNN + BiLSTM, realistic shifts",True,0.9997874,12,11,7.887415170669556
+event_19,LEF,5.3,40.2,Model 3 v3: CNN + BiLSTM + P/S picking,True,0.9999738931655884,12,11,7.887415170669556

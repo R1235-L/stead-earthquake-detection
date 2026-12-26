@@ -1,0 +1,9 @@
+set,model,recordings,found,P median abs error (s),P within 0.5 s,S analyst,S within 0.5 s,S within 1 s,S off by 2 s or more,S missing,S median abs error (s),S median signed error (s),false alarms
+1 raw test Oct 2026,Cyprus fine-tuned,108,0.889,0.355,0.562,38.0,0.342,0.474,0.316,0.079,0.918,0.28,
+1 raw test Oct 2026,regional model (app now),108,0.843,0.375,0.549,37.0,0.324,0.486,0.351,0.081,0.939,0.317,
+"1 raw test Oct 2026, quiet recordings",Cyprus fine-tuned,60,,,,,,,,,,,2.0
+"1 raw test Oct 2026, quiet recordings",regional model (app now),60,,,,,,,,,,,1.0
+2 Geological Survey package,Cyprus fine-tuned,169,0.976,0.18,0.739,133.0,0.481,0.662,0.113,0.023,0.515,0.3,
+2 Geological Survey package,regional model (app now),169,0.976,0.17,0.764,133.0,0.444,0.639,0.12,0.023,0.59,0.315,
+3 Cyprus test earthquakes,Cyprus fine-tuned,288,0.983,0.087,0.862,283.0,0.541,0.707,0.081,0.018,0.423,0.151,
+3 Cyprus test earthquakes,regional model (app now),288,0.979,0.089,0.872,282.0,0.518,0.681,0.085,0.028,0.445,0.253,

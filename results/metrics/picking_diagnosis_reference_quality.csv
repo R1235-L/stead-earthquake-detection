@@ -1,0 +1,13 @@
+phase,by,group,traces,correct_0.5s,correct_1s
+P,status,autopicker,9649,0.9869,0.9926
+P,status,manual,63052,0.927,0.9607
+P,weight,<= 0.5,23079,0.8756,0.9421
+P,weight,0.5-0.7,22357,0.9539,0.9671
+P,weight,0.7-0.9,10113,0.968,0.9843
+P,weight,> 0.9,17144,0.9705,0.9814
+S,status,autopicker,19616,0.8874,0.921
+S,status,manual,53085,0.8938,0.9582
+S,weight,<= 0.5,16860,0.7955,0.9164
+S,weight,0.5-0.7,26836,0.9054,0.9417
+S,weight,0.7-0.9,15830,0.9195,0.9631
+S,weight,> 0.9,13168,0.9557,0.9837

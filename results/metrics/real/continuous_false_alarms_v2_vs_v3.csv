@@ -1,0 +1,59 @@
+segment,kind,model,hours,triggers,unexplained
+event_00,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,1,0
+event_00,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9666666666666667,1,0
+event_01,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,2,0
+event_01,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,1,0
+event_02,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,2,0
+event_02,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,2,0
+event_03,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,3,1
+event_03,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9666666666666667,3,2
+event_04,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,1,0
+event_04,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,2,1
+event_05,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,4,0
+event_05,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,4,0
+event_06,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9486111111111111,18,0
+event_06,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9486111111111111,16,0
+event_07,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,2,0
+event_07,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9666666666666667,1,0
+event_08,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.5069444444444444,0,0
+event_08,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.5069444444444444,0,0
+event_09,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,1,0
+event_09,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,1,0
+event_10,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,2,0
+event_10,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,2,0
+event_11,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8625,41,4
+event_11,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.8625,34,2
+event_12,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8625,37,2
+event_12,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.8625,34,3
+event_13,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8625,42,3
+event_13,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.8625,33,3
+event_14,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8986111111111111,1,0
+event_14,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.8986111111111111,1,0
+event_15,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,5,2
+event_15,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,6,2
+event_16,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,2,0
+event_16,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9666666666666667,2,0
+event_17,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,2,0
+event_17,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,2,0
+event_18,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8541666666666666,16,2
+event_18,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.8541666666666666,16,1
+event_19,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8875,28,3
+event_19,event,Model 3 v3: CNN + BiLSTM + P/S picking,0.8875,26,4
+random_00,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9486111111111111,0,0
+random_00,random,Model 3 v3: CNN + BiLSTM + P/S picking,0.9486111111111111,2,0
+random_01,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,0,0
+random_01,random,Model 3 v3: CNN + BiLSTM + P/S picking,0.9666666666666667,0,0
+random_03,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,0,0
+random_03,random,Model 3 v3: CNN + BiLSTM + P/S picking,0.9666666666666667,0,0
+random_04,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.0875,0,0
+random_04,random,Model 3 v3: CNN + BiLSTM + P/S picking,0.0875,0,0
+random_05,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,0,0
+random_05,random,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,0,0
+random_06,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,0,0
+random_06,random,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,0,0
+random_07,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,0,0
+random_07,random,Model 3 v3: CNN + BiLSTM + P/S picking,0.9666666666666667,0,0
+random_08,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,0,0
+random_08,random,Model 3 v3: CNN + BiLSTM + P/S picking,0.9847222222222223,0,0
+random_09,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9166666666666666,0,0
+random_09,random,Model 3 v3: CNN + BiLSTM + P/S picking,0.9166666666666666,0,0

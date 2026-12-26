@@ -1,0 +1,16 @@
+group,setting,traces,P_correct_0.5s,P_correct_1s,P_missing,S_correct_0.5s,S_correct_1s,S_missing,P_median_abs_err_s,S_median_abs_err_s,extra_events_per_record,P_missing_no_detecting_window,P_missing_too_few_votes
+>= 150 km,single window (60 s trace),500,0.864,0.93,0.044,0.73,0.876,0.084,0.09,0.15,0.0,0.0,0.0
+>= 150 km,"engine before 2026-10-17 fixes, step 5 s",500,0.828,0.892,0.076,0.564,0.676,0.266,0.12,0.16,0.026,0.008,0.068
+>= 150 km,engine step 5 s (app),500,0.83,0.894,0.074,0.662,0.798,0.15,0.12,0.15,0.026,0.008,0.066
+>= 150 km,"engine step 1 s (app, short records)",500,0.856,0.922,0.042,0.686,0.828,0.116,0.12,0.153,0.02,0.006,0.036
+>= 150 km,"engine step 1 s, threshold 0.15",500,0.86,0.93,0.014,0.734,0.892,0.032,0.12,0.16,0.048,0.006,0.008
+Mediterranean,single window (60 s trace),500,0.808,0.894,0.052,0.644,0.764,0.14,0.09,0.145,0.0,0.0,0.0
+Mediterranean,"engine before 2026-10-17 fixes, step 5 s",500,0.704,0.79,0.148,0.482,0.572,0.352,0.12,0.145,0.014,0.014,0.134
+Mediterranean,engine step 5 s (app),500,0.704,0.79,0.148,0.538,0.636,0.284,0.12,0.14,0.014,0.014,0.134
+Mediterranean,"engine step 1 s (app, short records)",500,0.756,0.848,0.066,0.614,0.72,0.2,0.12,0.13,0.01,0.008,0.058
+Mediterranean,"engine step 1 s, threshold 0.15",500,0.788,0.898,0.022,0.684,0.81,0.046,0.12,0.16,0.048,0.008,0.014
+random,single window (60 s trace),500,0.944,0.966,0.024,0.908,0.964,0.022,0.03,0.07,0.0,0.0,0.0
+random,"engine before 2026-10-17 fixes, step 5 s",500,0.83,0.852,0.108,0.78,0.816,0.174,0.04,0.062,0.02,0.006,0.102
+random,engine step 5 s (app),500,0.866,0.888,0.072,0.842,0.884,0.104,0.04,0.0602,0.02,0.006,0.066
+random,"engine step 1 s (app, short records)",500,0.904,0.928,0.026,0.888,0.932,0.056,0.04,0.0623,0.07,0.0,0.026
+random,"engine step 1 s, threshold 0.15",500,0.91,0.934,0.02,0.902,0.948,0.032,0.04,0.07,0.1,0.0,0.02

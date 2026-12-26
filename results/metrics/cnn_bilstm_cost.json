@@ -1,0 +1,9 @@
+{
+  "model_file_mb": 0.36,
+  "n_parameters": 86626,
+  "inference_ms_per_trace": 0.103,
+  "device": "cuda",
+  "train_seconds_total": 1481.5,
+  "epochs_run": 24,
+  "best_epoch": 20
+}

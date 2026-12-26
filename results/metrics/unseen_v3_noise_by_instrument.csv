@@ -1,0 +1,6 @@
+receiver_type,traces,false_alarms,mean_probability,false_alarm_rate
+BH,3235,37,0.01367,0.01144
+EH,2160,4,0.00322,0.00185
+HH,9783,59,0.00768,0.00603
+HN,6032,0,6e-05,0.0
+SH,262,5,0.01877,0.01908

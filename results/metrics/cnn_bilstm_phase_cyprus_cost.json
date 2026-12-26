@@ -1,0 +1,11 @@
+{
+  "model_file_mb": 0.86,
+  "n_parameters": 209125,
+  "device": "cuda",
+  "train_seconds_total": 136.10000000000002,
+  "epochs_run": 8,
+  "best_epoch": 4,
+  "cyprus_train_recordings": 1195,
+  "windows_per_epoch": 17925,
+  "smoke": 0
+}

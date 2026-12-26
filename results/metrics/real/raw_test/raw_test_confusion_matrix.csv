@@ -1,0 +1,3 @@
+,model: earthquake,model: noise
+truth: earthquake (analyst P),91,17
+truth: noise (no catalogued earthquake),1,59

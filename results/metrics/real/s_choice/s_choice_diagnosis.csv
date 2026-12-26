@@ -1,0 +1,140 @@
+set,file,distance_km,error_s,kind,near_votes,chosen_votes,near_vote_ratio,near_height,clusters
+Cyprus train,20240103_0000328_CQ.AKMS.mseed,30.9,-2.02,only a weak cluster (too few votes) within 1 s,1,41,0.02,0.154,2
+Cyprus train,20240103_0000328_CQ.ALEF.mseed,49.9,-3.65,only a weak cluster (too few votes) within 1 s,9,30,0.3,0.191,4
+Cyprus train,20240103_0000328_KO.IKL.mseed,203.4,3.29,no S cluster within 1 s,0,27,0.0,,1
+Cyprus train,20240103_0000328_CQ.XYLS.mseed,67.8,3.34,no S cluster within 1 s,0,46,0.0,,2
+Cyprus train,20240131_0000094_CQ.ASGA.mseed,77.0,2.11,only a weak cluster (too few votes) within 1 s,11,32,0.34,0.232,2
+Cyprus train,20240201_0000163_CQ.NATA.mseed,41.7,2.49,a passing cluster within 1 s of the analyst S,24,40,0.6,0.179,2
+Cyprus train,20240225_0000196_CQ.AKMS.mseed,139.8,2.82,only a weak cluster (too few votes) within 1 s,1,28,0.04,0.252,3
+Cyprus train,20240225_0000196_CQ.APOL.mseed,100.0,2.05,only a weak cluster (too few votes) within 1 s,5,16,0.31,0.194,3
+Cyprus train,20240225_0000297_CQ.ATHA.mseed,131.8,2.91,no S cluster within 1 s,0,39,0.0,,2
+Cyprus train,20240314_0000113_CQ.ATHA.mseed,19.6,2.42,no S cluster within 1 s,0,50,0.0,,2
+Cyprus train,20240314_0000113_CQ.TROD.mseed,67.9,-8.63,no S cluster within 1 s,0,44,0.0,,2
+Cyprus train,20240430_0000329_CQ.MVOU.mseed,111.6,-2.59,only a weak cluster (too few votes) within 1 s,6,30,0.2,0.189,2
+Cyprus train,20240430_0000329_CQ.NATA.mseed,65.1,2.2,a passing cluster within 1 s of the analyst S,23,30,0.77,0.274,4
+Cyprus train,20240528_0000271_CQ.NATA.mseed,125.3,2.14,no S cluster within 1 s,0,40,0.0,,1
+Cyprus train,20240528_0000271_CQ.TROD.mseed,98.9,-11.87,no S cluster within 1 s,0,44,0.0,,2
+Cyprus train,20240712_0000087_CQ.XYLS.mseed,81.7,-3.04,only a weak cluster (too few votes) within 1 s,4,19,0.21,0.187,3
+Cyprus train,20240825_0000225_KO.HSY.mseed,103.5,2.38,no S cluster within 1 s,0,46,0.0,,3
+Cyprus train,20240903_0000084_GE.CSS.mseed,104.1,2.57,only a weak cluster (too few votes) within 1 s,12,26,0.46,0.182,2
+Cyprus train,20240903_0000084_KO.HSY.mseed,67.4,3.08,no S cluster within 1 s,0,44,0.0,,3
+Cyprus train,20240903_0000084_CQ.NATA.mseed,82.8,2.36,a passing cluster within 1 s of the analyst S,17,21,0.81,0.162,3
+Cyprus train,20240920_0000039_KO.MAGT.mseed,85.2,4.86,no S cluster within 1 s,0,34,0.0,,2
+Cyprus train,20240920_0000039_CQ.MVOU.mseed,57.8,-3.09,no S cluster within 1 s,0,44,0.0,,1
+Cyprus train,20241028_0000222_KO.LFK.mseed,78.9,3.22,no S cluster within 1 s,0,51,0.0,,2
+Cyprus train,20241028_0000222_KO.MAGT.mseed,49.5,2.64,no S cluster within 1 s,0,51,0.0,,2
+Cyprus train,20241116_0000090_KO.LEF.mseed,67.0,6.2,no S cluster within 1 s,0,45,0.0,,6
+Cyprus train,20241116_0000090_CQ.XYLS.mseed,67.1,-4.58,no S cluster within 1 s,0,21,0.0,,5
+Cyprus train,20241116_0000094_KO.MAGT.mseed,136.9,7.15,no S cluster within 1 s,0,17,0.0,,3
+Cyprus train,20241116_0000094_CQ.MVOU.mseed,109.4,2.98,no S cluster within 1 s,0,42,0.0,,2
+Cyprus train,20241116_0000094_CQ.NATA.mseed,28.3,2.12,no S cluster within 1 s,0,50,0.0,,2
+Cyprus train,20241116_0000095_CQ.MVOU.mseed,109.9,2.52,a passing cluster within 1 s of the analyst S,43,44,0.98,0.318,2
+Cyprus train,20241116_0000120_GE.CSS.mseed,68.8,2.68,only a weak cluster (too few votes) within 1 s,1,49,0.02,0.186,4
+Cyprus train,20241116_0000120_CQ.XYLS.mseed,53.5,3.71,only a weak cluster (too few votes) within 1 s,2,50,0.04,0.187,4
+Cyprus train,20241116_0000124_KO.HSY.mseed,97.6,-3.76,no S cluster within 1 s,0,27,0.0,,4
+Cyprus train,20241116_0000124_CQ.NATA.mseed,30.4,-2.95,only a weak cluster (too few votes) within 1 s,10,21,0.48,0.198,4
+Cyprus train,20241116_0000125_CQ.NATA.mseed,28.8,-4.41,a passing cluster within 1 s of the analyst S,17,20,0.85,0.188,2
+Cyprus train,20241116_0000125_CQ.TROD.mseed,49.6,3.57,no S cluster within 1 s,0,50,0.0,,1
+Cyprus train,20241116_0000127_KO.LEF.mseed,68.5,3.64,only a weak cluster (too few votes) within 1 s,4,44,0.09,0.191,5
+Cyprus train,20241229_0000203_CQ.ALEF.mseed,104.9,2.07,a passing cluster within 1 s of the analyst S,39,43,0.91,0.188,3
+Cyprus train,20241229_0000203_CQ.ATHA.mseed,57.6,4.88,only a weak cluster (too few votes) within 1 s,4,46,0.09,0.18,3
+Cyprus train,20241229_0000203_KO.EREN.mseed,113.3,4.51,no S cluster within 1 s,0,35,0.0,,2
+Cyprus train,20241229_0000203_CQ.TROD.mseed,72.2,4.66,no S cluster within 1 s,0,37,0.0,,5
+Cyprus train,20241229_0000203_CQ.XYLS.mseed,62.6,2.44,no S cluster within 1 s,0,48,0.0,,2
+Cyprus train,20250128_0000290_KO.LEF.mseed,16.0,2.52,no S cluster within 1 s,0,50,0.0,,1
+Cyprus train,20250131_0000028_CQ.ALEF.mseed,50.0,2.44,no S cluster within 1 s,0,49,0.0,,1
+Cyprus train,20250131_0000028_CQ.MVOU.mseed,139.7,4.2,no S cluster within 1 s,0,34,0.0,,2
+Cyprus train,20250215_0000162_KO.HSY.mseed,57.2,5.58,no S cluster within 1 s,0,39,0.0,,1
+Cyprus train,20250215_0000162_KO.IKL.mseed,99.0,2.09,no S cluster within 1 s,0,45,0.0,,1
+Cyprus train,20250215_0000162_KO.MAGT.mseed,23.7,2.18,no S cluster within 1 s,0,27,0.0,,3
+Cyprus train,20250401_0000038_KO.MAGT.mseed,118.2,7.94,no S cluster within 1 s,0,31,0.0,,3
+Cyprus train,20250519_0000274_CQ.TROD.mseed,95.9,3.08,only a weak cluster (too few votes) within 1 s,1,45,0.02,0.17,4
+Cyprus train,20250523_0000026_CQ.TROD.mseed,90.6,2.2,no S cluster within 1 s,0,43,0.0,,1
+Cyprus train,20250830_0000109_CQ.NATA.mseed,62.0,2.36,no S cluster within 1 s,0,50,0.0,,1
+Cyprus train,20250915_0000087_CQ.MVOU.mseed,151.6,2.31,no S cluster within 1 s,0,35,0.0,,4
+Cyprus train,20250928_0000457_CQ.TROD.mseed,96.0,2.97,no S cluster within 1 s,0,40,0.0,,3
+Cyprus train,20251024_0000148_CQ.TROD.mseed,122.9,3.88,no S cluster within 1 s,0,28,0.0,,4
+Cyprus train,20251024_0000148_CQ.XYLS.mseed,106.7,2.26,no S cluster within 1 s,0,43,0.0,,2
+Cyprus train,20251112_0000196_CQ.TROD.mseed,29.1,-2.36,only a weak cluster (too few votes) within 1 s,1,34,0.03,0.162,3
+Cyprus train,20251112_0000277_KO.LFK.mseed,110.9,-7.19,a passing cluster within 1 s of the analyst S,44,49,0.9,0.713,4
+Cyprus train,20251112_0000298_CQ.MVOU.mseed,100.2,3.5,no S cluster within 1 s,0,44,0.0,,2
+Cyprus train,20251112_0000300_CQ.MVOU.mseed,94.5,3.45,no S cluster within 1 s,0,45,0.0,,1
+Cyprus train,20251112_0000303_CQ.NATA.mseed,7.0,12.4,only a weak cluster (too few votes) within 1 s,14,14,1.0,0.34,3
+Cyprus train,20251112_0000322_CQ.ASGA.mseed,62.8,2.73,only a weak cluster (too few votes) within 1 s,2,53,0.04,0.329,2
+Cyprus train,20251112_0000322_CQ.NATA.mseed,12.8,14.65,no S cluster within 1 s,0,24,0.0,,3
+Cyprus train,20251112_0000357_CQ.XYLS.mseed,44.0,2.03,no S cluster within 1 s,0,51,0.0,,1
+Cyprus train,20251112_0000435_CQ.ALEF.mseed,41.4,-2.26,no S cluster within 1 s,0,51,0.0,,2
+Cyprus train,20251112_0000435_CQ.NATA.mseed,2.2,-2.67,only a weak cluster (too few votes) within 1 s,8,42,0.19,0.162,4
+Cyprus train,20251112_0000441_KO.LEF.mseed,40.4,-2.47,no S cluster within 1 s,0,36,0.0,,2
+Cyprus train,20251112_0000441_CQ.NATA.mseed,4.6,2.07,no S cluster within 1 s,0,37,0.0,,2
+Cyprus train,20251112_0000546_CQ.AKMS.mseed,34.0,13.72,a passing cluster within 1 s of the analyst S,23,29,0.79,0.272,2
+Cyprus train,20251112_0000546_CQ.ALEF.mseed,36.4,14.76,a passing cluster within 1 s of the analyst S,22,23,0.96,0.246,2
+Cyprus train,20251113_0000338_KO.LEF.mseed,54.7,-2.41,only a weak cluster (too few votes) within 1 s,3,46,0.07,0.164,3
+Cyprus train,20251119_0000075_CQ.ALEF.mseed,35.3,-2.58,no S cluster within 1 s,0,37,0.0,,3
+Cyprus train,20251203_0000090_KO.LEF.mseed,45.5,-3.07,no S cluster within 1 s,0,21,0.0,,2
+Cyprus train,20251204_0000030_GE.CSS.mseed,48.4,2.41,a passing cluster within 1 s of the analyst S,37,46,0.8,0.363,3
+Cyprus train,20251204_0000030_CQ.PARA.mseed,113.1,3.81,no S cluster within 1 s,0,36,0.0,,3
+Cyprus train,20251204_0000286_GE.CSS.mseed,65.1,4.16,no S cluster within 1 s,0,46,0.0,,2
+Cyprus train,20251204_0000286_KO.LEF.mseed,41.7,2.79,no S cluster within 1 s,0,49,0.0,,3
+Cyprus train,20251204_0000286_CQ.XYLS.mseed,44.9,3.0,no S cluster within 1 s,0,38,0.0,,4
+Cyprus train,20251204_0000316_CQ.NATA.mseed,17.5,-2.52,no S cluster within 1 s,0,24,0.0,,1
+Cyprus train,20251204_0000316_CQ.XYLS.mseed,46.0,2.28,no S cluster within 1 s,0,46,0.0,,3
+Cyprus train,20251205_0000243_KO.HSY.mseed,56.0,3.2,no S cluster within 1 s,0,31,0.0,,2
+Cyprus train,20251205_0000243_CQ.NATA.mseed,58.7,2.51,no S cluster within 1 s,0,30,0.0,,3
+Cyprus train,20251205_0000243_CQ.PARA.mseed,78.9,2.01,only a weak cluster (too few votes) within 1 s,2,50,0.04,0.368,2
+Cyprus train,20251206_0000280_CQ.TROD.mseed,38.9,2.04,no S cluster within 1 s,0,60,0.0,,3
+Cyprus train,20251208_0000133_CQ.ATHA.mseed,70.7,2.32,no S cluster within 1 s,0,41,0.0,,2
+Cyprus train,20251208_0000133_CQ.NATA.mseed,16.9,-2.79,a passing cluster within 1 s of the analyst S,23,37,0.62,0.197,2
+Cyprus train,20251211_0000398_KO.HSY.mseed,79.4,4.45,no S cluster within 1 s,0,43,0.0,,2
+Cyprus train,20251211_0000398_CQ.TROD.mseed,81.4,3.11,only a weak cluster (too few votes) within 1 s,1,44,0.02,0.19,4
+Cyprus train,20251212_0000340_KO.LFK.mseed,98.6,3.56,no S cluster within 1 s,0,54,0.0,,3
+Cyprus train,20251212_0000344_CQ.XYLS.mseed,44.4,2.14,no S cluster within 1 s,0,50,0.0,,1
+Cyprus train,20251222_0000254_CQ.DERY.mseed,65.2,2.35,no S cluster within 1 s,0,42,0.0,,2
+Cyprus train,20251223_0000012_CQ.ALEF.mseed,33.5,-2.19,a passing cluster within 1 s of the analyst S,34,40,0.85,0.201,2
+Cyprus train,20251224_0000027_CQ.APOL.mseed,69.2,2.3,no S cluster within 1 s,0,53,0.0,,1
+Cyprus train,20251224_0000027_CQ.NATA.mseed,98.6,3.25,no S cluster within 1 s,0,72,0.0,,2
+Cyprus train,20251224_0000027_CQ.TROD.mseed,86.4,4.72,only a weak cluster (too few votes) within 1 s,5,33,0.15,0.255,3
+Cyprus train,20251229_0000039_CQ.AKMS.mseed,66.0,2.39,only a weak cluster (too few votes) within 1 s,1,47,0.02,0.179,2
+Cyprus train,20251229_0000039_KO.LFK.mseed,84.9,3.28,no S cluster within 1 s,0,43,0.0,,3
+Cyprus train,20251229_0000039_CQ.XYLS.mseed,36.9,2.59,a passing cluster within 1 s of the analyst S,40,52,0.77,0.321,2
+Cyprus train,20260103_0000124_KO.LEF.mseed,44.8,-3.21,a passing cluster within 1 s of the analyst S,26,41,0.63,0.19,3
+Cyprus train,20260108_0000163_CQ.ALEF.mseed,37.2,-2.56,no S cluster within 1 s,0,47,0.0,,2
+Cyprus train,20260108_0000163_CQ.ASGA.mseed,55.9,-2.61,a passing cluster within 1 s of the analyst S,48,50,0.96,0.429,3
+Cyprus train,20260108_0000163_CQ.ATHA.mseed,77.7,2.45,no S cluster within 1 s,0,45,0.0,,2
+Cyprus train,20260122_0000142_CQ.TROD.mseed,66.5,2.53,only a weak cluster (too few votes) within 1 s,2,39,0.05,0.187,4
+Cyprus train,20260126_0000341_CQ.AKMS.mseed,131.0,2.31,no S cluster within 1 s,0,38,0.0,,1
+Cyprus train,20260127_0000467_CQ.PARA.mseed,33.7,2.4,a passing cluster within 1 s of the analyst S,45,52,0.87,0.453,2
+Cyprus train,20260128_0000142_CQ.NATA.mseed,60.1,-8.34,a passing cluster within 1 s of the analyst S,15,17,0.88,0.28,4
+Cyprus train,20260128_0000142_CQ.TROD.mseed,27.3,-3.08,only a weak cluster (too few votes) within 1 s,2,24,0.08,0.236,3
+Cyprus train,20260131_0000167_CQ.TROD.mseed,1.6,-4.28,only a weak cluster (too few votes) within 1 s,1,39,0.03,0.175,2
+Cyprus train,20260330_0000319_CQ.ASGA.mseed,52.3,4.51,no S cluster within 1 s,0,56,0.0,,3
+Cyprus train,20260330_0000319_CQ.NATA.mseed,113.6,3.55,only a weak cluster (too few votes) within 1 s,8,40,0.2,0.179,3
+Cyprus train,20260414_0000234_KO.LFK.mseed,152.5,2.1,no S cluster within 1 s,0,32,0.0,,2
+Cyprus train,20260720_0000168_GE.CSS.mseed,37.1,-2.82,a passing cluster within 1 s of the analyst S,23,32,0.72,0.201,3
+Cyprus train,20260727_0000180_KO.IKL.mseed,194.1,3.31,no S cluster within 1 s,0,30,0.0,,2
+Cyprus train,20260916_0000294_GE.CSS.mseed,136.1,-3.3,no S cluster within 1 s,0,41,0.0,,3
+Cyprus train,20260920_0000301_KO.LEF.mseed,41.7,-3.32,no S cluster within 1 s,0,32,0.0,,3
+Cyprus val,20240107_0000290_CQ.AKMS.mseed,153.5,10.06,no S cluster within 1 s,0,27,0.0,,4
+Cyprus val,20240107_0000290_CQ.ALEF.mseed,126.0,-4.23,no S cluster within 1 s,0,35,0.0,,5
+Cyprus val,20240107_0000290_CQ.ASGA.mseed,96.5,7.6,no S cluster within 1 s,0,40,0.0,,3
+Cyprus val,20240401_0000271_CQ.PARA.mseed,79.0,2.98,only a weak cluster (too few votes) within 1 s,2,29,0.07,0.167,2
+Cyprus val,20240416_0000077_CQ.ATHA.mseed,86.0,2.6,only a weak cluster (too few votes) within 1 s,9,37,0.24,0.241,3
+Cyprus val,20240705_0000109_CQ.AKMS.mseed,68.5,3.96,no S cluster within 1 s,0,46,0.0,,1
+Cyprus val,20240705_0000109_CQ.ASGA.mseed,35.0,2.22,only a weak cluster (too few votes) within 1 s,11,22,0.5,0.231,2
+Cyprus val,20240705_0000109_KO.HSY.mseed,75.3,2.87,no S cluster within 1 s,0,22,0.0,,2
+Cyprus val,20240705_0000109_CQ.TROD.mseed,35.6,-2.87,no S cluster within 1 s,0,31,0.0,,4
+Cyprus val,20240705_0000109_CQ.XYLS.mseed,44.4,-3.41,no S cluster within 1 s,0,53,0.0,,1
+Cyprus val,20240822_0000110_CQ.ALEF.mseed,65.8,-5.01,a passing cluster within 1 s of the analyst S,45,51,0.88,0.389,3
+Cyprus val,20240822_0000110_CQ.ASGA.mseed,134.4,-12.96,no S cluster within 1 s,0,9,0.0,,2
+Cyprus val,20250324_0000060_CQ.DERY.mseed,90.7,2.5,no S cluster within 1 s,0,43,0.0,,5
+Cyprus val,20250324_0000060_CQ.PARA.mseed,95.3,-2.34,only a weak cluster (too few votes) within 1 s,2,19,0.11,0.197,4
+Cyprus val,20250611_0000019_CQ.AKMS.mseed,117.6,-5.63,no S cluster within 1 s,0,40,0.0,,2
+Cyprus val,20251113_0000240_KO.LEF.mseed,40.0,-2.07,no S cluster within 1 s,0,20,0.0,,2
+Cyprus val,20251119_0000357_KO.LEF.mseed,37.7,-2.14,a passing cluster within 1 s of the analyst S,23,39,0.59,0.195,2
+Cyprus val,20251125_0000137_KO.LEF.mseed,41.0,-2.94,no S cluster within 1 s,0,40,0.0,,2
+Cyprus val,20260110_0000286_KO.EREN.mseed,171.3,3.65,no S cluster within 1 s,0,38,0.0,,4
+Cyprus val,20260301_0000392_CQ.ATHA.mseed,129.2,2.42,no S cluster within 1 s,0,24,0.0,,1
+Cyprus val,20260301_0000392_CQ.NATA.mseed,44.6,2.6,a passing cluster within 1 s of the analyst S,25,32,0.78,0.216,4
+Cyprus val,20260417_0000268_KO.EREN.mseed,73.2,3.61,no S cluster within 1 s,0,46,0.0,,1
+Cyprus val,20260417_0000268_KO.LMOS.mseed,202.5,2.85,no S cluster within 1 s,0,30,0.0,,1
+Cyprus val,20260627_0000159_KO.LFK.mseed,91.3,3.49,no S cluster within 1 s,0,51,0.0,,1

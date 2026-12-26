@@ -1,0 +1,117 @@
+segment,kind,model,hours,triggers,unexplained
+event_00,event,Model 1: Random Forest,0.9666666666666667,2,0
+event_00,event,Model 2: CNN 1D,0.9666666666666667,1,0
+event_00,event,Model 3: CNN + BiLSTM,0.9666666666666667,1,0
+event_00,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,1,0
+event_01,event,Model 1: Random Forest,0.9847222222222223,1,0
+event_01,event,Model 2: CNN 1D,0.9847222222222223,1,0
+event_01,event,Model 3: CNN + BiLSTM,0.9847222222222223,1,0
+event_01,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,2,0
+event_02,event,Model 1: Random Forest,0.9847222222222223,4,1
+event_02,event,Model 2: CNN 1D,0.9847222222222223,3,0
+event_02,event,Model 3: CNN + BiLSTM,0.9847222222222223,2,0
+event_02,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,2,0
+event_03,event,Model 1: Random Forest,0.9666666666666667,3,2
+event_03,event,Model 2: CNN 1D,0.9666666666666667,1,0
+event_03,event,Model 3: CNN + BiLSTM,0.9666666666666667,1,0
+event_03,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,3,1
+event_04,event,Model 1: Random Forest,0.9847222222222223,2,0
+event_04,event,Model 2: CNN 1D,0.9847222222222223,2,0
+event_04,event,Model 3: CNN + BiLSTM,0.9847222222222223,1,0
+event_04,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,1,0
+event_05,event,Model 1: Random Forest,0.9847222222222223,5,0
+event_05,event,Model 2: CNN 1D,0.9847222222222223,2,0
+event_05,event,Model 3: CNN + BiLSTM,0.9847222222222223,3,0
+event_05,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,4,0
+event_06,event,Model 1: Random Forest,0.9486111111111111,12,0
+event_06,event,Model 2: CNN 1D,0.9486111111111111,12,0
+event_06,event,Model 3: CNN + BiLSTM,0.9486111111111111,14,0
+event_06,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9486111111111111,18,0
+event_07,event,Model 1: Random Forest,0.9666666666666667,2,0
+event_07,event,Model 2: CNN 1D,0.9666666666666667,1,0
+event_07,event,Model 3: CNN + BiLSTM,0.9666666666666667,1,0
+event_07,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,2,0
+event_08,event,Model 1: Random Forest,0.5069444444444444,0,0
+event_08,event,Model 2: CNN 1D,0.5069444444444444,0,0
+event_08,event,Model 3: CNN + BiLSTM,0.5069444444444444,0,0
+event_08,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.5069444444444444,0,0
+event_09,event,Model 1: Random Forest,0.9847222222222223,2,0
+event_09,event,Model 2: CNN 1D,0.9847222222222223,1,0
+event_09,event,Model 3: CNN + BiLSTM,0.9847222222222223,2,0
+event_09,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,1,0
+event_10,event,Model 1: Random Forest,0.9847222222222223,2,0
+event_10,event,Model 2: CNN 1D,0.9847222222222223,2,0
+event_10,event,Model 3: CNN + BiLSTM,0.9847222222222223,2,0
+event_10,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,2,0
+event_11,event,Model 1: Random Forest,0.8625,20,2
+event_11,event,Model 2: CNN 1D,0.8625,27,2
+event_11,event,Model 3: CNN + BiLSTM,0.8625,37,2
+event_11,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8625,41,4
+event_12,event,Model 1: Random Forest,0.8625,23,2
+event_12,event,Model 2: CNN 1D,0.8625,30,1
+event_12,event,Model 3: CNN + BiLSTM,0.8625,43,2
+event_12,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8625,37,2
+event_13,event,Model 1: Random Forest,0.8625,26,3
+event_13,event,Model 2: CNN 1D,0.8625,30,1
+event_13,event,Model 3: CNN + BiLSTM,0.8625,40,2
+event_13,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8625,42,3
+event_14,event,Model 1: Random Forest,0.8986111111111111,3,0
+event_14,event,Model 2: CNN 1D,0.8986111111111111,1,0
+event_14,event,Model 3: CNN + BiLSTM,0.8986111111111111,1,0
+event_14,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8986111111111111,1,0
+event_15,event,Model 1: Random Forest,0.9847222222222223,5,1
+event_15,event,Model 2: CNN 1D,0.9847222222222223,6,2
+event_15,event,Model 3: CNN + BiLSTM,0.9847222222222223,6,2
+event_15,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,5,2
+event_16,event,Model 1: Random Forest,0.9666666666666667,3,0
+event_16,event,Model 2: CNN 1D,0.9666666666666667,2,0
+event_16,event,Model 3: CNN + BiLSTM,0.9666666666666667,3,0
+event_16,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,2,0
+event_17,event,Model 1: Random Forest,0.9847222222222223,1,0
+event_17,event,Model 2: CNN 1D,0.9847222222222223,1,0
+event_17,event,Model 3: CNN + BiLSTM,0.9847222222222223,1,0
+event_17,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,2,0
+event_18,event,Model 1: Random Forest,0.8541666666666666,13,1
+event_18,event,Model 2: CNN 1D,0.8541666666666666,12,2
+event_18,event,Model 3: CNN + BiLSTM,0.8541666666666666,14,1
+event_18,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8541666666666666,16,2
+event_19,event,Model 1: Random Forest,0.8875,16,1
+event_19,event,Model 2: CNN 1D,0.8875,21,1
+event_19,event,Model 3: CNN + BiLSTM,0.8875,28,2
+event_19,event,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.8875,28,3
+random_00,random,Model 1: Random Forest,0.9486111111111111,0,0
+random_00,random,Model 2: CNN 1D,0.9486111111111111,0,0
+random_00,random,Model 3: CNN + BiLSTM,0.9486111111111111,0,0
+random_00,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9486111111111111,0,0
+random_01,random,Model 1: Random Forest,0.9666666666666667,2,2
+random_01,random,Model 2: CNN 1D,0.9666666666666667,0,0
+random_01,random,Model 3: CNN + BiLSTM,0.9666666666666667,0,0
+random_01,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,0,0
+random_03,random,Model 1: Random Forest,0.9666666666666667,1,0
+random_03,random,Model 2: CNN 1D,0.9666666666666667,0,0
+random_03,random,Model 3: CNN + BiLSTM,0.9666666666666667,0,0
+random_03,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,0,0
+random_04,random,Model 1: Random Forest,0.0875,0,0
+random_04,random,Model 2: CNN 1D,0.0875,0,0
+random_04,random,Model 3: CNN + BiLSTM,0.0875,0,0
+random_04,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.0875,0,0
+random_05,random,Model 1: Random Forest,0.9847222222222223,0,0
+random_05,random,Model 2: CNN 1D,0.9847222222222223,0,0
+random_05,random,Model 3: CNN + BiLSTM,0.9847222222222223,0,0
+random_05,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,0,0
+random_06,random,Model 1: Random Forest,0.9847222222222223,5,3
+random_06,random,Model 2: CNN 1D,0.9847222222222223,0,0
+random_06,random,Model 3: CNN + BiLSTM,0.9847222222222223,0,0
+random_06,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,0,0
+random_07,random,Model 1: Random Forest,0.9666666666666667,0,0
+random_07,random,Model 2: CNN 1D,0.9666666666666667,0,0
+random_07,random,Model 3: CNN + BiLSTM,0.9666666666666667,0,0
+random_07,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9666666666666667,0,0
+random_08,random,Model 1: Random Forest,0.9847222222222223,0,0
+random_08,random,Model 2: CNN 1D,0.9847222222222223,0,0
+random_08,random,Model 3: CNN + BiLSTM,0.9847222222222223,0,0
+random_08,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9847222222222223,0,0
+random_09,random,Model 1: Random Forest,0.9166666666666666,0,0
+random_09,random,Model 2: CNN 1D,0.9166666666666666,0,0
+random_09,random,Model 3: CNN + BiLSTM,0.9166666666666666,0,0
+random_09,random,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9166666666666666,0,0

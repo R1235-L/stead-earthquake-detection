@@ -1,0 +1,1251 @@
+set,file,model,distance_km,found,events,p_err,analyst_s,s_given,s_err
+1 raw test Oct 2026,20261002_0000032_GE.CSS.mseed,regional model (app now),,True,1,-0.096,True,True,0.323
+1 raw test Oct 2026,20261002_0000032_GE.CSS.mseed,Cyprus fine-tuned,,True,1,-0.076,True,True,0.323
+1 raw test Oct 2026,20261002_0000032_KO.HDMB.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261002_0000032_KO.HDMB.mseed,Cyprus fine-tuned,,False,0,,False,False,
+1 raw test Oct 2026,20261002_0000032_KO.HSY.mseed,regional model (app now),,True,1,0.51,True,True,3.315
+1 raw test Oct 2026,20261002_0000032_KO.HSY.mseed,Cyprus fine-tuned,,True,1,0.48,True,True,3.36
+1 raw test Oct 2026,20261002_0000032_KO.IKL.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261002_0000032_KO.IKL.mseed,Cyprus fine-tuned,,False,0,,False,False,
+1 raw test Oct 2026,20261002_0000032_KO.LEF.mseed,regional model (app now),,True,1,-0.375,False,True,
+1 raw test Oct 2026,20261002_0000032_KO.LEF.mseed,Cyprus fine-tuned,,True,1,-0.35,False,True,
+1 raw test Oct 2026,20261002_0000032_KO.LFK.mseed,regional model (app now),,True,1,0.5,False,True,
+1 raw test Oct 2026,20261002_0000032_KO.LFK.mseed,Cyprus fine-tuned,,True,1,0.5,False,True,
+1 raw test Oct 2026,20261002_0000032_KO.LMOS.mseed,regional model (app now),,True,1,-0.14,False,False,
+1 raw test Oct 2026,20261002_0000032_KO.LMOS.mseed,Cyprus fine-tuned,,True,1,-0.12,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.HDMB.mseed,regional model (app now),,True,1,-1.61,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.HDMB.mseed,Cyprus fine-tuned,,True,1,-1.61,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.IKL.mseed,regional model (app now),,True,1,1.3,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.IKL.mseed,Cyprus fine-tuned,,True,1,0.65,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.KRMN.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261009_0000257_KO.KRMN.mseed,Cyprus fine-tuned,,False,0,,False,False,
+1 raw test Oct 2026,20261009_0000257_KO.LEF.mseed,regional model (app now),,True,1,-0.05,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.LEF.mseed,Cyprus fine-tuned,,True,1,-0.04,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.LFK.mseed,regional model (app now),,True,1,0.31,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.LFK.mseed,Cyprus fine-tuned,,True,1,0.31,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.SEYD.mseed,regional model (app now),,True,1,-2.29,False,True,
+1 raw test Oct 2026,20261009_0000257_KO.SEYD.mseed,Cyprus fine-tuned,,True,1,-2.29,False,True,
+1 raw test Oct 2026,20261009_0000303_KO.EREN.mseed,regional model (app now),,True,1,-1.47,True,True,-3.735
+1 raw test Oct 2026,20261009_0000303_KO.EREN.mseed,Cyprus fine-tuned,,True,1,-1.44,True,True,-4.1
+1 raw test Oct 2026,20261009_0000303_KO.HSY.mseed,regional model (app now),,True,1,0.02,False,True,
+1 raw test Oct 2026,20261009_0000303_KO.HSY.mseed,Cyprus fine-tuned,,True,1,-0.01,False,True,
+1 raw test Oct 2026,20261009_0000303_KO.IKL.mseed,regional model (app now),,True,1,-0.07,False,False,
+1 raw test Oct 2026,20261009_0000303_KO.IKL.mseed,Cyprus fine-tuned,,True,1,-0.07,False,False,
+1 raw test Oct 2026,20261009_0000303_KO.LEF.mseed,regional model (app now),,True,1,0.25,False,True,
+1 raw test Oct 2026,20261009_0000303_KO.LEF.mseed,Cyprus fine-tuned,,True,1,0.16,False,False,
+1 raw test Oct 2026,20261009_0000303_KO.LFK.mseed,regional model (app now),,True,1,0.305,True,True,4.15
+1 raw test Oct 2026,20261009_0000303_KO.LFK.mseed,Cyprus fine-tuned,,True,1,0.43,True,True,3.64
+1 raw test Oct 2026,20261009_0000303_KO.MAGT.mseed,regional model (app now),,True,1,-0.02,True,True,-1.74
+1 raw test Oct 2026,20261009_0000303_KO.MAGT.mseed,Cyprus fine-tuned,,True,1,-0.02,True,True,-1.78
+1 raw test Oct 2026,20261009_0000305_KO.EREN.mseed,regional model (app now),,True,1,-0.615,True,False,
+1 raw test Oct 2026,20261009_0000305_KO.EREN.mseed,Cyprus fine-tuned,,True,1,-0.52,True,False,
+1 raw test Oct 2026,20261009_0000305_KO.HDMB.mseed,regional model (app now),,True,1,2.7,False,True,
+1 raw test Oct 2026,20261009_0000305_KO.HDMB.mseed,Cyprus fine-tuned,,True,1,1.9,False,True,
+1 raw test Oct 2026,20261009_0000305_KO.HSY.mseed,regional model (app now),,True,1,0.14,True,True,-5.4
+1 raw test Oct 2026,20261009_0000305_KO.HSY.mseed,Cyprus fine-tuned,,True,1,0.17,True,True,-5.45
+1 raw test Oct 2026,20261009_0000305_KO.IKL.mseed,regional model (app now),,True,1,-0.03,False,False,
+1 raw test Oct 2026,20261009_0000305_KO.IKL.mseed,Cyprus fine-tuned,,True,1,-0.03,False,False,
+1 raw test Oct 2026,20261009_0000305_KO.KRMN.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261009_0000305_KO.KRMN.mseed,Cyprus fine-tuned,,False,1,,False,False,
+1 raw test Oct 2026,20261009_0000305_KO.LEF.mseed,regional model (app now),,True,1,0.07,False,True,
+1 raw test Oct 2026,20261009_0000305_KO.LEF.mseed,Cyprus fine-tuned,,True,1,0.08,False,True,
+1 raw test Oct 2026,20261009_0000305_KO.LFK.mseed,regional model (app now),,True,1,0.45,False,True,
+1 raw test Oct 2026,20261009_0000305_KO.LFK.mseed,Cyprus fine-tuned,,True,1,0.51,False,True,
+1 raw test Oct 2026,20261009_0000305_KO.MAGT.mseed,regional model (app now),,True,1,0.11,True,True,0.39
+1 raw test Oct 2026,20261009_0000305_KO.MAGT.mseed,Cyprus fine-tuned,,True,1,0.12,True,True,0.39
+1 raw test Oct 2026,20261009_0000305_KO.MERS.mseed,regional model (app now),,True,1,-0.51,False,True,
+1 raw test Oct 2026,20261009_0000305_KO.MERS.mseed,Cyprus fine-tuned,,True,1,0.02,False,True,
+1 raw test Oct 2026,20261009_0000305_KO.TAHT.mseed,regional model (app now),,True,1,1.83,False,False,
+1 raw test Oct 2026,20261009_0000305_KO.TAHT.mseed,Cyprus fine-tuned,,True,1,1.77,False,False,
+1 raw test Oct 2026,20261010_0000045_KO.CEYT.mseed,regional model (app now),,True,1,-0.1,False,False,
+1 raw test Oct 2026,20261010_0000045_KO.CEYT.mseed,Cyprus fine-tuned,,True,1,-0.14,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.EREN.mseed,regional model (app now),,True,1,-1.46,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.EREN.mseed,Cyprus fine-tuned,,True,1,-1.45,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.HDMB.mseed,regional model (app now),,True,1,2.355,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.HDMB.mseed,Cyprus fine-tuned,,True,1,2.38,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.HSY.mseed,regional model (app now),,True,1,-0.1,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.HSY.mseed,Cyprus fine-tuned,,True,1,-0.03,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.IKL.mseed,regional model (app now),,True,1,-0.58,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.IKL.mseed,Cyprus fine-tuned,,True,1,-0.58,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.KARA.mseed,regional model (app now),,True,1,-0.06,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.KARA.mseed,Cyprus fine-tuned,,True,1,0.01,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.KOZT.mseed,regional model (app now),,True,1,-0.26,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.KOZT.mseed,Cyprus fine-tuned,,True,1,-0.22,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.KRMN.mseed,regional model (app now),,True,1,2.25,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.KRMN.mseed,Cyprus fine-tuned,,True,1,2.25,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.LEF.mseed,regional model (app now),,True,1,-0.77,False,False,
+1 raw test Oct 2026,20261010_0000045_KO.LEF.mseed,Cyprus fine-tuned,,True,1,-0.79,False,False,
+1 raw test Oct 2026,20261010_0000045_KO.LFK.mseed,regional model (app now),,True,1,0.33,True,True,4.38
+1 raw test Oct 2026,20261010_0000045_KO.LFK.mseed,Cyprus fine-tuned,,True,1,0.36,True,True,4.13
+1 raw test Oct 2026,20261010_0000045_KO.MAGT.mseed,regional model (app now),,True,1,-0.02,True,False,
+1 raw test Oct 2026,20261010_0000045_KO.MAGT.mseed,Cyprus fine-tuned,,True,1,-0.02,True,False,
+1 raw test Oct 2026,20261010_0000045_KO.MERS.mseed,regional model (app now),,True,1,1.04,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.MERS.mseed,Cyprus fine-tuned,,True,1,1.04,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.TAHT.mseed,regional model (app now),,True,1,0.24,False,True,
+1 raw test Oct 2026,20261010_0000045_KO.TAHT.mseed,Cyprus fine-tuned,,True,1,0.25,False,True,
+1 raw test Oct 2026,20261010_0000118_GE.CSS.mseed,regional model (app now),,True,1,-0.388,True,True,4.173
+1 raw test Oct 2026,20261010_0000118_GE.CSS.mseed,Cyprus fine-tuned,,True,1,-0.338,True,True,3.943
+1 raw test Oct 2026,20261010_0000118_KO.EREN.mseed,regional model (app now),,True,1,-1.725,True,True,-4.65
+1 raw test Oct 2026,20261010_0000118_KO.EREN.mseed,Cyprus fine-tuned,,True,1,-1.47,True,False,
+1 raw test Oct 2026,20261010_0000118_KO.HDMB.mseed,regional model (app now),,True,1,0.75,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.HDMB.mseed,Cyprus fine-tuned,,True,1,0.72,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.HSY.mseed,regional model (app now),,True,1,0.73,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.HSY.mseed,Cyprus fine-tuned,,True,1,0.7,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.IKL.mseed,regional model (app now),,True,1,-0.07,False,False,
+1 raw test Oct 2026,20261010_0000118_KO.IKL.mseed,Cyprus fine-tuned,,True,1,-0.13,False,False,
+1 raw test Oct 2026,20261010_0000118_KO.LEF.mseed,regional model (app now),,True,1,0.16,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.LEF.mseed,Cyprus fine-tuned,,True,1,0.19,False,False,
+1 raw test Oct 2026,20261010_0000118_KO.LFK.mseed,regional model (app now),,True,1,0.28,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.LFK.mseed,Cyprus fine-tuned,,True,1,0.35,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.MAGT.mseed,regional model (app now),,True,1,0.17,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.MAGT.mseed,Cyprus fine-tuned,,True,1,0.17,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.MERS.mseed,regional model (app now),,True,1,1.55,False,True,
+1 raw test Oct 2026,20261010_0000118_KO.MERS.mseed,Cyprus fine-tuned,,True,1,1.26,False,True,
+1 raw test Oct 2026,20261010_0000447_GE.CSS.mseed,regional model (app now),,True,1,-0.703,True,True,-0.126
+1 raw test Oct 2026,20261010_0000447_GE.CSS.mseed,Cyprus fine-tuned,,True,1,-0.143,True,True,-0.076
+1 raw test Oct 2026,20261011_0000119_GE.CSS.mseed,regional model (app now),,True,1,-0.199,True,True,3.035
+1 raw test Oct 2026,20261011_0000119_GE.CSS.mseed,Cyprus fine-tuned,,True,1,-0.159,True,True,2.965
+1 raw test Oct 2026,20261011_0000119_KO.EREN.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261011_0000119_KO.EREN.mseed,Cyprus fine-tuned,,False,0,,False,False,
+1 raw test Oct 2026,20261011_0000119_KO.HDMB.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261011_0000119_KO.HDMB.mseed,Cyprus fine-tuned,,False,0,,False,False,
+1 raw test Oct 2026,20261011_0000119_KO.HSY.mseed,regional model (app now),,True,1,-1.13,False,False,
+1 raw test Oct 2026,20261011_0000119_KO.HSY.mseed,Cyprus fine-tuned,,True,1,-1.13,False,True,
+1 raw test Oct 2026,20261011_0000119_KO.IKL.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261011_0000119_KO.IKL.mseed,Cyprus fine-tuned,,True,1,0.47,False,False,
+1 raw test Oct 2026,20261011_0000119_KO.LEF.mseed,regional model (app now),,True,1,-0.85,True,True,0.12
+1 raw test Oct 2026,20261011_0000119_KO.LEF.mseed,Cyprus fine-tuned,,True,1,-0.85,True,True,-0.37
+1 raw test Oct 2026,20261011_0000119_KO.LFK.mseed,regional model (app now),,True,1,1.73,True,True,2.96
+1 raw test Oct 2026,20261011_0000119_KO.LFK.mseed,Cyprus fine-tuned,,True,1,1.83,True,True,2.82
+1 raw test Oct 2026,20261011_0000365_GE.CSS.mseed,regional model (app now),,True,1,-1.236,True,True,2.433
+1 raw test Oct 2026,20261011_0000365_GE.CSS.mseed,Cyprus fine-tuned,,True,1,-1.276,True,True,2.103
+1 raw test Oct 2026,20261011_0000365_KO.EREN.mseed,regional model (app now),,True,1,1.59,False,False,
+1 raw test Oct 2026,20261011_0000365_KO.EREN.mseed,Cyprus fine-tuned,,True,1,1.48,False,True,
+1 raw test Oct 2026,20261011_0000365_KO.HSY.mseed,regional model (app now),,True,1,0.85,True,False,
+1 raw test Oct 2026,20261011_0000365_KO.HSY.mseed,Cyprus fine-tuned,,True,1,0.85,True,True,-1.96
+1 raw test Oct 2026,20261011_0000365_KO.IKL.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261011_0000365_KO.IKL.mseed,Cyprus fine-tuned,,True,1,-1.2,False,False,
+1 raw test Oct 2026,20261011_0000365_KO.LEF.mseed,regional model (app now),,True,1,-1.02,True,True,-6.02
+1 raw test Oct 2026,20261011_0000365_KO.LEF.mseed,Cyprus fine-tuned,,True,1,-0.94,True,True,-6.02
+1 raw test Oct 2026,20261011_0000365_KO.LFK.mseed,regional model (app now),,True,1,-0.555,False,True,
+1 raw test Oct 2026,20261011_0000365_KO.LFK.mseed,Cyprus fine-tuned,,True,1,-0.04,False,True,
+1 raw test Oct 2026,20261011_0000365_KO.MAGT.mseed,regional model (app now),,True,1,1.27,True,True,-0.08
+1 raw test Oct 2026,20261011_0000365_KO.MAGT.mseed,Cyprus fine-tuned,,True,2,0.68,True,True,-0.26
+1 raw test Oct 2026,20261012_0000440_GE.CSS.mseed,regional model (app now),,True,1,-0.122,True,True,-0.918
+1 raw test Oct 2026,20261012_0000440_GE.CSS.mseed,Cyprus fine-tuned,,True,1,-0.102,True,True,-0.918
+1 raw test Oct 2026,20261012_0000440_KO.EREN.mseed,regional model (app now),,True,1,0.15,True,True,1.68
+1 raw test Oct 2026,20261012_0000440_KO.EREN.mseed,Cyprus fine-tuned,,True,1,0.15,True,True,1.32
+1 raw test Oct 2026,20261012_0000440_KO.HDMB.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261012_0000440_KO.HDMB.mseed,Cyprus fine-tuned,,True,1,-2.51,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.HSY.mseed,regional model (app now),,True,1,1.02,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.HSY.mseed,Cyprus fine-tuned,,True,1,0.99,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.IKL.mseed,regional model (app now),,True,1,0.66,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.IKL.mseed,Cyprus fine-tuned,,True,1,0.66,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.LEF.mseed,regional model (app now),,True,1,-0.26,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.LEF.mseed,Cyprus fine-tuned,,True,1,-0.26,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.LFK.mseed,regional model (app now),,True,1,0.35,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.LFK.mseed,Cyprus fine-tuned,,True,1,0.38,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.MAGT.mseed,regional model (app now),,True,1,0.3,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.MAGT.mseed,Cyprus fine-tuned,,True,1,0.27,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.TAHT.mseed,regional model (app now),,True,1,-1.39,False,True,
+1 raw test Oct 2026,20261012_0000440_KO.TAHT.mseed,Cyprus fine-tuned,,True,1,-1.76,False,True,
+1 raw test Oct 2026,20261013_0000156_GE.CSS.mseed,regional model (app now),,True,1,-0.082999,True,True,0.093001
+1 raw test Oct 2026,20261013_0000156_GE.CSS.mseed,Cyprus fine-tuned,,True,1,-0.112999,True,True,0.063001
+1 raw test Oct 2026,20261013_0000156_KO.EREN.mseed,regional model (app now),,False,1,,False,False,
+1 raw test Oct 2026,20261013_0000156_KO.EREN.mseed,Cyprus fine-tuned,,False,2,,False,False,
+1 raw test Oct 2026,20261013_0000156_KO.HDMB.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261013_0000156_KO.HDMB.mseed,Cyprus fine-tuned,,False,0,,False,False,
+1 raw test Oct 2026,20261013_0000156_KO.HSY.mseed,regional model (app now),,True,1,1.355,True,True,1.33
+1 raw test Oct 2026,20261013_0000156_KO.HSY.mseed,Cyprus fine-tuned,,True,1,0.92,True,True,1.23
+1 raw test Oct 2026,20261013_0000156_KO.IKL.mseed,regional model (app now),,True,1,-0.22,False,True,
+1 raw test Oct 2026,20261013_0000156_KO.IKL.mseed,Cyprus fine-tuned,,True,1,-0.23,False,True,
+1 raw test Oct 2026,20261013_0000156_KO.LEF.mseed,regional model (app now),,True,1,0.61,False,True,
+1 raw test Oct 2026,20261013_0000156_KO.LEF.mseed,Cyprus fine-tuned,,True,1,0.61,False,False,
+1 raw test Oct 2026,20261013_0000156_KO.LFK.mseed,regional model (app now),,True,1,0.27,True,True,0.31
+1 raw test Oct 2026,20261013_0000156_KO.LFK.mseed,Cyprus fine-tuned,,True,1,0.205,True,True,0.27
+1 raw test Oct 2026,20261013_0000156_KO.MAGT.mseed,regional model (app now),,True,1,0.07,True,True,0.285
+1 raw test Oct 2026,20261013_0000156_KO.MAGT.mseed,Cyprus fine-tuned,,True,1,0.07,True,True,0.28
+1 raw test Oct 2026,20261014_0000361_GE.CSS.mseed,regional model (app now),,True,1,-0.324,True,True,0.88
+1 raw test Oct 2026,20261014_0000361_GE.CSS.mseed,Cyprus fine-tuned,,True,1,0.661,True,True,0.8
+1 raw test Oct 2026,20261014_0000436_GE.CSS.mseed,regional model (app now),,True,1,0.034,True,True,-0.182
+1 raw test Oct 2026,20261014_0000436_GE.CSS.mseed,Cyprus fine-tuned,,True,1,0.114,True,True,-0.342
+1 raw test Oct 2026,20261016_0000317_GE.CSS.mseed,regional model (app now),,True,1,-1.146,True,True,-3.474
+1 raw test Oct 2026,20261016_0000317_GE.CSS.mseed,Cyprus fine-tuned,,True,1,0.154,True,True,-3.489
+1 raw test Oct 2026,20261021_0000226_KO.HDMB.mseed,regional model (app now),,False,0,,True,False,
+1 raw test Oct 2026,20261021_0000226_KO.HDMB.mseed,Cyprus fine-tuned,,True,1,0.22,True,True,-0.04
+1 raw test Oct 2026,20261021_0000226_KO.HSY.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261021_0000226_KO.HSY.mseed,Cyprus fine-tuned,,False,0,,False,False,
+1 raw test Oct 2026,20261021_0000226_KO.LEF.mseed,regional model (app now),,True,1,1.26,True,True,0.42
+1 raw test Oct 2026,20261021_0000226_KO.LEF.mseed,Cyprus fine-tuned,,True,1,1.26,True,True,0.29
+1 raw test Oct 2026,20261021_0000226_KO.SEYD.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261021_0000226_KO.SEYD.mseed,Cyprus fine-tuned,,False,0,,False,False,
+1 raw test Oct 2026,20261022_0000147_GE.CSS.mseed,regional model (app now),,True,1,-0.113999,True,True,0.248001
+1 raw test Oct 2026,20261022_0000147_GE.CSS.mseed,Cyprus fine-tuned,,True,1,-0.063999,True,True,0.028001
+1 raw test Oct 2026,20261022_0000147_KO.EREN.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261022_0000147_KO.EREN.mseed,Cyprus fine-tuned,,False,0,,False,False,
+1 raw test Oct 2026,20261022_0000147_KO.HDMB.mseed,regional model (app now),,True,1,0.05,False,True,
+1 raw test Oct 2026,20261022_0000147_KO.HDMB.mseed,Cyprus fine-tuned,,True,1,0.06,False,True,
+1 raw test Oct 2026,20261022_0000147_KO.HSY.mseed,regional model (app now),,True,1,-0.06,True,True,-0.71
+1 raw test Oct 2026,20261022_0000147_KO.HSY.mseed,Cyprus fine-tuned,,True,1,-0.07,True,True,-0.71
+1 raw test Oct 2026,20261022_0000147_KO.IKL.mseed,regional model (app now),,True,1,-1.42,False,True,
+1 raw test Oct 2026,20261022_0000147_KO.IKL.mseed,Cyprus fine-tuned,,True,1,-1.35,False,True,
+1 raw test Oct 2026,20261022_0000147_KO.LEF.mseed,regional model (app now),,True,1,0.01,True,True,-0.96
+1 raw test Oct 2026,20261022_0000147_KO.LEF.mseed,Cyprus fine-tuned,,True,1,0.01,True,True,-1.05
+1 raw test Oct 2026,20261022_0000147_KO.LFK.mseed,regional model (app now),,True,1,-0.97,False,True,
+1 raw test Oct 2026,20261022_0000147_KO.LFK.mseed,Cyprus fine-tuned,,True,1,-0.97,False,True,
+1 raw test Oct 2026,20261022_0000232_GE.CSS.mseed,regional model (app now),,True,1,-0.091,True,True,0.754
+1 raw test Oct 2026,20261022_0000232_GE.CSS.mseed,Cyprus fine-tuned,,True,1,-0.091,True,True,0.744
+1 raw test Oct 2026,20261022_0000232_KO.EREN.mseed,regional model (app now),,True,1,-1.13,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.EREN.mseed,Cyprus fine-tuned,,True,1,-1.1,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.HDMB.mseed,regional model (app now),,True,1,0.69,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.HDMB.mseed,Cyprus fine-tuned,,True,1,0.7,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.HSY.mseed,regional model (app now),,True,1,0.82,True,True,2.98
+1 raw test Oct 2026,20261022_0000232_KO.HSY.mseed,Cyprus fine-tuned,,True,1,0.82,True,True,2.95
+1 raw test Oct 2026,20261022_0000232_KO.IKL.mseed,regional model (app now),,True,1,0.23,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.IKL.mseed,Cyprus fine-tuned,,True,1,0.23,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.LEF.mseed,regional model (app now),,True,1,0.25,True,True,0.8
+1 raw test Oct 2026,20261022_0000232_KO.LEF.mseed,Cyprus fine-tuned,,True,1,0.25,True,True,0.8
+1 raw test Oct 2026,20261022_0000232_KO.LFK.mseed,regional model (app now),,True,1,-0.2,True,True,0.37
+1 raw test Oct 2026,20261022_0000232_KO.LFK.mseed,Cyprus fine-tuned,,True,1,-0.19,True,True,0.33
+1 raw test Oct 2026,20261022_0000232_KO.MAGT.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261022_0000232_KO.MAGT.mseed,Cyprus fine-tuned,,True,1,-0.59,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.MERS.mseed,regional model (app now),,True,1,-0.42,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.MERS.mseed,Cyprus fine-tuned,,True,1,-0.22,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.SEYD.mseed,regional model (app now),,True,1,-0.08,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.SEYD.mseed,Cyprus fine-tuned,,True,1,1.525,False,True,
+1 raw test Oct 2026,20261022_0000232_KO.TAHT.mseed,regional model (app now),,False,0,,False,False,
+1 raw test Oct 2026,20261022_0000232_KO.TAHT.mseed,Cyprus fine-tuned,,False,0,,False,False,
+2 Geological Survey package,20230315_062708_M4.2_CQ.NATA_HH.mseed,regional model (app now),31.8,True,1,0.01,True,True,0.06
+2 Geological Survey package,20230315_062708_M4.2_CQ.NATA_HH.mseed,Cyprus fine-tuned,31.8,True,1,0.05,True,True,0.05
+2 Geological Survey package,20230315_062708_M4.2_CQ.APOL_HH.mseed,regional model (app now),41.9,True,1,0.06,True,True,0.02
+2 Geological Survey package,20230315_062708_M4.2_CQ.APOL_HH.mseed,Cyprus fine-tuned,41.9,True,1,0.09,True,True,-0.07
+2 Geological Survey package,20230315_062708_M4.2_CQ.AKMS_HH.mseed,regional model (app now),57.3,True,1,0.06,True,True,1.92
+2 Geological Survey package,20230315_062708_M4.2_CQ.AKMS_HH.mseed,Cyprus fine-tuned,57.3,True,1,0.06,True,True,0.8
+2 Geological Survey package,20230315_062708_M4.2_CQ.XYLS_HH.mseed,regional model (app now),78.3,True,1,0.41,True,True,3.56
+2 Geological Survey package,20230315_062708_M4.2_CQ.XYLS_HH.mseed,Cyprus fine-tuned,78.3,True,1,0.5,True,True,3.55
+2 Geological Survey package,20230315_062708_M4.2_CQ.ASGA_HH.mseed,regional model (app now),79.3,True,1,0.58,True,True,0.3
+2 Geological Survey package,20230315_062708_M4.2_CQ.ASGA_HH.mseed,Cyprus fine-tuned,79.3,True,1,0.62,True,True,0.05
+2 Geological Survey package,20230315_062708_M4.2_GE.CSS_BH.mseed,regional model (app now),94.9,True,1,0.21,True,True,1.55
+2 Geological Survey package,20230315_062708_M4.2_GE.CSS_BH.mseed,Cyprus fine-tuned,94.9,True,1,0.31,True,True,1.55
+2 Geological Survey package,20230315_062708_M4.2_GE.CSS_SH.mseed,regional model (app now),94.9,True,1,0.25,True,True,2.52
+2 Geological Survey package,20230315_062708_M4.2_GE.CSS_SH.mseed,Cyprus fine-tuned,94.9,True,1,0.25,True,True,2.4
+2 Geological Survey package,20230315_062708_M4.2_CQ.MVOU_HH.mseed,regional model (app now),121.9,True,1,0.13,True,True,0.26
+2 Geological Survey package,20230315_062708_M4.2_CQ.MVOU_HH.mseed,Cyprus fine-tuned,121.9,True,1,0.18,True,True,0.225
+2 Geological Survey package,20240712_043417_M4.0_CQ.APOL_HH.mseed,regional model (app now),27.3,True,1,-0.03,True,True,-0.6
+2 Geological Survey package,20240712_043417_M4.0_CQ.APOL_HH.mseed,Cyprus fine-tuned,27.3,True,1,-0.02,True,True,-0.6
+2 Geological Survey package,20240712_043417_M4.0_CQ.NATA_HH.mseed,regional model (app now),43.8,True,1,0.22,True,True,0.58
+2 Geological Survey package,20240712_043417_M4.0_CQ.NATA_HH.mseed,Cyprus fine-tuned,43.8,True,1,0.34,True,True,0.495
+2 Geological Survey package,20240712_043417_M4.0_CQ.ASGA_HH.mseed,regional model (app now),57.1,True,1,0.1,True,True,-0.01
+2 Geological Survey package,20240712_043417_M4.0_CQ.ASGA_HH.mseed,Cyprus fine-tuned,57.1,True,1,0.17,True,True,-0.06
+2 Geological Survey package,20240712_043417_M4.0_CQ.TROD_HH.mseed,regional model (app now),57.6,True,1,0.17,True,False,
+2 Geological Survey package,20240712_043417_M4.0_CQ.TROD_HH.mseed,Cyprus fine-tuned,57.6,True,1,0.3,True,False,
+2 Geological Survey package,20240712_043417_M4.0_CQ.XYLS_HH.mseed,regional model (app now),68.7,True,1,-0.11,True,True,-2.75
+2 Geological Survey package,20240712_043417_M4.0_CQ.XYLS_HH.mseed,Cyprus fine-tuned,68.7,True,1,0.01,True,True,-4.67
+2 Geological Survey package,20240712_043417_M4.0_KO.LEF_HH.mseed,regional model (app now),75.6,True,1,-0.07,True,True,1.18
+2 Geological Survey package,20240712_043417_M4.0_KO.LEF_HH.mseed,Cyprus fine-tuned,75.6,True,1,0.02,True,True,1.18
+2 Geological Survey package,20240712_043417_M4.0_GE.CSS_BH.mseed,regional model (app now),76.5,True,1,-0.3,True,True,-0.19
+2 Geological Survey package,20240712_043417_M4.0_GE.CSS_BH.mseed,Cyprus fine-tuned,76.5,True,1,-0.03,True,True,-1.06
+2 Geological Survey package,20240712_043417_M4.0_GE.CSS_SH.mseed,regional model (app now),76.5,True,1,-0.02,True,True,-0.07
+2 Geological Survey package,20240712_043417_M4.0_GE.CSS_SH.mseed,Cyprus fine-tuned,76.5,True,1,0.05,True,True,-0.42
+2 Geological Survey package,20240712_043417_M4.0_CQ.AKMS_HH.mseed,regional model (app now),77.6,True,1,0.14,True,True,0.06
+2 Geological Survey package,20240712_043417_M4.0_CQ.AKMS_HH.mseed,Cyprus fine-tuned,77.6,True,1,0.18,True,True,0.06
+2 Geological Survey package,20240712_043417_M4.0_CQ.ALEF_HH.mseed,regional model (app now),82.4,True,1,0.58,True,True,-0.68
+2 Geological Survey package,20240712_043417_M4.0_CQ.ALEF_HH.mseed,Cyprus fine-tuned,82.4,True,1,0.61,True,True,-0.68
+2 Geological Survey package,20240712_043417_M4.0_CQ.ATHA_HH.mseed,regional model (app now),96.0,True,1,0.06,False,True,
+2 Geological Survey package,20240712_043417_M4.0_CQ.ATHA_HH.mseed,Cyprus fine-tuned,96.0,True,1,0.06,False,True,
+2 Geological Survey package,20240712_043417_M4.0_KO.HSY_HH.mseed,regional model (app now),99.3,True,1,0.86,False,True,
+2 Geological Survey package,20240712_043417_M4.0_KO.HSY_HH.mseed,Cyprus fine-tuned,99.3,True,1,0.01,False,True,
+2 Geological Survey package,20240712_043417_M4.0_CQ.MVOU_HH.mseed,regional model (app now),100.3,True,1,-0.06,True,True,0.9
+2 Geological Survey package,20240712_043417_M4.0_CQ.MVOU_HH.mseed,Cyprus fine-tuned,100.3,True,1,-0.06,True,True,0.9
+2 Geological Survey package,20240712_043417_M4.0_KO.MAGT_HH.mseed,regional model (app now),128.0,True,1,0.45,True,True,6.46
+2 Geological Survey package,20240712_043417_M4.0_KO.MAGT_HH.mseed,Cyprus fine-tuned,128.0,True,1,0.45,True,True,6.46
+2 Geological Survey package,20240712_043417_M4.0_CQ.DERY_HH.mseed,regional model (app now),128.1,True,1,-0.35,True,True,4.61
+2 Geological Survey package,20240712_043417_M4.0_CQ.DERY_HH.mseed,Cyprus fine-tuned,128.1,True,1,-0.31,True,True,4.61
+2 Geological Survey package,20240712_043417_M4.0_CQ.PARA_HH.mseed,regional model (app now),129.9,True,1,0.13,True,True,-1.585
+2 Geological Survey package,20240712_043417_M4.0_CQ.PARA_HH.mseed,Cyprus fine-tuned,129.9,True,1,0.21,True,True,-1.6
+2 Geological Survey package,20240712_043417_M4.0_KO.EREN_HH.mseed,regional model (app now),175.1,True,1,1.2,True,False,
+2 Geological Survey package,20240712_043417_M4.0_KO.EREN_HH.mseed,Cyprus fine-tuned,175.1,True,1,1.25,True,True,3.105
+2 Geological Survey package,20240903_212951_M4.9_CQ.NATA_HH.mseed,regional model (app now),36.7,True,1,0.02,True,True,-0.05
+2 Geological Survey package,20240903_212951_M4.9_CQ.NATA_HH.mseed,Cyprus fine-tuned,36.7,True,1,0.1,True,True,-0.22
+2 Geological Survey package,20240903_212951_M4.9_CQ.AKMS_HH.mseed,regional model (app now),38.1,True,1,-0.07,True,True,-1.3
+2 Geological Survey package,20240903_212951_M4.9_CQ.AKMS_HH.mseed,Cyprus fine-tuned,38.1,True,1,-0.07,True,True,-1.3
+2 Geological Survey package,20240903_212951_M4.9_CQ.APOL_HH.mseed,regional model (app now),62.6,True,1,0.58,True,True,0.98
+2 Geological Survey package,20240903_212951_M4.9_CQ.APOL_HH.mseed,Cyprus fine-tuned,62.6,True,1,0.64,True,True,-0.14
+2 Geological Survey package,20240903_212951_M4.9_CQ.ALEF_HH.mseed,regional model (app now),63.5,True,1,-0.11,True,True,-1.04
+2 Geological Survey package,20240903_212951_M4.9_CQ.ALEF_HH.mseed,Cyprus fine-tuned,63.5,True,1,-0.06,True,True,-1.07
+2 Geological Survey package,20240903_212951_M4.9_CQ.TROD_HH.mseed,regional model (app now),68.4,True,1,-0.07,True,True,-1.34
+2 Geological Survey package,20240903_212951_M4.9_CQ.TROD_HH.mseed,Cyprus fine-tuned,68.4,True,1,0.01,True,True,-1.31
+2 Geological Survey package,20240903_212951_M4.9_KO.LEF_HH.mseed,regional model (app now),75.9,False,0,,True,False,
+2 Geological Survey package,20240903_212951_M4.9_KO.LEF_HH.mseed,Cyprus fine-tuned,75.9,False,0,,True,False,
+2 Geological Survey package,20240903_212951_M4.9_CQ.XYLS_HH.mseed,regional model (app now),86.7,True,1,-0.03,True,True,0.03
+2 Geological Survey package,20240903_212951_M4.9_CQ.XYLS_HH.mseed,Cyprus fine-tuned,86.7,True,1,0.1,True,True,-0.04
+2 Geological Survey package,20240903_212951_M4.9_CQ.ASGA_HH.mseed,regional model (app now),98.2,True,1,1.21,True,True,0.06
+2 Geological Survey package,20240903_212951_M4.9_CQ.ASGA_HH.mseed,Cyprus fine-tuned,98.2,True,1,1.25,True,True,-0.06
+2 Geological Survey package,20240903_212951_M4.9_KO.HSY_HH.mseed,regional model (app now),106.4,False,0,,False,False,
+2 Geological Survey package,20240903_212951_M4.9_KO.HSY_HH.mseed,Cyprus fine-tuned,106.4,False,0,,False,False,
+2 Geological Survey package,20240903_212951_M4.9_GE.CSS_BH.mseed,regional model (app now),109.1,True,1,1.21,True,True,0.22
+2 Geological Survey package,20240903_212951_M4.9_GE.CSS_BH.mseed,Cyprus fine-tuned,109.1,True,1,1.21,True,True,0.21
+2 Geological Survey package,20240903_212951_M4.9_GE.CSS_SH.mseed,regional model (app now),109.1,True,1,1.25,True,True,0.31
+2 Geological Survey package,20240903_212951_M4.9_GE.CSS_SH.mseed,Cyprus fine-tuned,109.1,True,1,1.41,True,True,0.23
+2 Geological Survey package,20240903_212951_M4.9_CQ.ATHA_HH.mseed,regional model (app now),121.4,True,1,0.58,True,True,0.11
+2 Geological Survey package,20240903_212951_M4.9_CQ.ATHA_HH.mseed,Cyprus fine-tuned,121.4,True,1,-0.46,True,True,0.12
+2 Geological Survey package,20240903_212951_M4.9_CQ.MVOU_HH.mseed,regional model (app now),137.3,True,1,-0.06,True,True,-0.42
+2 Geological Survey package,20240903_212951_M4.9_CQ.MVOU_HH.mseed,Cyprus fine-tuned,137.3,True,1,-0.03,True,True,-1.05
+2 Geological Survey package,20240903_212951_M4.9_KO.MAGT_HH.mseed,regional model (app now),163.0,False,0,,False,False,
+2 Geological Survey package,20240903_212951_M4.9_KO.MAGT_HH.mseed,Cyprus fine-tuned,163.0,False,0,,False,False,
+2 Geological Survey package,20240903_212951_M4.9_CQ.DERY_HH.mseed,regional model (app now),168.1,True,1,0.18,True,True,-0.37
+2 Geological Survey package,20240903_212951_M4.9_CQ.DERY_HH.mseed,Cyprus fine-tuned,168.1,True,1,0.26,True,True,-0.255
+2 Geological Survey package,20240903_212951_M4.9_CQ.PARA_HH.mseed,regional model (app now),173.1,True,1,0.29,True,True,-1.08
+2 Geological Survey package,20240903_212951_M4.9_CQ.PARA_HH.mseed,Cyprus fine-tuned,173.1,True,1,0.33,True,True,-1.11
+2 Geological Survey package,20240928_231819_M4.3_CQ.NATA_HH.mseed,regional model (app now),17.3,True,1,0.0,True,True,-1.83
+2 Geological Survey package,20240928_231819_M4.3_CQ.NATA_HH.mseed,Cyprus fine-tuned,17.3,True,1,0.01,True,True,0.8
+2 Geological Survey package,20240928_231819_M4.3_CQ.APOL_HH.mseed,regional model (app now),31.6,True,1,0.01,True,True,0.1
+2 Geological Survey package,20240928_231819_M4.3_CQ.APOL_HH.mseed,Cyprus fine-tuned,31.6,True,1,0.01,True,True,0.07
+2 Geological Survey package,20240928_231819_M4.3_CQ.AKMS_HH.mseed,regional model (app now),46.6,True,1,0.01,True,True,0.03
+2 Geological Survey package,20240928_231819_M4.3_CQ.AKMS_HH.mseed,Cyprus fine-tuned,46.6,True,1,0.01,True,True,0.03
+2 Geological Survey package,20240928_231819_M4.3_CQ.TROD_HH.mseed,regional model (app now),47.4,True,1,0.06,True,True,0.02
+2 Geological Survey package,20240928_231819_M4.3_CQ.TROD_HH.mseed,Cyprus fine-tuned,47.4,True,1,0.05,True,True,-0.01
+2 Geological Survey package,20240928_231819_M4.3_KO.LEF_HH.mseed,regional model (app now),61.2,True,1,0.23,True,True,1.28
+2 Geological Survey package,20240928_231819_M4.3_KO.LEF_HH.mseed,Cyprus fine-tuned,61.2,True,1,0.23,True,True,1.19
+2 Geological Survey package,20240928_231819_M4.3_CQ.XYLS_HH.mseed,regional model (app now),64.5,True,1,0.34,True,True,0.39
+2 Geological Survey package,20240928_231819_M4.3_CQ.XYLS_HH.mseed,Cyprus fine-tuned,64.5,True,1,0.27,True,True,0.39
+2 Geological Survey package,20240928_231819_M4.3_CQ.ASGA_HH.mseed,regional model (app now),68.8,True,1,0.2,True,True,-0.06
+2 Geological Survey package,20240928_231819_M4.3_CQ.ASGA_HH.mseed,Cyprus fine-tuned,68.8,True,1,0.21,True,True,-0.22
+2 Geological Survey package,20240928_231819_M4.3_GE.CSS_BH.mseed,regional model (app now),82.8,True,1,0.17,True,True,0.85
+2 Geological Survey package,20240928_231819_M4.3_GE.CSS_BH.mseed,Cyprus fine-tuned,82.8,True,1,0.18,True,True,0.6
+2 Geological Survey package,20240928_231819_M4.3_GE.CSS_SH.mseed,regional model (app now),82.8,True,1,0.25,True,True,0.81
+2 Geological Survey package,20240928_231819_M4.3_GE.CSS_SH.mseed,Cyprus fine-tuned,82.8,True,1,0.25,True,True,0.53
+2 Geological Survey package,20240928_231819_M4.3_KO.HSY_HH.mseed,regional model (app now),90.5,True,1,0.01,False,True,
+2 Geological Survey package,20240928_231819_M4.3_KO.HSY_HH.mseed,Cyprus fine-tuned,90.5,True,1,0.05,False,True,
+2 Geological Survey package,20240928_231819_M4.3_CQ.MVOU_HH.mseed,regional model (app now),110.3,True,1,0.06,False,True,
+2 Geological Survey package,20240928_231819_M4.3_CQ.MVOU_HH.mseed,Cyprus fine-tuned,110.3,True,1,0.09,False,True,
+2 Geological Survey package,20240928_231819_M4.3_KO.MAGT_HH.mseed,regional model (app now),137.2,True,1,0.93,False,True,
+2 Geological Survey package,20240928_231819_M4.3_KO.MAGT_HH.mseed,Cyprus fine-tuned,137.2,True,1,0.9,False,True,
+2 Geological Survey package,20240928_231819_M4.3_KO.EREN_HH.mseed,regional model (app now),180.9,True,1,1.05,False,True,
+2 Geological Survey package,20240928_231819_M4.3_KO.EREN_HH.mseed,Cyprus fine-tuned,180.9,True,1,1.06,False,True,
+2 Geological Survey package,20241202_212320_M4.1_CQ.ASGA_HH.mseed,regional model (app now),29.3,True,1,-0.02,True,True,0.06
+2 Geological Survey package,20241202_212320_M4.1_CQ.ASGA_HH.mseed,Cyprus fine-tuned,29.3,True,1,-0.02,True,True,0.11
+2 Geological Survey package,20241202_212320_M4.1_CQ.APOL_HH.mseed,regional model (app now),40.5,True,1,0.06,True,True,0.1
+2 Geological Survey package,20241202_212320_M4.1_CQ.APOL_HH.mseed,Cyprus fine-tuned,40.5,True,1,0.06,True,True,-0.19
+2 Geological Survey package,20241202_212320_M4.1_GE.CSS_BH.mseed,regional model (app now),49.0,True,1,-0.27,True,True,1.92
+2 Geological Survey package,20241202_212320_M4.1_GE.CSS_BH.mseed,Cyprus fine-tuned,49.0,True,1,-0.19,True,True,1.91
+2 Geological Survey package,20241202_212320_M4.1_GE.CSS_SH.mseed,regional model (app now),49.0,True,1,-0.19,True,True,1.91
+2 Geological Survey package,20241202_212320_M4.1_GE.CSS_SH.mseed,Cyprus fine-tuned,49.0,True,1,-0.14,True,True,1.91
+2 Geological Survey package,20241202_212320_M4.1_CQ.XYLS_HH.mseed,regional model (app now),58.0,True,1,0.17,True,True,0.3
+2 Geological Survey package,20241202_212320_M4.1_CQ.XYLS_HH.mseed,Cyprus fine-tuned,58.0,True,1,0.25,True,True,0.3
+2 Geological Survey package,20241202_212320_M4.1_CQ.TROD_HH.mseed,regional model (app now),59.7,True,1,-0.11,True,True,1.36
+2 Geological Survey package,20241202_212320_M4.1_CQ.TROD_HH.mseed,Cyprus fine-tuned,59.7,True,1,-0.03,True,True,1.19
+2 Geological Survey package,20241202_212320_M4.1_CQ.MVOU_HH.mseed,regional model (app now),64.2,True,1,0.01,True,True,0.03
+2 Geological Survey package,20241202_212320_M4.1_CQ.MVOU_HH.mseed,Cyprus fine-tuned,64.2,True,1,0.05,True,True,0.02
+2 Geological Survey package,20241202_212320_M4.1_CQ.ATHA_HH.mseed,regional model (app now),69.7,True,1,-0.42,False,True,
+2 Geological Survey package,20241202_212320_M4.1_CQ.ATHA_HH.mseed,Cyprus fine-tuned,69.7,True,1,0.33,False,True,
+2 Geological Survey package,20241202_212320_M4.1_CQ.NATA_HH.mseed,regional model (app now),69.9,True,1,0.01,True,True,1.11
+2 Geological Survey package,20241202_212320_M4.1_CQ.NATA_HH.mseed,Cyprus fine-tuned,69.9,True,1,0.18,True,True,0.67
+2 Geological Survey package,20241202_212320_M4.1_KO.LEF_HH.mseed,regional model (app now),76.0,True,1,-0.82,True,True,0.3
+2 Geological Survey package,20241202_212320_M4.1_KO.LEF_HH.mseed,Cyprus fine-tuned,76.0,True,1,-0.66,True,True,0.24
+2 Geological Survey package,20241202_212320_M4.1_KO.HSY_HH.mseed,regional model (app now),86.7,True,1,-1.225,False,True,
+2 Geological Survey package,20241202_212320_M4.1_KO.HSY_HH.mseed,Cyprus fine-tuned,86.7,True,1,-0.26,False,True,
+2 Geological Survey package,20241202_212320_M4.1_CQ.DERY_HH.mseed,regional model (app now),87.9,True,1,0.01,True,True,0.4
+2 Geological Survey package,20241202_212320_M4.1_CQ.DERY_HH.mseed,Cyprus fine-tuned,87.9,True,1,0.05,True,True,0.33
+2 Geological Survey package,20241202_212320_M4.1_CQ.PARA_HH.mseed,regional model (app now),88.1,True,1,-0.74,True,True,0.68
+2 Geological Survey package,20241202_212320_M4.1_CQ.PARA_HH.mseed,Cyprus fine-tuned,88.1,True,1,-0.7,True,True,0.65
+2 Geological Survey package,20241202_212320_M4.1_KO.MAGT_HH.mseed,regional model (app now),90.7,True,1,1.69,False,True,
+2 Geological Survey package,20241202_212320_M4.1_KO.MAGT_HH.mseed,Cyprus fine-tuned,90.7,True,1,1.74,False,True,
+2 Geological Survey package,20241202_212320_M4.1_CQ.AKMS_HH.mseed,regional model (app now),101.4,True,1,-0.03,True,True,1.4
+2 Geological Survey package,20241202_212320_M4.1_CQ.AKMS_HH.mseed,Cyprus fine-tuned,101.4,True,1,-0.02,True,True,1.45
+2 Geological Survey package,20241205_205305_M4.5_CQ.PARA_HH.mseed,regional model (app now),50.7,True,1,-0.03,True,True,0.26
+2 Geological Survey package,20241205_205305_M4.5_CQ.PARA_HH.mseed,Cyprus fine-tuned,50.7,True,1,-0.02,True,True,0.17
+2 Geological Survey package,20241205_205305_M4.5_CQ.MVOU_HH.mseed,regional model (app now),56.3,True,1,-0.03,True,True,-0.57
+2 Geological Survey package,20241205_205305_M4.5_CQ.MVOU_HH.mseed,Cyprus fine-tuned,56.3,True,1,0.01,True,True,-0.7
+2 Geological Survey package,20241205_205305_M4.5_CQ.DERY_HH.mseed,regional model (app now),57.1,True,1,0.02,True,True,0.15
+2 Geological Survey package,20241205_205305_M4.5_CQ.DERY_HH.mseed,Cyprus fine-tuned,57.1,True,1,0.02,True,True,0.1
+2 Geological Survey package,20241205_205305_M4.5_CQ.ASGA_HH.mseed,regional model (app now),64.0,True,1,-0.15,True,True,0.7
+2 Geological Survey package,20241205_205305_M4.5_CQ.ASGA_HH.mseed,Cyprus fine-tuned,64.0,True,1,-0.09,True,True,0.69
+2 Geological Survey package,20241205_205305_M4.5_GE.CSS_BH.mseed,regional model (app now),68.1,True,1,-0.07,True,True,-0.7
+2 Geological Survey package,20241205_205305_M4.5_GE.CSS_BH.mseed,Cyprus fine-tuned,68.1,True,1,-0.02,True,True,-0.24
+2 Geological Survey package,20241205_205305_M4.5_GE.CSS_SH.mseed,regional model (app now),68.1,True,1,0.02,True,True,-0.08
+2 Geological Survey package,20241205_205305_M4.5_GE.CSS_SH.mseed,Cyprus fine-tuned,68.1,True,1,0.02,True,True,-0.26
+2 Geological Survey package,20241205_205305_M4.5_KO.MAGT_HH.mseed,regional model (app now),68.2,True,1,0.38,False,True,
+2 Geological Survey package,20241205_205305_M4.5_KO.MAGT_HH.mseed,Cyprus fine-tuned,68.2,True,1,0.45,False,True,
+2 Geological Survey package,20241205_205305_M4.5_CQ.ATHA_HH.mseed,regional model (app now),79.1,True,1,-0.1,True,True,0.69
+2 Geological Survey package,20241205_205305_M4.5_CQ.ATHA_HH.mseed,Cyprus fine-tuned,79.1,True,1,-0.06,True,True,0.6
+2 Geological Survey package,20241205_205305_M4.5_CQ.XYLS_HH.mseed,regional model (app now),92.1,True,1,-0.06,True,True,0.01
+2 Geological Survey package,20241205_205305_M4.5_CQ.XYLS_HH.mseed,Cyprus fine-tuned,92.1,True,1,-0.06,True,True,-0.03
+2 Geological Survey package,20241205_205305_M4.5_CQ.APOL_HH.mseed,regional model (app now),94.9,True,1,-0.03,True,True,0.43
+2 Geological Survey package,20241205_205305_M4.5_CQ.APOL_HH.mseed,Cyprus fine-tuned,94.9,True,1,-0.02,True,True,0.39
+2 Geological Survey package,20241205_205305_M4.5_CQ.TROD_HH.mseed,regional model (app now),103.2,True,1,-0.11,True,True,1.25
+2 Geological Survey package,20241205_205305_M4.5_CQ.TROD_HH.mseed,Cyprus fine-tuned,103.2,True,1,-0.06,True,True,1.21
+2 Geological Survey package,20241205_205305_M4.5_KO.HSY_HH.mseed,regional model (app now),109.1,True,1,0.76,True,True,3.16
+2 Geological Survey package,20241205_205305_M4.5_KO.HSY_HH.mseed,Cyprus fine-tuned,109.1,True,1,0.77,True,True,3.18
+2 Geological Survey package,20241205_205305_M4.5_KO.EREN_HH.mseed,regional model (app now),111.2,True,1,0.26,True,False,
+2 Geological Survey package,20241205_205305_M4.5_KO.EREN_HH.mseed,Cyprus fine-tuned,111.2,True,1,0.29,True,False,
+2 Geological Survey package,20241205_205305_M4.5_KO.LEF_HH.mseed,regional model (app now),113.8,True,1,-0.06,True,True,0.01
+2 Geological Survey package,20241205_205305_M4.5_KO.LEF_HH.mseed,Cyprus fine-tuned,113.8,True,1,-0.06,True,True,-0.03
+2 Geological Survey package,20241205_205305_M4.5_CQ.NATA_HH.mseed,regional model (app now),123.3,True,1,0.09,False,True,
+2 Geological Survey package,20241205_205305_M4.5_CQ.NATA_HH.mseed,Cyprus fine-tuned,123.3,True,1,0.1,False,True,
+2 Geological Survey package,20241205_205305_M4.5_CQ.ALEF_HH.mseed,regional model (app now),135.4,True,1,0.06,True,True,1.09
+2 Geological Survey package,20241205_205305_M4.5_CQ.ALEF_HH.mseed,Cyprus fine-tuned,135.4,True,1,0.06,True,True,0.69
+2 Geological Survey package,20241205_205305_M4.5_CQ.AKMS_HH.mseed,regional model (app now),151.1,True,1,0.0,True,True,0.62
+2 Geological Survey package,20241205_205305_M4.5_CQ.AKMS_HH.mseed,Cyprus fine-tuned,151.1,True,1,0.1,True,True,0.59
+2 Geological Survey package,20250605_043233_M4.3_CQ.AKMS_HH.mseed,regional model (app now),86.3,True,1,0.09,True,True,0.25
+2 Geological Survey package,20250605_043233_M4.3_CQ.AKMS_HH.mseed,Cyprus fine-tuned,86.3,True,1,0.18,True,True,0.02
+2 Geological Survey package,20250605_043233_M4.3_KO.LEF_HH.mseed,regional model (app now),96.4,True,1,0.01,False,True,
+2 Geological Survey package,20250605_043233_M4.3_KO.LEF_HH.mseed,Cyprus fine-tuned,96.4,True,1,0.01,False,True,
+2 Geological Survey package,20250605_043233_M4.3_KO.HSY_HH.mseed,regional model (app now),100.3,True,1,0.21,True,True,0.96
+2 Geological Survey package,20250605_043233_M4.3_KO.HSY_HH.mseed,Cyprus fine-tuned,100.3,True,1,0.21,True,True,0.96
+2 Geological Survey package,20250605_043233_M4.3_CQ.TROD_HH.mseed,regional model (app now),112.3,True,1,-0.15,True,True,1.36
+2 Geological Survey package,20250605_043233_M4.3_CQ.TROD_HH.mseed,Cyprus fine-tuned,112.3,True,1,-0.11,True,True,1.31
+2 Geological Survey package,20250605_043233_M4.3_CQ.XYLS_HH.mseed,regional model (app now),117.0,True,1,-0.1,True,True,0.51
+2 Geological Survey package,20250605_043233_M4.3_CQ.XYLS_HH.mseed,Cyprus fine-tuned,117.0,True,1,-0.03,True,True,0.3
+2 Geological Survey package,20250605_043233_M4.3_CQ.NATA_HH.mseed,regional model (app now),117.3,True,1,-0.1,False,False,
+2 Geological Survey package,20250605_043233_M4.3_CQ.NATA_HH.mseed,Cyprus fine-tuned,117.3,True,1,-0.06,False,True,
+2 Geological Survey package,20250605_043233_M4.3_KO.LFK_HH.mseed,regional model (app now),135.6,True,1,0.09,False,True,
+2 Geological Survey package,20250605_043233_M4.3_KO.LFK_HH.mseed,Cyprus fine-tuned,135.6,True,1,0.3,False,True,
+2 Geological Survey package,20250605_043233_M4.3_GE.CSS_BH.mseed,regional model (app now),139.5,True,1,0.46,True,True,1.27
+2 Geological Survey package,20250605_043233_M4.3_GE.CSS_BH.mseed,Cyprus fine-tuned,139.5,True,1,0.53,True,True,1.23
+2 Geological Survey package,20250605_043233_M4.3_GE.CSS_SH.mseed,regional model (app now),139.5,True,1,0.45,True,True,1.18
+2 Geological Survey package,20250605_043233_M4.3_GE.CSS_SH.mseed,Cyprus fine-tuned,139.5,True,1,0.53,True,True,1.16
+2 Geological Survey package,20250605_043233_M4.3_CQ.ASGA_HH.mseed,regional model (app now),147.9,True,2,0.17,True,True,1.8
+2 Geological Survey package,20250605_043233_M4.3_CQ.ASGA_HH.mseed,Cyprus fine-tuned,147.9,True,1,0.18,True,True,1.73
+2 Geological Survey package,20250605_043233_M4.3_CQ.MVOU_HH.mseed,regional model (app now),157.8,True,1,0.01,False,True,
+2 Geological Survey package,20250605_043233_M4.3_CQ.MVOU_HH.mseed,Cyprus fine-tuned,157.8,True,1,0.02,False,True,
+2 Geological Survey package,20250605_043233_M4.3_KO.MAGT_HH.mseed,regional model (app now),168.8,True,1,0.06,False,True,
+2 Geological Survey package,20250605_043233_M4.3_KO.MAGT_HH.mseed,Cyprus fine-tuned,168.8,True,1,0.09,False,True,
+2 Geological Survey package,20250605_043233_M4.3_CQ.DERY_HH.mseed,regional model (app now),181.6,True,1,-0.07,True,True,0.08
+2 Geological Survey package,20250605_043233_M4.3_CQ.DERY_HH.mseed,Cyprus fine-tuned,181.6,True,1,-0.03,True,True,0.05
+2 Geological Survey package,20250605_043233_M4.3_KO.EREN_HH.mseed,regional model (app now),183.7,True,1,-0.51,False,True,
+2 Geological Survey package,20250605_043233_M4.3_KO.EREN_HH.mseed,Cyprus fine-tuned,183.7,True,1,-0.47,False,True,
+2 Geological Survey package,20250623_123742_M4.3_CQ.PARA_HH.mseed,regional model (app now),52.8,True,1,-0.14,True,True,1.16
+2 Geological Survey package,20250623_123742_M4.3_CQ.PARA_HH.mseed,Cyprus fine-tuned,52.8,True,1,-0.1,True,True,1.16
+2 Geological Survey package,20250623_123742_M4.3_CQ.DERY_HH.mseed,regional model (app now),61.7,True,1,0.49,True,True,1.51
+2 Geological Survey package,20250623_123742_M4.3_CQ.DERY_HH.mseed,Cyprus fine-tuned,61.7,True,1,0.54,True,True,1.44
+2 Geological Survey package,20250623_123742_M4.3_CQ.MVOU_HH.mseed,regional model (app now),70.5,True,1,-0.55,True,True,1.18
+2 Geological Survey package,20250623_123742_M4.3_CQ.MVOU_HH.mseed,Cyprus fine-tuned,70.5,True,1,-0.02,True,True,0.94
+2 Geological Survey package,20250623_123742_M4.3_CQ.ASGA_HH.mseed,regional model (app now),84.9,True,1,0.05,True,True,-0.16
+2 Geological Survey package,20250623_123742_M4.3_CQ.ASGA_HH.mseed,Cyprus fine-tuned,84.9,True,1,0.09,True,True,-0.17
+2 Geological Survey package,20250623_123742_M4.3_GE.CSS_BH.mseed,regional model (app now),86.9,True,1,0.05,True,True,-0.43
+2 Geological Survey package,20250623_123742_M4.3_GE.CSS_BH.mseed,Cyprus fine-tuned,86.9,True,1,0.13,True,True,-0.43
+2 Geological Survey package,20250623_123742_M4.3_GE.CSS_SH.mseed,regional model (app now),86.9,True,1,0.06,True,True,-0.43
+2 Geological Survey package,20250623_123742_M4.3_GE.CSS_SH.mseed,Cyprus fine-tuned,86.9,True,1,0.26,True,True,-0.43
+2 Geological Survey package,20250623_123742_M4.3_CQ.ATHA_HH.mseed,regional model (app now),95.2,True,1,-0.86,True,True,5.41
+2 Geological Survey package,20250623_123742_M4.3_CQ.ATHA_HH.mseed,Cyprus fine-tuned,95.2,True,1,0.69,True,True,1.74
+2 Geological Survey package,20250623_123742_M4.3_CQ.XYLS_HH.mseed,regional model (app now),112.0,True,1,0.91,True,True,2.9
+2 Geological Survey package,20250623_123742_M4.3_CQ.XYLS_HH.mseed,Cyprus fine-tuned,112.0,True,1,0.94,True,True,2.78
+2 Geological Survey package,20250623_123742_M4.3_CQ.APOL_HH.mseed,regional model (app now),116.3,True,1,-0.3,True,True,0.92
+2 Geological Survey package,20250623_123742_M4.3_CQ.APOL_HH.mseed,Cyprus fine-tuned,116.3,True,1,-0.27,True,True,0.72
+2 Geological Survey package,20250623_123742_M4.3_CQ.TROD_HH.mseed,regional model (app now),123.9,True,1,0.42,True,True,3.53
+2 Geological Survey package,20250623_123742_M4.3_CQ.TROD_HH.mseed,Cyprus fine-tuned,123.9,True,1,0.5,True,True,3.5
+2 Geological Survey package,20250623_123742_M4.3_CQ.NATA_HH.mseed,regional model (app now),144.7,True,1,1.33,True,True,4.9
+2 Geological Survey package,20250623_123742_M4.3_CQ.NATA_HH.mseed,Cyprus fine-tuned,144.7,True,1,1.78,True,True,4.75
+2 Geological Survey package,20250623_123742_M4.3_CQ.ALEF_HH.mseed,regional model (app now),155.6,True,1,0.04,True,True,7.81
+2 Geological Survey package,20250623_123742_M4.3_CQ.ALEF_HH.mseed,Cyprus fine-tuned,155.6,True,1,0.01,True,True,7.79
+2 Geological Survey package,20250623_123742_M4.3_CQ.AKMS_HH.mseed,regional model (app now),172.2,True,1,0.58,False,True,
+2 Geological Survey package,20250623_123742_M4.3_CQ.AKMS_HH.mseed,Cyprus fine-tuned,172.2,True,1,0.61,False,True,
+2 Geological Survey package,20251112_093125_M5.2_CQ.AKMS_HH.mseed,regional model (app now),26.6,True,1,-0.1,True,True,-0.09
+2 Geological Survey package,20251112_093125_M5.2_CQ.AKMS_HH.mseed,Cyprus fine-tuned,26.6,True,1,-0.07,True,True,-0.1
+2 Geological Survey package,20251112_093125_M5.2_CQ.APOL_HH.mseed,regional model (app now),39.2,True,1,0.05,True,True,0.32
+2 Geological Survey package,20251112_093125_M5.2_CQ.APOL_HH.mseed,Cyprus fine-tuned,39.2,True,1,0.18,True,True,0.32
+2 Geological Survey package,20251112_093125_M5.2_CQ.TROD_HH.mseed,regional model (app now),39.9,True,1,-0.03,True,True,0.36
+2 Geological Survey package,20251112_093125_M5.2_CQ.TROD_HH.mseed,Cyprus fine-tuned,39.9,True,1,0.01,True,True,0.38
+2 Geological Survey package,20251112_093125_M5.2_CQ.ALEF_HH.mseed,regional model (app now),40.9,True,1,-0.14,True,True,-1.33
+2 Geological Survey package,20251112_093125_M5.2_CQ.ALEF_HH.mseed,Cyprus fine-tuned,40.9,True,1,-0.11,True,True,-1.33
+2 Geological Survey package,20251112_093125_M5.2_KO.LEF_HH.mseed,regional model (app now),48.5,True,1,-0.07,True,True,1.17
+2 Geological Survey package,20251112_093125_M5.2_KO.LEF_HH.mseed,Cyprus fine-tuned,48.5,True,1,-0.05,True,False,
+2 Geological Survey package,20251112_093125_M5.2_CQ.XYLS_HH.mseed,regional model (app now),58.2,True,1,0.53,True,True,1.76
+2 Geological Survey package,20251112_093125_M5.2_CQ.XYLS_HH.mseed,Cyprus fine-tuned,58.2,True,1,0.58,True,True,1.73
+2 Geological Survey package,20251112_093125_M5.2_CQ.ASGA_HH.mseed,regional model (app now),71.6,True,1,1.54,True,True,2.95
+2 Geological Survey package,20251112_093125_M5.2_CQ.ASGA_HH.mseed,Cyprus fine-tuned,71.6,True,1,1.57,True,True,2.82
+2 Geological Survey package,20251112_093125_M5.2_KO.HSY_HH.mseed,regional model (app now),79.0,True,1,0.54,False,True,
+2 Geological Survey package,20251112_093125_M5.2_KO.HSY_HH.mseed,Cyprus fine-tuned,79.0,True,1,0.49,False,True,
+2 Geological Survey package,20251112_093125_M5.2_GE.CSS_BH.mseed,regional model (app now),81.0,True,1,0.32,True,True,-0.24
+2 Geological Survey package,20251112_093125_M5.2_GE.CSS_BH.mseed,Cyprus fine-tuned,81.0,True,1,0.38,True,True,-0.28
+2 Geological Survey package,20251112_093125_M5.2_GE.CSS_SH.mseed,regional model (app now),81.0,True,1,0.33,True,True,-0.21
+2 Geological Survey package,20251112_093125_M5.2_GE.CSS_SH.mseed,Cyprus fine-tuned,81.0,True,1,0.42,True,True,-0.24
+2 Geological Survey package,20251112_093125_M5.2_CQ.ATHA_HH.mseed,regional model (app now),92.8,True,1,0.61,True,True,0.97
+2 Geological Survey package,20251112_093125_M5.2_CQ.ATHA_HH.mseed,Cyprus fine-tuned,92.8,True,1,0.61,True,True,1.01
+2 Geological Survey package,20251112_093125_M5.2_CQ.MVOU_HH.mseed,regional model (app now),109.1,True,1,0.45,True,True,0.93
+2 Geological Survey package,20251112_093125_M5.2_CQ.MVOU_HH.mseed,Cyprus fine-tuned,109.1,True,1,0.46,True,True,0.905
+2 Geological Survey package,20251112_093125_M5.2_KO.LFK_HH.mseed,regional model (app now),111.0,True,1,0.66,False,True,
+2 Geological Survey package,20251112_093125_M5.2_KO.LFK_HH.mseed,Cyprus fine-tuned,111.0,True,1,0.74,False,True,
+2 Geological Survey package,20251112_093125_M5.2_KO.MAGT_HH.mseed,regional model (app now),134.6,True,1,0.34,False,True,
+2 Geological Survey package,20251112_093125_M5.2_KO.MAGT_HH.mseed,Cyprus fine-tuned,134.6,True,1,0.38,False,True,
+2 Geological Survey package,20251112_093125_M5.2_CQ.DERY_HH.mseed,regional model (app now),140.1,True,3,0.14,True,True,0.29
+2 Geological Survey package,20251112_093125_M5.2_CQ.DERY_HH.mseed,Cyprus fine-tuned,140.1,True,2,0.22,True,True,0.21
+2 Geological Survey package,20251112_093125_M5.2_CQ.PARA_HH.mseed,regional model (app now),145.4,True,1,0.42,True,True,1.14
+2 Geological Survey package,20251112_093125_M5.2_CQ.PARA_HH.mseed,Cyprus fine-tuned,145.4,True,1,0.38,True,True,1.08
+2 Geological Survey package,20251112_093125_M5.2_KO.EREN_HH.mseed,regional model (app now),175.2,True,1,0.49,False,True,
+2 Geological Survey package,20251112_093125_M5.2_KO.EREN_HH.mseed,Cyprus fine-tuned,175.2,True,1,1.73,False,False,
+2 Geological Survey package,20251112_142331_M5.3_KO.LEF_HH.mseed,regional model (app now),40.3,True,1,0.28,True,True,0.01
+2 Geological Survey package,20251112_142331_M5.3_KO.LEF_HH.mseed,Cyprus fine-tuned,40.3,True,1,0.29,True,True,-0.11
+2 Geological Survey package,20251112_142331_M5.3_KO.HSY_HH.mseed,regional model (app now),70.7,True,1,0.53,True,True,-0.89
+2 Geological Survey package,20251112_142331_M5.3_KO.HSY_HH.mseed,Cyprus fine-tuned,70.7,True,1,0.54,True,True,-0.89
+2 Geological Survey package,20251112_142331_M5.3_GE.CSS_BH.mseed,regional model (app now),77.3,True,1,0.42,True,True,3.42
+2 Geological Survey package,20251112_142331_M5.3_GE.CSS_BH.mseed,Cyprus fine-tuned,77.3,True,1,0.53,True,True,3.42
+2 Geological Survey package,20251112_142331_M5.3_GE.CSS_SH.mseed,regional model (app now),77.3,True,1,0.46,True,True,3.42
+2 Geological Survey package,20251112_142331_M5.3_GE.CSS_SH.mseed,Cyprus fine-tuned,77.3,True,1,0.54,True,True,3.4
+2 Geological Survey package,20251112_142331_M5.3_KO.LFK_HH.mseed,regional model (app now),104.5,True,1,1.14,False,True,
+2 Geological Survey package,20251112_142331_M5.3_KO.LFK_HH.mseed,Cyprus fine-tuned,104.5,True,1,1.215,False,True,
+2 Geological Survey package,20251112_142331_M5.3_KO.MAGT_HH.mseed,regional model (app now),129.8,True,1,0.41,False,True,
+2 Geological Survey package,20251112_142331_M5.3_KO.MAGT_HH.mseed,Cyprus fine-tuned,129.8,True,1,1.05,False,True,
+2 Geological Survey package,20251112_142331_M5.3_KO.EREN_HH.mseed,regional model (app now),168.8,True,1,1.42,False,True,
+2 Geological Survey package,20251112_142331_M5.3_KO.EREN_HH.mseed,Cyprus fine-tuned,168.8,True,1,1.53,False,True,
+2 Geological Survey package,20251113_092726_M4.5_CQ.NATA_HH.mseed,regional model (app now),2.8,True,1,-0.11,True,True,0.75
+2 Geological Survey package,20251113_092726_M4.5_CQ.NATA_HH.mseed,Cyprus fine-tuned,2.8,True,1,-0.07,True,True,0.36
+2 Geological Survey package,20251113_092726_M4.5_CQ.APOL_HH.mseed,regional model (app now),27.1,True,1,0.1,True,True,0.72
+2 Geological Survey package,20251113_092726_M4.5_CQ.APOL_HH.mseed,Cyprus fine-tuned,27.1,True,1,0.13,True,True,0.68
+2 Geological Survey package,20251113_092726_M4.5_CQ.TROD_HH.mseed,regional model (app now),30.5,True,1,-0.15,True,True,-0.02
+2 Geological Survey package,20251113_092726_M4.5_CQ.TROD_HH.mseed,Cyprus fine-tuned,30.5,True,1,-0.03,True,True,-0.06
+2 Geological Survey package,20251113_092726_M4.5_CQ.AKMS_HH.mseed,regional model (app now),35.7,True,1,-0.19,True,True,-0.24
+2 Geological Survey package,20251113_092726_M4.5_CQ.AKMS_HH.mseed,Cyprus fine-tuned,35.7,True,1,-0.14,True,True,-0.52
+2 Geological Survey package,20251113_092726_M4.5_CQ.ALEF_HH.mseed,regional model (app now),41.5,True,1,-0.12,False,True,
+2 Geological Survey package,20251113_092726_M4.5_CQ.ALEF_HH.mseed,Cyprus fine-tuned,41.5,True,1,-0.07,False,True,
+2 Geological Survey package,20251113_092726_M4.5_KO.LEF_HH.mseed,regional model (app now),42.8,True,1,-0.35,True,True,0.6
+2 Geological Survey package,20251113_092726_M4.5_KO.LEF_HH.mseed,Cyprus fine-tuned,42.8,True,1,-0.31,True,True,0.5
+2 Geological Survey package,20251113_092726_M4.5_CQ.XYLS_HH.mseed,regional model (app now),48.5,True,1,0.93,True,True,0.02
+2 Geological Survey package,20251113_092726_M4.5_CQ.XYLS_HH.mseed,Cyprus fine-tuned,48.5,True,1,0.93,True,True,-0.02
+2 Geological Survey package,20251113_092726_M4.5_CQ.ASGA_HH.mseed,regional model (app now),59.3,True,1,1.09,True,True,1.46
+2 Geological Survey package,20251113_092726_M4.5_CQ.ASGA_HH.mseed,Cyprus fine-tuned,59.3,True,1,1.26,True,True,1.43
+2 Geological Survey package,20251113_092726_M4.5_GE.CSS_BH.mseed,regional model (app now),69.7,True,1,-0.15,True,True,0.07
+2 Geological Survey package,20251113_092726_M4.5_GE.CSS_BH.mseed,Cyprus fine-tuned,69.7,True,1,0.86,True,True,-0.01
+2 Geological Survey package,20251113_092726_M4.5_GE.CSS_SH.mseed,regional model (app now),69.7,True,1,0.86,True,True,0.55
+2 Geological Survey package,20251113_092726_M4.5_GE.CSS_SH.mseed,Cyprus fine-tuned,69.7,True,1,0.86,True,True,-0.02
+2 Geological Survey package,20251113_092726_M4.5_KO.HSY_HH.mseed,regional model (app now),72.5,True,1,0.74,True,True,2.37
+2 Geological Survey package,20251113_092726_M4.5_KO.HSY_HH.mseed,Cyprus fine-tuned,72.5,True,1,0.86,True,True,0.42
+2 Geological Survey package,20251113_092726_M4.5_CQ.ATHA_HH.mseed,regional model (app now),82.9,True,1,0.37,True,True,0.2
+2 Geological Survey package,20251113_092726_M4.5_CQ.ATHA_HH.mseed,Cyprus fine-tuned,82.9,True,1,0.41,True,True,0.12
+2 Geological Survey package,20251113_092726_M4.5_CQ.MVOU_HH.mseed,regional model (app now),97.8,True,1,0.01,True,True,0.52
+2 Geological Survey package,20251113_092726_M4.5_CQ.MVOU_HH.mseed,Cyprus fine-tuned,97.8,True,1,0.65,True,True,0.51
+2 Geological Survey package,20251113_092726_M4.5_KO.LFK_HH.mseed,regional model (app now),101.7,True,1,-0.18,False,True,
+2 Geological Survey package,20251113_092726_M4.5_KO.LFK_HH.mseed,Cyprus fine-tuned,101.7,True,1,-0.15,False,True,
+2 Geological Survey package,20251113_092726_M4.5_KO.MAGT_HH.mseed,regional model (app now),123.8,True,1,0.22,False,True,
+2 Geological Survey package,20251113_092726_M4.5_KO.MAGT_HH.mseed,Cyprus fine-tuned,123.8,True,1,0.3,False,True,
+2 Geological Survey package,20251113_092726_M4.5_CQ.DERY_HH.mseed,regional model (app now),128.7,False,3,,True,False,
+2 Geological Survey package,20251113_092726_M4.5_CQ.DERY_HH.mseed,Cyprus fine-tuned,128.7,False,2,,True,False,
+2 Geological Survey package,20251113_092726_M4.5_KO.EREN_HH.mseed,regional model (app now),165.7,True,1,1.13,False,True,
+2 Geological Survey package,20251113_092726_M4.5_KO.EREN_HH.mseed,Cyprus fine-tuned,165.7,True,1,1.18,False,True,
+2 Geological Survey package,20251212_172017_M4.2_CQ.NATA_HH.mseed,regional model (app now),6.1,True,1,-0.03,True,True,0.97
+2 Geological Survey package,20251212_172017_M4.2_CQ.NATA_HH.mseed,Cyprus fine-tuned,6.1,True,1,-0.03,True,True,0.97
+2 Geological Survey package,20251212_172017_M4.2_CQ.AKMS_HH.mseed,regional model (app now),30.4,True,1,-0.03,True,True,0.0
+2 Geological Survey package,20251212_172017_M4.2_CQ.AKMS_HH.mseed,Cyprus fine-tuned,30.4,True,1,-0.02,True,True,-0.01
+2 Geological Survey package,20251212_172017_M4.2_CQ.APOL_HH.mseed,regional model (app now),35.1,True,1,-0.07,True,True,0.58
+2 Geological Survey package,20251212_172017_M4.2_CQ.APOL_HH.mseed,Cyprus fine-tuned,35.1,True,1,-0.07,True,True,0.57
+2 Geological Survey package,20251212_172017_M4.2_CQ.TROD_HH.mseed,regional model (app now),37.9,True,1,-0.16,True,True,0.1
+2 Geological Survey package,20251212_172017_M4.2_CQ.TROD_HH.mseed,Cyprus fine-tuned,37.9,True,1,-0.11,True,True,0.1
+2 Geological Survey package,20251212_172017_M4.2_KO.LEF_HH.mseed,regional model (app now),48.0,True,1,-0.87,True,True,-0.17
+2 Geological Survey package,20251212_172017_M4.2_KO.LEF_HH.mseed,Cyprus fine-tuned,48.0,True,1,-0.86,True,True,-0.455
+2 Geological Survey package,20251212_172017_M4.2_CQ.XYLS_HH.mseed,regional model (app now),56.1,True,1,0.14,True,True,0.23
+2 Geological Survey package,20251212_172017_M4.2_CQ.XYLS_HH.mseed,Cyprus fine-tuned,56.1,True,1,0.14,True,True,0.23
+2 Geological Survey package,20251212_172017_M4.2_CQ.ASGA_HH.mseed,regional model (app now),68.1,True,1,0.06,True,True,2.43
+2 Geological Survey package,20251212_172017_M4.2_CQ.ASGA_HH.mseed,Cyprus fine-tuned,68.1,True,1,0.05,True,True,2.13
+2 Geological Survey package,20251212_172017_M4.2_GE.CSS_BH.mseed,regional model (app now),78.2,True,1,0.97,True,True,0.31
+2 Geological Survey package,20251212_172017_M4.2_GE.CSS_BH.mseed,Cyprus fine-tuned,78.2,True,1,0.94,True,True,0.29
+2 Geological Survey package,20251212_172017_M4.2_GE.CSS_SH.mseed,regional model (app now),78.2,True,1,0.98,True,True,0.31
+2 Geological Survey package,20251212_172017_M4.2_GE.CSS_SH.mseed,Cyprus fine-tuned,78.2,True,1,0.98,True,True,0.31
+2 Geological Survey package,20251212_172017_M4.2_KO.HSY_HH.mseed,regional model (app now),78.3,True,1,0.1,True,True,0.34
+2 Geological Survey package,20251212_172017_M4.2_KO.HSY_HH.mseed,Cyprus fine-tuned,78.3,True,1,0.09,True,True,0.33
+2 Geological Survey package,20251212_172017_M4.2_CQ.MVOU_HH.mseed,regional model (app now),106.3,True,1,0.05,True,True,-0.09
+2 Geological Survey package,20251212_172017_M4.2_CQ.MVOU_HH.mseed,Cyprus fine-tuned,106.3,True,1,0.53,True,True,-0.1
+2 Geological Survey package,20251212_172017_M4.2_KO.LFK_HH.mseed,regional model (app now),109.2,True,1,0.21,False,True,
+2 Geological Survey package,20251212_172017_M4.2_KO.LFK_HH.mseed,Cyprus fine-tuned,109.2,True,1,0.3,False,True,
+2 Geological Survey package,20251212_172017_M4.2_KO.MAGT_HH.mseed,regional model (app now),132.1,True,1,0.06,False,True,
+2 Geological Survey package,20251212_172017_M4.2_KO.MAGT_HH.mseed,Cyprus fine-tuned,132.1,True,1,0.1,False,True,
+2 Geological Survey package,20251212_172017_M4.2_CQ.DERY_HH.mseed,regional model (app now),137.3,True,1,-0.03,True,True,0.49
+2 Geological Survey package,20251212_172017_M4.2_CQ.DERY_HH.mseed,Cyprus fine-tuned,137.3,True,1,0.02,True,True,0.42
+2 Geological Survey package,20251212_172017_M4.2_KO.EREN_HH.mseed,regional model (app now),173.3,True,1,0.54,False,True,
+2 Geological Survey package,20251212_172017_M4.2_KO.EREN_HH.mseed,Cyprus fine-tuned,173.3,True,1,0.62,False,True,
+3 Cyprus test earthquakes,20240301_0000121_KO.IKL.mseed,regional model (app now),43.4,True,2,0.52,True,True,0.39
+3 Cyprus test earthquakes,20240301_0000121_KO.IKL.mseed,Cyprus fine-tuned,43.4,True,2,0.52,True,True,0.35
+3 Cyprus test earthquakes,20240301_0000136_KO.IKL.mseed,regional model (app now),46.5,True,3,0.3,True,True,0.22
+3 Cyprus test earthquakes,20240301_0000136_KO.IKL.mseed,Cyprus fine-tuned,46.5,True,4,0.3,True,True,0.05
+3 Cyprus test earthquakes,20240314_0000068_CQ.AKMS.mseed,regional model (app now),87.5,True,1,-0.131,True,True,-0.213
+3 Cyprus test earthquakes,20240314_0000068_CQ.AKMS.mseed,Cyprus fine-tuned,87.5,True,1,-0.131,True,True,-0.223
+3 Cyprus test earthquakes,20240314_0000068_CQ.ALEF.mseed,regional model (app now),84.9,True,1,-0.021,True,True,0.219
+3 Cyprus test earthquakes,20240314_0000068_CQ.ALEF.mseed,Cyprus fine-tuned,84.9,True,1,0.019,True,True,0.149
+3 Cyprus test earthquakes,20240314_0000068_CQ.APOL.mseed,regional model (app now),26.4,True,1,-0.006,True,True,-0.451
+3 Cyprus test earthquakes,20240314_0000068_CQ.APOL.mseed,Cyprus fine-tuned,26.4,True,1,-0.006,True,True,0.869
+3 Cyprus test earthquakes,20240314_0000068_CQ.ASGA.mseed,regional model (app now),39.1,True,1,0.022,True,True,0.181
+3 Cyprus test earthquakes,20240314_0000068_CQ.ASGA.mseed,Cyprus fine-tuned,39.1,True,1,0.012,True,True,0.171
+3 Cyprus test earthquakes,20240314_0000068_CQ.ATHA.mseed,regional model (app now),80.4,True,1,-0.94,True,True,1.558
+3 Cyprus test earthquakes,20240314_0000068_CQ.ATHA.mseed,Cyprus fine-tuned,80.4,True,1,-0.94,True,True,1.558
+3 Cyprus test earthquakes,20240314_0000068_GE.CSS.mseed,regional model (app now),59.8,True,1,0.027001,True,True,0.055001
+3 Cyprus test earthquakes,20240314_0000068_GE.CSS.mseed,Cyprus fine-tuned,59.8,True,1,0.037001,True,True,0.025001
+3 Cyprus test earthquakes,20240314_0000068_CQ.MVOU.mseed,regional model (app now),80.8,True,1,0.319,True,True,0.293
+3 Cyprus test earthquakes,20240314_0000068_CQ.MVOU.mseed,Cyprus fine-tuned,80.8,True,1,0.389,True,True,0.293
+3 Cyprus test earthquakes,20240314_0000068_CQ.NATA.mseed,regional model (app now),54.0,True,1,-0.043,True,True,0.136
+3 Cyprus test earthquakes,20240314_0000068_CQ.NATA.mseed,Cyprus fine-tuned,54.0,True,1,-0.073,True,True,0.106
+3 Cyprus test earthquakes,20240314_0000068_CQ.OSC1.mseed,regional model (app now),195.5,True,1,0.017,True,True,-0.986
+3 Cyprus test earthquakes,20240314_0000068_CQ.OSC1.mseed,Cyprus fine-tuned,195.5,True,1,0.017,True,True,-1.036
+3 Cyprus test earthquakes,20240314_0000068_CQ.OSC2.mseed,regional model (app now),171.3,True,1,0.31,True,True,0.95
+3 Cyprus test earthquakes,20240314_0000068_CQ.OSC2.mseed,Cyprus fine-tuned,171.3,True,1,0.22,True,True,0.62
+3 Cyprus test earthquakes,20240314_0000068_CQ.PARA.mseed,regional model (app now),108.3,True,1,0.261,True,False,
+3 Cyprus test earthquakes,20240314_0000068_CQ.PARA.mseed,Cyprus fine-tuned,108.3,True,1,0.276,True,True,0.07
+3 Cyprus test earthquakes,20240314_0000068_CQ.TROD.mseed,regional model (app now),54.0,True,1,-0.128,True,False,
+3 Cyprus test earthquakes,20240314_0000068_CQ.TROD.mseed,Cyprus fine-tuned,54.0,True,1,-0.108,True,True,-1.069
+3 Cyprus test earthquakes,20240314_0000068_CQ.XYLS.mseed,regional model (app now),59.2,True,1,0.096,True,True,-0.075
+3 Cyprus test earthquakes,20240314_0000068_CQ.XYLS.mseed,Cyprus fine-tuned,59.2,True,1,0.106,True,True,-0.29
+3 Cyprus test earthquakes,20240602_0000305_CQ.AKMS.mseed,regional model (app now),48.9,True,1,-0.67,True,True,0.271
+3 Cyprus test earthquakes,20240602_0000305_CQ.AKMS.mseed,Cyprus fine-tuned,48.9,True,1,-0.67,True,True,0.271
+3 Cyprus test earthquakes,20240602_0000305_CQ.ALEF.mseed,regional model (app now),32.8,True,1,-0.003,True,True,0.235
+3 Cyprus test earthquakes,20240602_0000305_CQ.ALEF.mseed,Cyprus fine-tuned,32.8,True,1,-0.003,True,True,0.135
+3 Cyprus test earthquakes,20240602_0000305_CQ.APOL.mseed,regional model (app now),91.5,True,1,0.103,True,False,
+3 Cyprus test earthquakes,20240602_0000305_CQ.APOL.mseed,Cyprus fine-tuned,91.5,True,1,-0.067,True,False,
+3 Cyprus test earthquakes,20240602_0000305_CQ.ASGA.mseed,regional model (app now),99.7,True,1,-0.01,True,True,0.422
+3 Cyprus test earthquakes,20240602_0000305_CQ.ASGA.mseed,Cyprus fine-tuned,99.7,True,1,-0.01,True,True,0.372
+3 Cyprus test earthquakes,20240602_0000305_CQ.ATHA.mseed,regional model (app now),88.3,True,1,0.014,True,True,0.342
+3 Cyprus test earthquakes,20240602_0000305_CQ.ATHA.mseed,Cyprus fine-tuned,88.3,True,1,0.044,True,True,0.002
+3 Cyprus test earthquakes,20240602_0000305_GE.CSS.mseed,regional model (app now),92.7,True,1,-0.041,True,True,1.972
+3 Cyprus test earthquakes,20240602_0000305_GE.CSS.mseed,Cyprus fine-tuned,92.7,True,1,-0.041,True,True,1.902
+3 Cyprus test earthquakes,20240602_0000305_CQ.DERY.mseed,regional model (app now),140.1,True,1,-0.047,True,True,2.481
+3 Cyprus test earthquakes,20240602_0000305_CQ.DERY.mseed,Cyprus fine-tuned,140.1,True,1,0.003,True,True,2.451
+3 Cyprus test earthquakes,20240602_0000305_CQ.MVOU.mseed,regional model (app now),113.6,True,1,0.085,True,True,1.102
+3 Cyprus test earthquakes,20240602_0000305_CQ.MVOU.mseed,Cyprus fine-tuned,113.6,True,1,0.095,True,True,0.332
+3 Cyprus test earthquakes,20240602_0000305_CQ.NATA.mseed,regional model (app now),73.5,True,1,0.089,True,True,2.414
+3 Cyprus test earthquakes,20240602_0000305_CQ.NATA.mseed,Cyprus fine-tuned,73.5,True,1,0.089,True,True,2.294
+3 Cyprus test earthquakes,20240602_0000305_CQ.TROD.mseed,regional model (app now),64.1,True,1,0.018,True,False,
+3 Cyprus test earthquakes,20240602_0000305_CQ.TROD.mseed,Cyprus fine-tuned,64.1,True,1,0.023,True,True,-7.551
+3 Cyprus test earthquakes,20240602_0000305_CQ.XYLS.mseed,regional model (app now),69.0,True,1,-0.04,True,True,-0.072
+3 Cyprus test earthquakes,20240602_0000305_CQ.XYLS.mseed,Cyprus fine-tuned,69.0,True,1,-0.04,True,True,-0.072
+3 Cyprus test earthquakes,20240712_0000067_CQ.AKMS.mseed,regional model (app now),77.6,True,1,0.103,True,True,0.068
+3 Cyprus test earthquakes,20240712_0000067_CQ.AKMS.mseed,Cyprus fine-tuned,77.6,True,1,0.093,True,True,0.068
+3 Cyprus test earthquakes,20240712_0000067_CQ.ALEF.mseed,regional model (app now),82.4,True,1,0.578,True,True,-0.683
+3 Cyprus test earthquakes,20240712_0000067_CQ.ALEF.mseed,Cyprus fine-tuned,82.4,True,1,0.608,True,True,-0.683
+3 Cyprus test earthquakes,20240712_0000067_CQ.APOL.mseed,regional model (app now),27.3,True,1,0.0,True,True,-0.617
+3 Cyprus test earthquakes,20240712_0000067_CQ.APOL.mseed,Cyprus fine-tuned,27.3,True,1,0.0,True,True,-0.717
+3 Cyprus test earthquakes,20240712_0000067_CQ.ASGA.mseed,regional model (app now),57.1,True,1,0.104,True,True,0.027
+3 Cyprus test earthquakes,20240712_0000067_CQ.ASGA.mseed,Cyprus fine-tuned,57.1,True,1,0.174,True,True,-0.063
+3 Cyprus test earthquakes,20240712_0000067_GE.CSS.mseed,regional model (app now),76.5,True,1,-0.291,True,True,-0.172
+3 Cyprus test earthquakes,20240712_0000067_GE.CSS.mseed,Cyprus fine-tuned,76.5,True,1,-0.061,True,True,-1.052
+3 Cyprus test earthquakes,20240712_0000067_CQ.DERY.mseed,regional model (app now),128.1,True,1,-0.376,True,True,4.619
+3 Cyprus test earthquakes,20240712_0000067_CQ.DERY.mseed,Cyprus fine-tuned,128.1,True,1,-0.321,True,True,2.724
+3 Cyprus test earthquakes,20240712_0000067_KO.LEF.mseed,regional model (app now),75.6,True,1,-0.11,True,True,1.185
+3 Cyprus test earthquakes,20240712_0000067_KO.LEF.mseed,Cyprus fine-tuned,75.6,True,1,0.01,True,True,1.185
+3 Cyprus test earthquakes,20240712_0000067_KO.MAGT.mseed,regional model (app now),128.0,True,1,0.46,True,True,6.43
+3 Cyprus test earthquakes,20240712_0000067_KO.MAGT.mseed,Cyprus fine-tuned,128.0,True,1,0.43,True,True,6.43
+3 Cyprus test earthquakes,20240712_0000067_CQ.MVOU.mseed,regional model (app now),100.3,True,1,-0.065,True,True,0.902
+3 Cyprus test earthquakes,20240712_0000067_CQ.MVOU.mseed,Cyprus fine-tuned,100.3,True,1,-0.055,True,True,0.152
+3 Cyprus test earthquakes,20240712_0000067_CQ.NATA.mseed,regional model (app now),43.8,True,1,0.201,True,True,0.557
+3 Cyprus test earthquakes,20240712_0000067_CQ.NATA.mseed,Cyprus fine-tuned,43.8,True,1,0.341,True,True,0.497
+3 Cyprus test earthquakes,20240712_0000067_CQ.OSC1.mseed,regional model (app now),174.4,True,2,-0.193,True,True,0.119
+3 Cyprus test earthquakes,20240712_0000067_CQ.OSC1.mseed,Cyprus fine-tuned,174.4,True,2,-0.143,True,True,-0.001
+3 Cyprus test earthquakes,20240712_0000067_CQ.PARA.mseed,regional model (app now),129.9,True,1,0.13,True,True,-1.574
+3 Cyprus test earthquakes,20240712_0000067_CQ.PARA.mseed,Cyprus fine-tuned,129.9,True,1,0.21,True,True,-1.574
+3 Cyprus test earthquakes,20240712_0000067_CQ.XYLS.mseed,regional model (app now),68.7,True,1,-0.132,True,True,-2.772
+3 Cyprus test earthquakes,20240712_0000067_CQ.XYLS.mseed,Cyprus fine-tuned,68.7,True,1,-0.002,True,True,-4.652
+3 Cyprus test earthquakes,20240805_0000239_KO.HSY.mseed,regional model (app now),75.8,True,1,-0.09,True,True,0.72
+3 Cyprus test earthquakes,20240805_0000239_KO.HSY.mseed,Cyprus fine-tuned,75.8,True,1,-0.13,True,True,0.55
+3 Cyprus test earthquakes,20240808_0000258_CQ.ALEF.mseed,regional model (app now),122.2,True,1,0.002,True,True,-0.607
+3 Cyprus test earthquakes,20240808_0000258_CQ.ALEF.mseed,Cyprus fine-tuned,122.2,True,1,-0.028,True,True,-0.667
+3 Cyprus test earthquakes,20240808_0000258_CQ.APOL.mseed,regional model (app now),113.8,True,1,0.086,True,True,0.618
+3 Cyprus test earthquakes,20240808_0000258_CQ.APOL.mseed,Cyprus fine-tuned,113.8,True,1,0.056,True,True,-0.177
+3 Cyprus test earthquakes,20240808_0000258_CQ.ASGA.mseed,regional model (app now),77.2,True,1,0.09,True,True,0.326
+3 Cyprus test earthquakes,20240808_0000258_CQ.ASGA.mseed,Cyprus fine-tuned,77.2,True,1,0.12,True,True,0.136
+3 Cyprus test earthquakes,20240808_0000258_CQ.ATHA.mseed,regional model (app now),49.8,True,1,0.203,True,True,0.167
+3 Cyprus test earthquakes,20240808_0000258_CQ.ATHA.mseed,Cyprus fine-tuned,49.8,True,1,0.203,True,True,0.167
+3 Cyprus test earthquakes,20240808_0000258_GE.CSS.mseed,regional model (app now),60.9,True,1,-0.097002,True,True,-0.059002
+3 Cyprus test earthquakes,20240808_0000258_GE.CSS.mseed,Cyprus fine-tuned,60.9,True,1,-0.097002,True,True,-0.059002
+3 Cyprus test earthquakes,20240808_0000258_CQ.DERY.mseed,regional model (app now),13.6,True,1,0.031,True,True,-0.156
+3 Cyprus test earthquakes,20240808_0000258_CQ.DERY.mseed,Cyprus fine-tuned,13.6,True,1,0.031,True,True,-0.166
+3 Cyprus test earthquakes,20240808_0000258_KO.IKL.mseed,regional model (app now),118.9,True,1,0.02,True,True,2.11
+3 Cyprus test earthquakes,20240808_0000258_KO.IKL.mseed,Cyprus fine-tuned,118.9,True,1,0.02,True,True,1.9
+3 Cyprus test earthquakes,20240808_0000258_CQ.MVOU.mseed,regional model (app now),33.8,True,1,-0.01,True,True,0.153
+3 Cyprus test earthquakes,20240808_0000258_CQ.MVOU.mseed,Cyprus fine-tuned,33.8,True,1,-0.01,True,True,0.083
+3 Cyprus test earthquakes,20240808_0000258_CQ.NATA.mseed,regional model (app now),133.0,True,1,0.127,True,True,0.068
+3 Cyprus test earthquakes,20240808_0000258_CQ.NATA.mseed,Cyprus fine-tuned,133.0,True,1,0.137,True,True,0.078
+3 Cyprus test earthquakes,20240808_0000258_CQ.PARA.mseed,regional model (app now),23.1,True,1,0.033,True,True,-0.097
+3 Cyprus test earthquakes,20240808_0000258_CQ.PARA.mseed,Cyprus fine-tuned,23.1,True,1,0.033,True,True,-0.167
+3 Cyprus test earthquakes,20240808_0000258_CQ.TROD.mseed,regional model (app now),101.5,True,1,0.156,True,True,3.969
+3 Cyprus test earthquakes,20240808_0000258_CQ.TROD.mseed,Cyprus fine-tuned,101.5,True,1,0.156,True,True,3.889
+3 Cyprus test earthquakes,20240808_0000258_CQ.XYLS.mseed,regional model (app now),83.4,True,1,0.003,True,True,-0.205
+3 Cyprus test earthquakes,20240808_0000258_CQ.XYLS.mseed,Cyprus fine-tuned,83.4,True,1,0.003,True,True,-0.215
+3 Cyprus test earthquakes,20240903_0000233_CQ.AKMS.mseed,regional model (app now),38.1,True,2,-0.078,True,True,-1.3
+3 Cyprus test earthquakes,20240903_0000233_CQ.AKMS.mseed,Cyprus fine-tuned,38.1,True,2,-0.078,True,True,-1.3
+3 Cyprus test earthquakes,20240903_0000233_CQ.ALEF.mseed,regional model (app now),63.5,True,1,-0.135,True,True,-1.037
+3 Cyprus test earthquakes,20240903_0000233_CQ.ALEF.mseed,Cyprus fine-tuned,63.5,True,1,-0.055,True,True,-1.087
+3 Cyprus test earthquakes,20240903_0000233_CQ.APOL.mseed,regional model (app now),62.6,True,1,0.556,True,True,0.918
+3 Cyprus test earthquakes,20240903_0000233_CQ.APOL.mseed,Cyprus fine-tuned,62.6,True,1,0.621,True,True,0.928
+3 Cyprus test earthquakes,20240903_0000233_CQ.ASGA.mseed,regional model (app now),98.2,True,1,0.77,True,True,0.046
+3 Cyprus test earthquakes,20240903_0000233_CQ.ASGA.mseed,Cyprus fine-tuned,98.2,True,1,1.21,True,True,-0.074
+3 Cyprus test earthquakes,20240903_0000233_CQ.ATHA.mseed,regional model (app now),121.4,True,1,-0.465,True,True,0.114
+3 Cyprus test earthquakes,20240903_0000233_CQ.ATHA.mseed,Cyprus fine-tuned,121.4,True,1,0.575,True,True,0.109
+3 Cyprus test earthquakes,20240903_0000233_GE.CSS.mseed,regional model (app now),109.1,True,1,1.187001,True,True,0.222001
+3 Cyprus test earthquakes,20240903_0000233_GE.CSS.mseed,Cyprus fine-tuned,109.1,True,1,1.187001,True,True,0.212001
+3 Cyprus test earthquakes,20240903_0000233_CQ.DERY.mseed,regional model (app now),168.1,True,1,0.171,True,True,-0.375
+3 Cyprus test earthquakes,20240903_0000233_CQ.DERY.mseed,Cyprus fine-tuned,168.1,True,1,0.241,True,True,-0.245
+3 Cyprus test earthquakes,20240903_0000233_CQ.MVOU.mseed,regional model (app now),137.3,True,1,-0.061,True,True,-0.422
+3 Cyprus test earthquakes,20240903_0000233_CQ.MVOU.mseed,Cyprus fine-tuned,137.3,True,1,-0.031,True,True,-1.052
+3 Cyprus test earthquakes,20240903_0000233_CQ.NATA.mseed,regional model (app now),36.7,True,2,0.036,True,True,-0.024
+3 Cyprus test earthquakes,20240903_0000233_CQ.NATA.mseed,Cyprus fine-tuned,36.7,True,2,0.106,True,True,-0.104
+3 Cyprus test earthquakes,20240903_0000233_CQ.PARA.mseed,regional model (app now),173.1,True,1,0.273,True,True,-1.09
+3 Cyprus test earthquakes,20240903_0000233_CQ.PARA.mseed,Cyprus fine-tuned,173.1,True,1,0.313,True,True,-1.13
+3 Cyprus test earthquakes,20240903_0000233_CQ.TROD.mseed,regional model (app now),68.4,True,1,-0.089,True,True,-1.315
+3 Cyprus test earthquakes,20240903_0000233_CQ.TROD.mseed,Cyprus fine-tuned,68.4,True,1,-0.009,True,True,-1.365
+3 Cyprus test earthquakes,20240903_0000233_CQ.XYLS.mseed,regional model (app now),86.7,True,1,-0.04,True,True,0.017
+3 Cyprus test earthquakes,20240903_0000233_CQ.XYLS.mseed,Cyprus fine-tuned,86.7,True,1,0.085,True,True,-0.053
+3 Cyprus test earthquakes,20240924_0000209_CQ.AKMS.mseed,regional model (app now),72.6,True,1,-0.007,True,True,0.387
+3 Cyprus test earthquakes,20240924_0000209_CQ.AKMS.mseed,Cyprus fine-tuned,72.6,True,1,-0.007,True,True,0.382
+3 Cyprus test earthquakes,20240924_0000209_CQ.ALEF.mseed,regional model (app now),57.8,True,1,0.116,True,True,0.187
+3 Cyprus test earthquakes,20240924_0000209_CQ.ALEF.mseed,Cyprus fine-tuned,57.8,True,1,0.106,True,True,0.152
+3 Cyprus test earthquakes,20240924_0000209_CQ.APOL.mseed,regional model (app now),28.1,True,1,0.018,True,True,-1.233
+3 Cyprus test earthquakes,20240924_0000209_CQ.APOL.mseed,Cyprus fine-tuned,28.1,True,1,0.018,True,True,0.067
+3 Cyprus test earthquakes,20240924_0000209_CQ.ASGA.mseed,regional model (app now),14.8,True,1,-0.82,True,True,0.126
+3 Cyprus test earthquakes,20240924_0000209_CQ.ASGA.mseed,Cyprus fine-tuned,14.8,True,1,-0.82,True,True,0.126
+3 Cyprus test earthquakes,20240924_0000209_CQ.ATHA.mseed,regional model (app now),43.5,True,1,-0.082,True,True,0.449
+3 Cyprus test earthquakes,20240924_0000209_CQ.ATHA.mseed,Cyprus fine-tuned,43.5,True,1,-0.082,True,True,-0.161
+3 Cyprus test earthquakes,20240924_0000209_GE.CSS.mseed,regional model (app now),25.5,True,1,-0.067,True,True,-0.077
+3 Cyprus test earthquakes,20240924_0000209_GE.CSS.mseed,Cyprus fine-tuned,25.5,True,1,-0.067,True,True,-0.077
+3 Cyprus test earthquakes,20240924_0000209_CQ.DERY.mseed,regional model (app now),83.3,True,2,-0.031,True,True,0.282
+3 Cyprus test earthquakes,20240924_0000209_CQ.DERY.mseed,Cyprus fine-tuned,83.3,True,1,-0.021,True,True,0.212
+3 Cyprus test earthquakes,20240924_0000209_KO.LEF.mseed,regional model (app now),38.5,True,1,0.0,True,True,2.6
+3 Cyprus test earthquakes,20240924_0000209_KO.LEF.mseed,Cyprus fine-tuned,38.5,True,1,0.0,True,True,2.46
+3 Cyprus test earthquakes,20240924_0000209_CQ.MVOU.mseed,regional model (app now),52.8,True,1,-0.074,True,True,0.02
+3 Cyprus test earthquakes,20240924_0000209_CQ.MVOU.mseed,Cyprus fine-tuned,52.8,True,1,-0.064,True,True,-0.06
+3 Cyprus test earthquakes,20240924_0000209_CQ.NATA.mseed,regional model (app now),48.7,True,1,0.058,True,True,-0.39
+3 Cyprus test earthquakes,20240924_0000209_CQ.NATA.mseed,Cyprus fine-tuned,48.7,True,1,0.018,True,True,-1.21
+3 Cyprus test earthquakes,20240924_0000209_CQ.PARA.mseed,regional model (app now),87.9,True,1,-0.005,True,True,0.48
+3 Cyprus test earthquakes,20240924_0000209_CQ.PARA.mseed,Cyprus fine-tuned,87.9,True,1,0.025,True,True,0.44
+3 Cyprus test earthquakes,20240924_0000209_CQ.TROD.mseed,regional model (app now),24.6,True,1,0.074,True,True,2.384
+3 Cyprus test earthquakes,20240924_0000209_CQ.TROD.mseed,Cyprus fine-tuned,24.6,True,1,0.074,True,True,2.314
+3 Cyprus test earthquakes,20240924_0000209_CQ.XYLS.mseed,regional model (app now),20.4,True,1,0.039,True,True,0.244
+3 Cyprus test earthquakes,20240924_0000209_CQ.XYLS.mseed,Cyprus fine-tuned,20.4,True,1,0.039,True,True,0.244
+3 Cyprus test earthquakes,20240928_0000205_KO.LEF.mseed,regional model (app now),61.2,True,1,0.15,True,True,1.21
+3 Cyprus test earthquakes,20240928_0000205_KO.LEF.mseed,Cyprus fine-tuned,61.2,True,1,0.15,True,True,1.19
+3 Cyprus test earthquakes,20241019_0000261_CQ.AKMS.mseed,regional model (app now),52.4,True,1,-0.014,True,True,0.062
+3 Cyprus test earthquakes,20241019_0000261_CQ.AKMS.mseed,Cyprus fine-tuned,52.4,True,1,-0.004,True,True,0.072
+3 Cyprus test earthquakes,20241019_0000261_CQ.ALEF.mseed,regional model (app now),77.1,True,1,0.023,True,True,0.11
+3 Cyprus test earthquakes,20241019_0000261_CQ.ALEF.mseed,Cyprus fine-tuned,77.1,True,1,-0.007,True,True,0.1
+3 Cyprus test earthquakes,20241019_0000261_CQ.APOL.mseed,regional model (app now),67.7,True,1,0.041,True,True,0.295
+3 Cyprus test earthquakes,20241019_0000261_CQ.APOL.mseed,Cyprus fine-tuned,67.7,True,1,0.041,True,True,0.295
+3 Cyprus test earthquakes,20241019_0000261_CQ.ASGA.mseed,regional model (app now),104.7,True,1,0.033,True,True,0.202
+3 Cyprus test earthquakes,20241019_0000261_CQ.ASGA.mseed,Cyprus fine-tuned,104.7,True,1,-0.017,True,True,0.072
+3 Cyprus test earthquakes,20241019_0000261_GE.CSS.mseed,regional model (app now),117.6,True,1,-0.039,True,True,1.214
+3 Cyprus test earthquakes,20241019_0000261_GE.CSS.mseed,Cyprus fine-tuned,117.6,True,1,-0.039,True,True,1.054
+3 Cyprus test earthquakes,20241019_0000261_CQ.MVOU.mseed,regional model (app now),145.5,True,1,-0.242,True,True,0.839
+3 Cyprus test earthquakes,20241019_0000261_CQ.MVOU.mseed,Cyprus fine-tuned,145.5,True,1,-0.222,True,True,0.769
+3 Cyprus test earthquakes,20241019_0000261_CQ.NATA.mseed,regional model (app now),45.8,True,1,0.047,True,True,0.166
+3 Cyprus test earthquakes,20241019_0000261_CQ.NATA.mseed,Cyprus fine-tuned,45.8,True,1,0.047,True,True,0.076
+3 Cyprus test earthquakes,20241019_0000261_CQ.PARA.mseed,regional model (app now),180.5,False,0,,True,False,
+3 Cyprus test earthquakes,20241019_0000261_CQ.PARA.mseed,Cyprus fine-tuned,180.5,True,2,0.428,True,False,
+3 Cyprus test earthquakes,20241019_0000261_CQ.TROD.mseed,regional model (app now),78.6,True,1,-0.174,True,True,0.899
+3 Cyprus test earthquakes,20241019_0000261_CQ.TROD.mseed,Cyprus fine-tuned,78.6,True,1,-0.159,True,True,0.779
+3 Cyprus test earthquakes,20241019_0000261_CQ.XYLS.mseed,regional model (app now),96.8,True,1,0.02,True,True,0.193
+3 Cyprus test earthquakes,20241019_0000261_CQ.XYLS.mseed,Cyprus fine-tuned,96.8,True,1,-0.02,True,True,0.093
+3 Cyprus test earthquakes,20241104_0000268_CQ.AKMS.mseed,regional model (app now),38.2,True,1,0.096,True,True,0.059
+3 Cyprus test earthquakes,20241104_0000268_CQ.AKMS.mseed,Cyprus fine-tuned,38.2,True,1,0.096,True,True,-0.001
+3 Cyprus test earthquakes,20241104_0000268_CQ.ALEF.mseed,regional model (app now),33.5,True,1,-0.014,True,True,-0.41
+3 Cyprus test earthquakes,20241104_0000268_CQ.ALEF.mseed,Cyprus fine-tuned,33.5,True,1,-0.014,True,True,-0.33
+3 Cyprus test earthquakes,20241104_0000268_CQ.ASGA.mseed,regional model (app now),50.0,True,1,0.044,True,True,3.062
+3 Cyprus test earthquakes,20241104_0000268_CQ.ASGA.mseed,Cyprus fine-tuned,50.0,True,1,0.099,True,True,2.892
+3 Cyprus test earthquakes,20241104_0000268_CQ.ATHA.mseed,regional model (app now),69.5,True,1,-0.007,True,True,0.39
+3 Cyprus test earthquakes,20241104_0000268_CQ.ATHA.mseed,Cyprus fine-tuned,69.5,True,1,0.033,True,True,-0.28
+3 Cyprus test earthquakes,20241104_0000268_GE.CSS.mseed,regional model (app now),57.6,True,1,-0.55,True,True,0.446
+3 Cyprus test earthquakes,20241104_0000268_GE.CSS.mseed,Cyprus fine-tuned,57.6,True,1,-0.59,True,True,0.186
+3 Cyprus test earthquakes,20241104_0000268_CQ.DERY.mseed,regional model (app now),116.7,True,1,0.106,True,True,0.443
+3 Cyprus test earthquakes,20241104_0000268_CQ.DERY.mseed,Cyprus fine-tuned,116.7,True,1,0.106,True,True,0.443
+3 Cyprus test earthquakes,20241104_0000268_CQ.MVOU.mseed,regional model (app now),85.7,True,1,0.252,True,True,-0.15
+3 Cyprus test earthquakes,20241104_0000268_CQ.MVOU.mseed,Cyprus fine-tuned,85.7,True,1,0.412,True,True,-0.2
+3 Cyprus test earthquakes,20241104_0000268_CQ.NATA.mseed,regional model (app now),16.3,True,1,0.006,True,True,0.221
+3 Cyprus test earthquakes,20241104_0000268_CQ.NATA.mseed,Cyprus fine-tuned,16.3,True,1,0.006,True,True,0.151
+3 Cyprus test earthquakes,20241104_0000268_CQ.PARA.mseed,regional model (app now),122.2,True,1,-0.072,True,True,0.616
+3 Cyprus test earthquakes,20241104_0000268_CQ.PARA.mseed,Cyprus fine-tuned,122.2,True,1,-0.072,True,True,0.526
+3 Cyprus test earthquakes,20241104_0000268_CQ.TROD.mseed,regional model (app now),16.7,True,1,-0.48,True,True,-0.907
+3 Cyprus test earthquakes,20241104_0000268_CQ.TROD.mseed,Cyprus fine-tuned,16.7,True,1,-0.48,True,True,-0.882
+3 Cyprus test earthquakes,20241104_0000268_CQ.XYLS.mseed,regional model (app now),34.9,True,1,0.081,True,True,1.143
+3 Cyprus test earthquakes,20241104_0000268_CQ.XYLS.mseed,Cyprus fine-tuned,34.9,True,1,0.121,True,True,0.993
+3 Cyprus test earthquakes,20241202_0000248_CQ.AKMS.mseed,regional model (app now),101.4,True,1,-0.044,True,True,1.371
+3 Cyprus test earthquakes,20241202_0000248_CQ.AKMS.mseed,Cyprus fine-tuned,101.4,True,1,-0.014,True,True,1.371
+3 Cyprus test earthquakes,20241202_0000248_CQ.APOL.mseed,regional model (app now),40.5,True,2,0.053,True,True,0.094
+3 Cyprus test earthquakes,20241202_0000248_CQ.APOL.mseed,Cyprus fine-tuned,40.5,True,2,0.053,True,True,0.069
+3 Cyprus test earthquakes,20241202_0000248_GE.CSS.mseed,regional model (app now),49.0,True,2,-0.282,True,True,1.893
+3 Cyprus test earthquakes,20241202_0000248_GE.CSS.mseed,Cyprus fine-tuned,49.0,True,2,-0.202,True,True,1.883
+3 Cyprus test earthquakes,20241202_0000248_CQ.DERY.mseed,regional model (app now),87.9,True,1,0.012,True,True,0.42
+3 Cyprus test earthquakes,20241202_0000248_CQ.DERY.mseed,Cyprus fine-tuned,87.9,True,1,0.047,True,True,0.36
+3 Cyprus test earthquakes,20241202_0000248_KO.LEF.mseed,regional model (app now),76.0,True,1,-0.83,True,True,0.3
+3 Cyprus test earthquakes,20241202_0000248_KO.LEF.mseed,Cyprus fine-tuned,76.0,True,1,-0.66,True,True,0.24
+3 Cyprus test earthquakes,20241202_0000248_CQ.MVOU.mseed,regional model (app now),64.2,True,1,0.085,True,True,0.029
+3 Cyprus test earthquakes,20241202_0000248_CQ.MVOU.mseed,Cyprus fine-tuned,64.2,True,1,0.06,True,True,0.019
+3 Cyprus test earthquakes,20241202_0000248_CQ.NATA.mseed,regional model (app now),69.9,True,1,0.12,True,True,1.094
+3 Cyprus test earthquakes,20241202_0000248_CQ.NATA.mseed,Cyprus fine-tuned,69.9,True,1,0.19,True,True,0.964
+3 Cyprus test earthquakes,20241202_0000248_CQ.PARA.mseed,regional model (app now),88.1,True,1,-0.74,True,True,0.684
+3 Cyprus test earthquakes,20241202_0000248_CQ.PARA.mseed,Cyprus fine-tuned,88.1,True,1,-0.69,True,True,0.654
+3 Cyprus test earthquakes,20241202_0000248_CQ.TROD.mseed,regional model (app now),59.7,True,2,-0.124,True,True,1.364
+3 Cyprus test earthquakes,20241202_0000248_CQ.TROD.mseed,Cyprus fine-tuned,59.7,True,2,-0.044,True,True,1.204
+3 Cyprus test earthquakes,20241202_0000248_CQ.XYLS.mseed,regional model (app now),58.0,True,2,0.174,True,True,0.3
+3 Cyprus test earthquakes,20241202_0000248_CQ.XYLS.mseed,Cyprus fine-tuned,58.0,True,2,0.224,True,True,0.3
+3 Cyprus test earthquakes,20241205_0000250_CQ.AKMS.mseed,regional model (app now),151.1,True,1,0.019,True,True,0.617
+3 Cyprus test earthquakes,20241205_0000250_CQ.AKMS.mseed,Cyprus fine-tuned,151.1,True,1,0.099,True,True,0.597
+3 Cyprus test earthquakes,20241205_0000250_CQ.ALEF.mseed,regional model (app now),135.4,True,1,0.058,True,True,0.699
+3 Cyprus test earthquakes,20241205_0000250_CQ.ALEF.mseed,Cyprus fine-tuned,135.4,True,1,0.058,True,True,0.659
+3 Cyprus test earthquakes,20241205_0000250_CQ.APOL.mseed,regional model (app now),94.9,True,1,-0.036,True,True,0.416
+3 Cyprus test earthquakes,20241205_0000250_CQ.APOL.mseed,Cyprus fine-tuned,94.9,True,1,-0.036,True,True,0.376
+3 Cyprus test earthquakes,20241205_0000250_CQ.ASGA.mseed,regional model (app now),64.0,True,1,-0.155,True,True,0.747
+3 Cyprus test earthquakes,20241205_0000250_CQ.ASGA.mseed,Cyprus fine-tuned,64.0,True,1,-0.08,True,True,0.717
+3 Cyprus test earthquakes,20241205_0000250_CQ.ATHA.mseed,regional model (app now),79.1,True,1,-0.092,True,True,0.71
+3 Cyprus test earthquakes,20241205_0000250_CQ.ATHA.mseed,Cyprus fine-tuned,79.1,True,1,-0.052,True,True,0.58
+3 Cyprus test earthquakes,20241205_0000250_GE.CSS.mseed,regional model (app now),68.1,True,1,-0.07,True,True,-0.24
+3 Cyprus test earthquakes,20241205_0000250_GE.CSS.mseed,Cyprus fine-tuned,68.1,True,1,-0.03,True,True,-0.24
+3 Cyprus test earthquakes,20241205_0000250_CQ.DERY.mseed,regional model (app now),57.1,True,1,0.013,True,True,0.15
+3 Cyprus test earthquakes,20241205_0000250_CQ.DERY.mseed,Cyprus fine-tuned,57.1,True,1,0.013,True,True,0.1
+3 Cyprus test earthquakes,20241205_0000250_KO.HSY.mseed,regional model (app now),109.1,True,1,0.74,True,True,3.17
+3 Cyprus test earthquakes,20241205_0000250_KO.HSY.mseed,Cyprus fine-tuned,109.1,True,1,0.75,True,True,3.2
+3 Cyprus test earthquakes,20241205_0000250_KO.IKL.mseed,regional model (app now),187.5,True,1,-0.31,True,True,-0.645
+3 Cyprus test earthquakes,20241205_0000250_KO.IKL.mseed,Cyprus fine-tuned,187.5,True,1,-0.29,True,True,-0.735
+3 Cyprus test earthquakes,20241205_0000250_KO.LEF.mseed,regional model (app now),113.8,True,1,-0.09,True,True,-0.01
+3 Cyprus test earthquakes,20241205_0000250_KO.LEF.mseed,Cyprus fine-tuned,113.8,True,1,-0.05,True,True,-0.02
+3 Cyprus test earthquakes,20241205_0000250_CQ.MVOU.mseed,regional model (app now),56.3,True,1,-0.032,True,True,-0.57
+3 Cyprus test earthquakes,20241205_0000250_CQ.MVOU.mseed,Cyprus fine-tuned,56.3,True,1,0.008,True,True,-0.69
+3 Cyprus test earthquakes,20241205_0000250_CQ.PARA.mseed,regional model (app now),50.7,True,1,-0.038,True,True,0.285
+3 Cyprus test earthquakes,20241205_0000250_CQ.PARA.mseed,Cyprus fine-tuned,50.7,True,1,-0.028,True,True,0.185
+3 Cyprus test earthquakes,20241205_0000250_CQ.TROD.mseed,regional model (app now),103.2,True,1,-0.138,True,True,1.216
+3 Cyprus test earthquakes,20241205_0000250_CQ.TROD.mseed,Cyprus fine-tuned,103.2,True,1,-0.098,True,True,1.166
+3 Cyprus test earthquakes,20241205_0000250_CQ.XYLS.mseed,regional model (app now),92.1,True,1,-0.063,True,True,-0.024
+3 Cyprus test earthquakes,20241205_0000250_CQ.XYLS.mseed,Cyprus fine-tuned,92.1,True,1,-0.083,True,True,-0.039
+3 Cyprus test earthquakes,20250123_0000086_CQ.AKMS.mseed,regional model (app now),64.7,True,1,-0.095,True,True,0.2
+3 Cyprus test earthquakes,20250123_0000086_CQ.AKMS.mseed,Cyprus fine-tuned,64.7,True,1,-0.055,True,True,0.0
+3 Cyprus test earthquakes,20250123_0000086_CQ.APOL.mseed,regional model (app now),109.1,True,1,0.022,True,False,
+3 Cyprus test earthquakes,20250123_0000086_CQ.APOL.mseed,Cyprus fine-tuned,109.1,True,1,-0.088,True,False,
+3 Cyprus test earthquakes,20250123_0000086_CQ.ASGA.mseed,regional model (app now),115.4,True,1,0.007,True,False,
+3 Cyprus test earthquakes,20250123_0000086_CQ.ASGA.mseed,Cyprus fine-tuned,115.4,True,1,0.007,True,True,0.857
+3 Cyprus test earthquakes,20250123_0000086_GE.CSS.mseed,regional model (app now),106.6,True,1,-0.008,True,False,
+3 Cyprus test earthquakes,20250123_0000086_GE.CSS.mseed,Cyprus fine-tuned,106.6,True,1,-0.008,True,True,-2.341
+3 Cyprus test earthquakes,20250123_0000086_KO.LFK.mseed,regional model (app now),104.3,True,1,0.07,True,True,0.38
+3 Cyprus test earthquakes,20250123_0000086_KO.LFK.mseed,Cyprus fine-tuned,104.3,True,1,0.07,True,True,-0.76
+3 Cyprus test earthquakes,20250123_0000086_KO.LMOS.mseed,regional model (app now),114.0,True,1,0.11,True,True,2.08
+3 Cyprus test earthquakes,20250123_0000086_KO.LMOS.mseed,Cyprus fine-tuned,114.0,True,1,0.11,True,True,2.01
+3 Cyprus test earthquakes,20250123_0000086_CQ.MVOU.mseed,regional model (app now),125.2,True,1,0.281,True,True,0.468
+3 Cyprus test earthquakes,20250123_0000086_CQ.MVOU.mseed,Cyprus fine-tuned,125.2,True,1,0.281,True,True,0.468
+3 Cyprus test earthquakes,20250123_0000086_CQ.NATA.mseed,regional model (app now),91.1,True,1,0.099,True,True,1.828
+3 Cyprus test earthquakes,20250123_0000086_CQ.NATA.mseed,Cyprus fine-tuned,91.1,True,1,0.099,True,True,1.198
+3 Cyprus test earthquakes,20250123_0000086_CQ.PARA.mseed,regional model (app now),159.3,True,1,0.085,True,True,1.754
+3 Cyprus test earthquakes,20250123_0000086_CQ.PARA.mseed,Cyprus fine-tuned,159.3,True,1,-0.115,True,True,1.484
+3 Cyprus test earthquakes,20250123_0000086_CQ.TROD.mseed,regional model (app now),81.2,True,1,0.106,True,True,0.619
+3 Cyprus test earthquakes,20250123_0000086_CQ.TROD.mseed,Cyprus fine-tuned,81.2,True,1,0.136,True,True,0.619
+3 Cyprus test earthquakes,20250123_0000086_CQ.XYLS.mseed,regional model (app now),84.4,True,1,-0.09,True,True,0.162
+3 Cyprus test earthquakes,20250123_0000086_CQ.XYLS.mseed,Cyprus fine-tuned,84.4,True,1,-0.06,True,True,0.152
+3 Cyprus test earthquakes,20250324_0000118_CQ.AKMS.mseed,regional model (app now),54.0,True,1,0.038,True,True,0.136
+3 Cyprus test earthquakes,20250324_0000118_CQ.AKMS.mseed,Cyprus fine-tuned,54.0,True,1,0.078,True,True,-0.124
+3 Cyprus test earthquakes,20250324_0000118_CQ.ALEF.mseed,regional model (app now),38.6,True,1,0.102,True,True,0.251
+3 Cyprus test earthquakes,20250324_0000118_CQ.ALEF.mseed,Cyprus fine-tuned,38.6,True,1,0.132,True,True,0.211
+3 Cyprus test earthquakes,20250324_0000118_CQ.APOL.mseed,regional model (app now),28.5,True,1,0.002,True,True,0.196
+3 Cyprus test earthquakes,20250324_0000118_CQ.APOL.mseed,Cyprus fine-tuned,28.5,True,1,0.002,True,True,0.116
+3 Cyprus test earthquakes,20250324_0000118_CQ.ASGA.mseed,regional model (app now),34.1,True,1,0.019,True,True,-0.089
+3 Cyprus test earthquakes,20250324_0000118_CQ.ASGA.mseed,Cyprus fine-tuned,34.1,True,1,0.019,True,True,-0.089
+3 Cyprus test earthquakes,20250324_0000118_GE.CSS.mseed,regional model (app now),38.2,True,1,-0.057,True,True,0.232
+3 Cyprus test earthquakes,20250324_0000118_GE.CSS.mseed,Cyprus fine-tuned,38.2,True,1,-0.047,True,True,0.242
+3 Cyprus test earthquakes,20250324_0000118_KO.LEF.mseed,regional model (app now),21.9,True,1,-0.04,True,True,0.11
+3 Cyprus test earthquakes,20250324_0000118_KO.LEF.mseed,Cyprus fine-tuned,21.9,True,1,-0.04,True,True,0.11
+3 Cyprus test earthquakes,20250324_0000118_CQ.MVOU.mseed,regional model (app now),66.2,True,1,0.068,True,True,1.028
+3 Cyprus test earthquakes,20250324_0000118_CQ.MVOU.mseed,Cyprus fine-tuned,66.2,True,1,0.068,True,True,1.003
+3 Cyprus test earthquakes,20250324_0000118_CQ.NATA.mseed,regional model (app now),35.4,True,1,0.137,True,True,1.145
+3 Cyprus test earthquakes,20250324_0000118_CQ.NATA.mseed,Cyprus fine-tuned,35.4,True,1,0.142,True,True,1.815
+3 Cyprus test earthquakes,20250324_0000118_CQ.XYLS.mseed,regional model (app now),15.8,True,1,0.009,True,True,0.163
+3 Cyprus test earthquakes,20250324_0000118_CQ.XYLS.mseed,Cyprus fine-tuned,15.8,True,1,0.009,True,True,0.153
+3 Cyprus test earthquakes,20250605_0000055_KO.LMOS.mseed,regional model (app now),102.5,True,1,0.07,True,True,0.02
+3 Cyprus test earthquakes,20250605_0000055_KO.LMOS.mseed,Cyprus fine-tuned,102.5,True,1,0.11,True,True,0.01
+3 Cyprus test earthquakes,20250623_0000117_CQ.ALEF.mseed,regional model (app now),155.6,True,1,0.016,True,True,7.772
+3 Cyprus test earthquakes,20250623_0000117_CQ.ALEF.mseed,Cyprus fine-tuned,155.6,True,1,-0.009,True,True,7.767
+3 Cyprus test earthquakes,20250623_0000117_CQ.APOL.mseed,regional model (app now),116.3,True,1,-0.324,True,True,0.911
+3 Cyprus test earthquakes,20250623_0000117_CQ.APOL.mseed,Cyprus fine-tuned,116.3,True,1,-0.284,True,True,0.671
+3 Cyprus test earthquakes,20250623_0000117_CQ.ASGA.mseed,regional model (app now),84.9,True,1,0.05,True,True,-0.165
+3 Cyprus test earthquakes,20250623_0000117_CQ.ASGA.mseed,Cyprus fine-tuned,84.9,True,1,0.08,True,True,-0.18
+3 Cyprus test earthquakes,20250623_0000117_CQ.ATHA.mseed,regional model (app now),95.2,True,1,-0.855,True,True,5.42
+3 Cyprus test earthquakes,20250623_0000117_CQ.ATHA.mseed,Cyprus fine-tuned,95.2,True,1,0.675,True,True,1.75
+3 Cyprus test earthquakes,20250623_0000117_GE.CSS.mseed,regional model (app now),86.9,True,1,0.03,True,True,-0.428
+3 Cyprus test earthquakes,20250623_0000117_GE.CSS.mseed,Cyprus fine-tuned,86.9,True,1,0.1,True,True,-0.428
+3 Cyprus test earthquakes,20250623_0000117_CQ.DERY.mseed,regional model (app now),61.7,True,1,0.537,True,True,1.486
+3 Cyprus test earthquakes,20250623_0000117_CQ.DERY.mseed,Cyprus fine-tuned,61.7,True,1,0.537,True,True,1.431
+3 Cyprus test earthquakes,20250623_0000117_KO.IKL.mseed,regional model (app now),194.2,True,1,-0.46,True,True,1.82
+3 Cyprus test earthquakes,20250623_0000117_KO.IKL.mseed,Cyprus fine-tuned,194.2,True,1,-0.42,True,True,1.82
+3 Cyprus test earthquakes,20250623_0000117_CQ.MVOU.mseed,regional model (app now),70.5,True,1,-0.57,True,True,1.19
+3 Cyprus test earthquakes,20250623_0000117_CQ.MVOU.mseed,Cyprus fine-tuned,70.5,True,1,-0.02,True,True,0.95
+3 Cyprus test earthquakes,20250623_0000117_CQ.NATA.mseed,regional model (app now),144.7,True,1,1.301,True,True,4.907
+3 Cyprus test earthquakes,20250623_0000117_CQ.NATA.mseed,Cyprus fine-tuned,144.7,True,1,1.771,True,True,4.747
+3 Cyprus test earthquakes,20250623_0000117_CQ.PARA.mseed,regional model (app now),52.8,True,1,-0.142,True,True,1.157
+3 Cyprus test earthquakes,20250623_0000117_CQ.PARA.mseed,Cyprus fine-tuned,52.8,True,1,-0.102,True,True,1.157
+3 Cyprus test earthquakes,20250623_0000117_CQ.TROD.mseed,regional model (app now),123.9,True,1,0.426,True,True,3.531
+3 Cyprus test earthquakes,20250623_0000117_CQ.TROD.mseed,Cyprus fine-tuned,123.9,True,1,0.466,True,True,3.451
+3 Cyprus test earthquakes,20250623_0000117_CQ.XYLS.mseed,regional model (app now),112.0,True,1,0.903,True,True,2.91
+3 Cyprus test earthquakes,20250623_0000117_CQ.XYLS.mseed,Cyprus fine-tuned,112.0,True,1,0.943,True,True,2.79
+3 Cyprus test earthquakes,20250710_0000114_KO.HSY.mseed,regional model (app now),117.9,True,1,1.9,True,False,
+3 Cyprus test earthquakes,20250710_0000114_KO.HSY.mseed,Cyprus fine-tuned,117.9,False,0,,True,False,
+3 Cyprus test earthquakes,20250710_0000114_KO.LEF.mseed,regional model (app now),91.4,True,1,-0.29,True,True,1.33
+3 Cyprus test earthquakes,20250710_0000114_KO.LEF.mseed,Cyprus fine-tuned,91.4,True,1,-0.25,True,True,1.33
+3 Cyprus test earthquakes,20250820_0000416_KO.LFK.mseed,regional model (app now),23.3,True,1,0.0,True,True,0.79
+3 Cyprus test earthquakes,20250820_0000416_KO.LFK.mseed,Cyprus fine-tuned,23.3,True,1,0.04,True,True,0.45
+3 Cyprus test earthquakes,20251001_0000182_CQ.AKMS.mseed,regional model (app now),129.2,True,1,-0.027,True,True,1.327
+3 Cyprus test earthquakes,20251001_0000182_CQ.AKMS.mseed,Cyprus fine-tuned,129.2,True,1,-0.017,True,True,0.677
+3 Cyprus test earthquakes,20251001_0000182_CQ.ALEF.mseed,regional model (app now),102.1,True,2,-0.027,True,True,0.527
+3 Cyprus test earthquakes,20251001_0000182_CQ.ALEF.mseed,Cyprus fine-tuned,102.1,True,2,-0.067,True,True,0.517
+3 Cyprus test earthquakes,20251001_0000182_CQ.ASGA.mseed,regional model (app now),73.9,True,1,-0.005,True,True,0.254
+3 Cyprus test earthquakes,20251001_0000182_CQ.ASGA.mseed,Cyprus fine-tuned,73.9,True,1,-0.005,True,True,-1.276
+3 Cyprus test earthquakes,20251001_0000182_CQ.ATHA.mseed,regional model (app now),35.3,True,1,0.017,True,True,1.317
+3 Cyprus test earthquakes,20251001_0000182_CQ.ATHA.mseed,Cyprus fine-tuned,35.3,True,1,0.017,True,True,-2.943
+3 Cyprus test earthquakes,20251001_0000182_GE.CSS.mseed,regional model (app now),53.7,True,1,-0.125,True,True,0.125
+3 Cyprus test earthquakes,20251001_0000182_GE.CSS.mseed,Cyprus fine-tuned,53.7,True,1,-1.245,True,True,0.105
+3 Cyprus test earthquakes,20251001_0000182_CQ.DERY.mseed,regional model (app now),38.9,True,1,0.008,True,True,0.304
+3 Cyprus test earthquakes,20251001_0000182_CQ.DERY.mseed,Cyprus fine-tuned,38.9,True,1,0.008,True,True,0.304
+3 Cyprus test earthquakes,20251001_0000182_KO.LEF.mseed,regional model (app now),81.9,True,1,-0.97,True,True,0.38
+3 Cyprus test earthquakes,20251001_0000182_KO.LEF.mseed,Cyprus fine-tuned,81.9,True,1,-0.98,True,True,0.34
+3 Cyprus test earthquakes,20251001_0000182_CQ.MVOU.mseed,regional model (app now),36.4,True,1,-0.029,True,True,0.613
+3 Cyprus test earthquakes,20251001_0000182_CQ.MVOU.mseed,Cyprus fine-tuned,36.4,True,1,-0.029,True,True,0.563
+3 Cyprus test earthquakes,20251001_0000182_CQ.PARA.mseed,regional model (app now),49.3,True,1,0.215,True,True,1.375
+3 Cyprus test earthquakes,20251001_0000182_CQ.PARA.mseed,Cyprus fine-tuned,49.3,True,1,0.125,True,True,1.175
+3 Cyprus test earthquakes,20251001_0000182_CQ.TROD.mseed,regional model (app now),87.5,True,1,-0.005,True,True,-1.02
+3 Cyprus test earthquakes,20251001_0000182_CQ.TROD.mseed,Cyprus fine-tuned,87.5,True,1,-0.005,True,True,-1.05
+3 Cyprus test earthquakes,20251001_0000182_CQ.XYLS.mseed,regional model (app now),69.3,True,2,-0.017,True,True,0.737
+3 Cyprus test earthquakes,20251001_0000182_CQ.XYLS.mseed,Cyprus fine-tuned,69.3,True,2,-0.017,True,True,0.677
+3 Cyprus test earthquakes,20251112_0000180_CQ.AKMS.mseed,regional model (app now),26.6,True,1,-0.116,True,True,-0.091
+3 Cyprus test earthquakes,20251112_0000180_CQ.AKMS.mseed,Cyprus fine-tuned,26.6,True,1,-0.086,True,True,-0.101
+3 Cyprus test earthquakes,20251112_0000180_CQ.ALEF.mseed,regional model (app now),40.9,True,2,-0.146,True,True,-1.339
+3 Cyprus test earthquakes,20251112_0000180_CQ.ALEF.mseed,Cyprus fine-tuned,40.9,True,1,-0.116,True,True,-1.339
+3 Cyprus test earthquakes,20251112_0000180_CQ.APOL.mseed,regional model (app now),39.2,True,1,0.07,True,True,0.309
+3 Cyprus test earthquakes,20251112_0000180_CQ.APOL.mseed,Cyprus fine-tuned,39.2,True,1,0.24,True,True,0.299
+3 Cyprus test earthquakes,20251112_0000180_CQ.ASGA.mseed,regional model (app now),71.6,True,1,1.525,True,True,2.946
+3 Cyprus test earthquakes,20251112_0000180_CQ.ASGA.mseed,Cyprus fine-tuned,71.6,True,1,1.525,True,True,2.816
+3 Cyprus test earthquakes,20251112_0000180_CQ.ATHA.mseed,regional model (app now),92.8,True,1,0.611,True,True,0.98
+3 Cyprus test earthquakes,20251112_0000180_CQ.ATHA.mseed,Cyprus fine-tuned,92.8,True,1,0.611,True,True,0.98
+3 Cyprus test earthquakes,20251112_0000180_GE.CSS.mseed,regional model (app now),81.0,True,1,0.324,True,True,-0.245
+3 Cyprus test earthquakes,20251112_0000180_GE.CSS.mseed,Cyprus fine-tuned,81.0,True,1,0.384,True,True,-0.275
+3 Cyprus test earthquakes,20251112_0000180_CQ.DERY.mseed,regional model (app now),140.1,True,2,0.169,True,True,0.275
+3 Cyprus test earthquakes,20251112_0000180_CQ.DERY.mseed,Cyprus fine-tuned,140.1,True,2,0.249,True,True,0.195
+3 Cyprus test earthquakes,20251112_0000180_KO.LEF.mseed,regional model (app now),48.5,True,1,-0.07,True,True,1.175
+3 Cyprus test earthquakes,20251112_0000180_KO.LEF.mseed,Cyprus fine-tuned,48.5,True,1,-0.04,True,True,2.68
+3 Cyprus test earthquakes,20251112_0000180_CQ.MVOU.mseed,regional model (app now),109.1,True,1,0.421,True,True,0.939
+3 Cyprus test earthquakes,20251112_0000180_CQ.MVOU.mseed,Cyprus fine-tuned,109.1,True,1,0.451,True,True,0.889
+3 Cyprus test earthquakes,20251112_0000180_CQ.PARA.mseed,regional model (app now),145.4,True,1,0.416,True,True,1.138
+3 Cyprus test earthquakes,20251112_0000180_CQ.PARA.mseed,Cyprus fine-tuned,145.4,True,1,0.376,True,True,1.078
+3 Cyprus test earthquakes,20251112_0000180_CQ.TROD.mseed,regional model (app now),39.9,True,2,-0.033,True,True,0.35
+3 Cyprus test earthquakes,20251112_0000180_CQ.TROD.mseed,Cyprus fine-tuned,39.9,True,2,0.007,True,True,0.39
+3 Cyprus test earthquakes,20251112_0000180_CQ.XYLS.mseed,regional model (app now),58.2,True,1,0.512,True,True,1.758
+3 Cyprus test earthquakes,20251112_0000180_CQ.XYLS.mseed,Cyprus fine-tuned,58.2,True,1,0.592,True,True,1.738
+3 Cyprus test earthquakes,20251112_0000183_KO.LEF.mseed,regional model (app now),35.5,True,1,-0.75,True,True,-1.61
+3 Cyprus test earthquakes,20251112_0000183_KO.LEF.mseed,Cyprus fine-tuned,35.5,True,1,-0.72,True,True,-1.51
+3 Cyprus test earthquakes,20251112_0000198_CQ.AKMS.mseed,regional model (app now),27.3,True,2,0.013,True,True,-0.07
+3 Cyprus test earthquakes,20251112_0000198_CQ.AKMS.mseed,Cyprus fine-tuned,27.3,True,2,0.023,True,True,-0.07
+3 Cyprus test earthquakes,20251112_0000198_CQ.ALEF.mseed,regional model (app now),30.3,True,2,0.001,True,True,0.094
+3 Cyprus test earthquakes,20251112_0000198_CQ.ALEF.mseed,Cyprus fine-tuned,30.3,True,2,0.031,True,True,0.094
+3 Cyprus test earthquakes,20251112_0000198_CQ.APOL.mseed,regional model (app now),34.7,True,1,-0.042,True,True,1.401
+3 Cyprus test earthquakes,20251112_0000198_CQ.APOL.mseed,Cyprus fine-tuned,34.7,True,1,-0.037,True,True,1.401
+3 Cyprus test earthquakes,20251112_0000198_CQ.ASGA.mseed,regional model (app now),61.6,True,1,-0.028,True,True,0.257
+3 Cyprus test earthquakes,20251112_0000198_CQ.ASGA.mseed,Cyprus fine-tuned,61.6,True,1,0.012,True,True,0.067
+3 Cyprus test earthquakes,20251112_0000198_CQ.ATHA.mseed,regional model (app now),79.3,False,0,,True,False,
+3 Cyprus test earthquakes,20251112_0000198_CQ.ATHA.mseed,Cyprus fine-tuned,79.3,True,2,0.212,True,False,
+3 Cyprus test earthquakes,20251112_0000198_GE.CSS.mseed,regional model (app now),68.7,True,1,-0.948,True,True,0.564
+3 Cyprus test earthquakes,20251112_0000198_GE.CSS.mseed,Cyprus fine-tuned,68.7,True,1,-1.078,True,True,0.504
+3 Cyprus test earthquakes,20251112_0000198_CQ.NATA.mseed,regional model (app now),11.7,True,2,0.067,True,True,0.133
+3 Cyprus test earthquakes,20251112_0000198_CQ.NATA.mseed,Cyprus fine-tuned,11.7,True,1,0.067,True,True,0.133
+3 Cyprus test earthquakes,20251112_0000198_CQ.TROD.mseed,regional model (app now),26.6,True,3,0.056,True,True,-0.31
+3 Cyprus test earthquakes,20251112_0000198_CQ.TROD.mseed,Cyprus fine-tuned,26.6,True,2,0.056,True,True,-0.31
+3 Cyprus test earthquakes,20251112_0000198_CQ.XYLS.mseed,regional model (app now),44.8,True,3,0.019,True,True,-0.664
+3 Cyprus test earthquakes,20251112_0000198_CQ.XYLS.mseed,Cyprus fine-tuned,44.8,True,2,-0.011,True,True,-0.684
+3 Cyprus test earthquakes,20251112_0000274_KO.HSY.mseed,regional model (app now),70.7,True,1,0.49,True,True,-0.885
+3 Cyprus test earthquakes,20251112_0000274_KO.HSY.mseed,Cyprus fine-tuned,70.7,True,1,0.54,True,True,-0.89
+3 Cyprus test earthquakes,20251112_0000274_KO.LEF.mseed,regional model (app now),40.3,True,2,0.25,True,True,0.05
+3 Cyprus test earthquakes,20251112_0000274_KO.LEF.mseed,Cyprus fine-tuned,40.3,True,2,0.29,True,True,-0.11
+3 Cyprus test earthquakes,20251112_0000287_CQ.ALEF.mseed,regional model (app now),24.7,True,3,0.107,True,True,-0.125
+3 Cyprus test earthquakes,20251112_0000287_CQ.ALEF.mseed,Cyprus fine-tuned,24.7,True,3,0.122,True,True,-0.185
+3 Cyprus test earthquakes,20251112_0000287_CQ.APOL.mseed,regional model (app now),43.3,True,4,0.327,True,True,-0.396
+3 Cyprus test earthquakes,20251112_0000287_CQ.APOL.mseed,Cyprus fine-tuned,43.3,True,4,0.327,True,True,-0.426
+3 Cyprus test earthquakes,20251112_0000287_CQ.ASGA.mseed,regional model (app now),68.5,True,3,0.5,True,True,1.244
+3 Cyprus test earthquakes,20251112_0000287_CQ.ASGA.mseed,Cyprus fine-tuned,68.5,True,3,0.35,True,True,1.229
+3 Cyprus test earthquakes,20251112_0000287_GE.CSS.mseed,regional model (app now),73.8,True,3,0.203,True,True,0.399
+3 Cyprus test earthquakes,20251112_0000287_GE.CSS.mseed,Cyprus fine-tuned,73.8,True,3,0.213,True,True,0.399
+3 Cyprus test earthquakes,20251112_0000287_KO.HSY.mseed,regional model (app now),65.1,True,3,-0.02,True,True,0.68
+3 Cyprus test earthquakes,20251112_0000287_KO.HSY.mseed,Cyprus fine-tuned,65.1,True,3,-0.02,True,True,0.62
+3 Cyprus test earthquakes,20251112_0000287_KO.LFK.mseed,regional model (app now),99.6,True,3,-1.42,True,True,-1.685
+3 Cyprus test earthquakes,20251112_0000287_KO.LFK.mseed,Cyprus fine-tuned,99.6,True,3,-1.46,True,True,-1.8
+3 Cyprus test earthquakes,20251112_0000287_KO.MAGT.mseed,regional model (app now),125.5,False,0,,True,False,
+3 Cyprus test earthquakes,20251112_0000287_KO.MAGT.mseed,Cyprus fine-tuned,125.5,False,0,,True,False,
+3 Cyprus test earthquakes,20251112_0000287_CQ.MVOU.mseed,regional model (app now),101.6,True,3,0.15,True,True,1.385
+3 Cyprus test earthquakes,20251112_0000287_CQ.MVOU.mseed,Cyprus fine-tuned,101.6,True,3,0.185,True,True,1.215
+3 Cyprus test earthquakes,20251112_0000287_CQ.NATA.mseed,regional model (app now),18.7,True,4,-1.237,True,True,-1.307
+3 Cyprus test earthquakes,20251112_0000287_CQ.NATA.mseed,Cyprus fine-tuned,18.7,True,5,-1.237,True,True,-1.317
+3 Cyprus test earthquakes,20251112_0000287_CQ.TROD.mseed,regional model (app now),31.3,True,3,0.273,True,True,-0.092
+3 Cyprus test earthquakes,20251112_0000287_CQ.TROD.mseed,Cyprus fine-tuned,31.3,True,3,0.283,True,True,-0.162
+3 Cyprus test earthquakes,20251112_0000287_CQ.XYLS.mseed,regional model (app now),48.7,True,4,0.141,True,True,1.98
+3 Cyprus test earthquakes,20251112_0000287_CQ.XYLS.mseed,Cyprus fine-tuned,48.7,True,4,0.151,True,True,1.94
+3 Cyprus test earthquakes,20251112_0000307_CQ.AKMS.mseed,regional model (app now),32.9,True,2,0.026,True,True,-0.206
+3 Cyprus test earthquakes,20251112_0000307_CQ.AKMS.mseed,Cyprus fine-tuned,32.9,True,3,0.026,True,True,-0.386
+3 Cyprus test earthquakes,20251112_0000307_CQ.ALEF.mseed,regional model (app now),36.2,True,3,-0.009,True,True,-1.781
+3 Cyprus test earthquakes,20251112_0000307_CQ.ALEF.mseed,Cyprus fine-tuned,36.2,True,2,-0.009,True,True,-1.751
+3 Cyprus test earthquakes,20251112_0000307_CQ.APOL.mseed,regional model (app now),28.9,True,4,0.101,True,True,0.226
+3 Cyprus test earthquakes,20251112_0000307_CQ.APOL.mseed,Cyprus fine-tuned,28.9,True,4,0.111,True,True,0.226
+3 Cyprus test earthquakes,20251112_0000307_CQ.ASGA.mseed,regional model (app now),58.3,True,2,-0.196,True,True,1.324
+3 Cyprus test earthquakes,20251112_0000307_CQ.ASGA.mseed,Cyprus fine-tuned,58.3,True,2,-0.156,True,True,1.234
+3 Cyprus test earthquakes,20251112_0000307_CQ.ATHA.mseed,regional model (app now),79.4,True,2,-2.008,True,True,0.197
+3 Cyprus test earthquakes,20251112_0000307_CQ.ATHA.mseed,Cyprus fine-tuned,79.4,True,2,-1.928,True,True,0.057
+3 Cyprus test earthquakes,20251112_0000307_GE.CSS.mseed,regional model (app now),67.2,True,2,-0.178,True,True,0.292
+3 Cyprus test earthquakes,20251112_0000307_GE.CSS.mseed,Cyprus fine-tuned,67.2,True,2,-0.178,True,True,0.232
+3 Cyprus test earthquakes,20251112_0000307_KO.IKL.mseed,regional model (app now),183.9,True,2,-1.55,True,True,0.03
+3 Cyprus test earthquakes,20251112_0000307_KO.IKL.mseed,Cyprus fine-tuned,183.9,True,2,-1.58,True,True,0.0
+3 Cyprus test earthquakes,20251112_0000307_CQ.NATA.mseed,regional model (app now),6.9,True,5,0.034,True,True,1.195
+3 Cyprus test earthquakes,20251112_0000307_CQ.NATA.mseed,Cyprus fine-tuned,6.9,True,5,0.034,True,True,1.195
+3 Cyprus test earthquakes,20251112_0000307_CQ.TROD.mseed,regional model (app now),26.6,True,4,0.044,True,True,0.397
+3 Cyprus test earthquakes,20251112_0000307_CQ.TROD.mseed,Cyprus fine-tuned,26.6,True,3,0.034,True,True,0.317
+3 Cyprus test earthquakes,20251112_0000307_CQ.XYLS.mseed,regional model (app now),44.8,True,2,0.001,True,True,2.039
+3 Cyprus test earthquakes,20251112_0000307_CQ.XYLS.mseed,Cyprus fine-tuned,44.8,True,3,0.021,True,True,2.029
+3 Cyprus test earthquakes,20251113_0000117_CQ.AKMS.mseed,regional model (app now),33.0,True,1,-0.089,True,True,-0.616
+3 Cyprus test earthquakes,20251113_0000117_CQ.AKMS.mseed,Cyprus fine-tuned,33.0,True,1,-0.119,True,True,-0.651
+3 Cyprus test earthquakes,20251113_0000117_CQ.APOL.mseed,regional model (app now),31.3,True,2,0.021,True,True,0.434
+3 Cyprus test earthquakes,20251113_0000117_CQ.APOL.mseed,Cyprus fine-tuned,31.3,True,2,0.031,True,True,0.379
+3 Cyprus test earthquakes,20251113_0000117_CQ.ASGA.mseed,regional model (app now),64.2,True,1,1.002,True,True,0.06
+3 Cyprus test earthquakes,20251113_0000117_CQ.ASGA.mseed,Cyprus fine-tuned,64.2,True,1,1.012,True,True,0.06
+3 Cyprus test earthquakes,20251113_0000117_CQ.ATHA.mseed,regional model (app now),87.5,True,1,0.045,True,True,0.942
+3 Cyprus test earthquakes,20251113_0000117_CQ.ATHA.mseed,Cyprus fine-tuned,87.5,True,1,0.085,True,True,0.852
+3 Cyprus test earthquakes,20251113_0000117_GE.CSS.mseed,regional model (app now),74.6,True,1,-0.161,True,True,0.245
+3 Cyprus test earthquakes,20251113_0000117_GE.CSS.mseed,Cyprus fine-tuned,74.6,True,1,-0.151,True,True,0.015
+3 Cyprus test earthquakes,20251113_0000117_KO.LFK.mseed,regional model (app now),106.1,True,1,-0.02,True,True,0.77
+3 Cyprus test earthquakes,20251113_0000117_KO.LFK.mseed,Cyprus fine-tuned,106.1,True,1,0.02,True,True,0.655
+3 Cyprus test earthquakes,20251113_0000117_CQ.MVOU.mseed,regional model (app now),102.7,True,1,0.108,True,True,-0.088
+3 Cyprus test earthquakes,20251113_0000117_CQ.MVOU.mseed,Cyprus fine-tuned,102.7,True,1,0.628,True,True,-0.048
+3 Cyprus test earthquakes,20251113_0000117_CQ.NATA.mseed,regional model (app now),2.2,True,2,0.053,True,True,-0.236
+3 Cyprus test earthquakes,20251113_0000117_CQ.NATA.mseed,Cyprus fine-tuned,2.2,True,2,0.053,True,True,-0.246
+3 Cyprus test earthquakes,20251113_0000117_CQ.TROD.mseed,regional model (app now),34.8,True,2,-0.165,True,True,-0.358
+3 Cyprus test earthquakes,20251113_0000117_CQ.TROD.mseed,Cyprus fine-tuned,34.8,True,2,-0.125,True,True,-0.358
+3 Cyprus test earthquakes,20251113_0000117_CQ.XYLS.mseed,regional model (app now),52.9,True,1,0.401,True,True,0.183
+3 Cyprus test earthquakes,20251113_0000117_CQ.XYLS.mseed,Cyprus fine-tuned,52.9,True,1,0.401,True,True,-0.002
+3 Cyprus test earthquakes,20251113_0000221_CQ.AKMS.mseed,regional model (app now),35.7,True,2,-0.194,True,True,-0.509
+3 Cyprus test earthquakes,20251113_0000221_CQ.AKMS.mseed,Cyprus fine-tuned,35.7,True,2,-0.124,True,True,-0.549
+3 Cyprus test earthquakes,20251113_0000221_CQ.APOL.mseed,regional model (app now),27.1,True,2,0.109,True,True,0.757
+3 Cyprus test earthquakes,20251113_0000221_CQ.APOL.mseed,Cyprus fine-tuned,27.1,True,2,0.139,True,True,0.687
+3 Cyprus test earthquakes,20251113_0000221_CQ.ASGA.mseed,regional model (app now),59.3,True,2,1.092,True,True,1.461
+3 Cyprus test earthquakes,20251113_0000221_CQ.ASGA.mseed,Cyprus fine-tuned,59.3,True,2,1.197,True,True,1.431
+3 Cyprus test earthquakes,20251113_0000221_CQ.ATHA.mseed,regional model (app now),82.9,True,1,0.369,True,True,0.2
+3 Cyprus test earthquakes,20251113_0000221_CQ.ATHA.mseed,Cyprus fine-tuned,82.9,True,1,0.409,True,True,0.12
+3 Cyprus test earthquakes,20251113_0000221_GE.CSS.mseed,regional model (app now),69.7,True,1,-0.167,True,True,0.084
+3 Cyprus test earthquakes,20251113_0000221_GE.CSS.mseed,Cyprus fine-tuned,69.7,True,1,0.863,True,True,0.009
+3 Cyprus test earthquakes,20251113_0000221_CQ.DERY.mseed,regional model (app now),128.7,False,3,,True,False,
+3 Cyprus test earthquakes,20251113_0000221_CQ.DERY.mseed,Cyprus fine-tuned,128.7,False,3,,True,False,
+3 Cyprus test earthquakes,20251113_0000221_KO.HSY.mseed,regional model (app now),72.5,True,1,0.75,True,True,0.48
+3 Cyprus test earthquakes,20251113_0000221_KO.HSY.mseed,Cyprus fine-tuned,72.5,True,1,0.83,True,True,0.42
+3 Cyprus test earthquakes,20251113_0000221_KO.LEF.mseed,regional model (app now),42.8,True,2,-0.365,True,True,0.56
+3 Cyprus test earthquakes,20251113_0000221_KO.LEF.mseed,Cyprus fine-tuned,42.8,True,2,-0.31,True,True,0.49
+3 Cyprus test earthquakes,20251113_0000221_CQ.MVOU.mseed,regional model (app now),97.8,True,1,-0.001,True,True,0.523
+3 Cyprus test earthquakes,20251113_0000221_CQ.MVOU.mseed,Cyprus fine-tuned,97.8,True,1,-0.021,True,True,0.523
+3 Cyprus test earthquakes,20251113_0000221_CQ.NATA.mseed,regional model (app now),2.8,True,1,-0.116,True,True,0.751
+3 Cyprus test earthquakes,20251113_0000221_CQ.NATA.mseed,Cyprus fine-tuned,2.8,True,1,-0.066,True,True,0.831
+3 Cyprus test earthquakes,20251113_0000221_CQ.TROD.mseed,regional model (app now),30.5,True,2,-0.146,True,True,-0.044
+3 Cyprus test earthquakes,20251113_0000221_CQ.TROD.mseed,Cyprus fine-tuned,30.5,True,2,-0.056,True,True,-0.054
+3 Cyprus test earthquakes,20251113_0000221_CQ.XYLS.mseed,regional model (app now),48.5,True,2,0.913,True,True,-0.004
+3 Cyprus test earthquakes,20251113_0000221_CQ.XYLS.mseed,Cyprus fine-tuned,48.5,True,2,0.903,True,True,-0.034
+3 Cyprus test earthquakes,20251114_0000018_CQ.AKMS.mseed,regional model (app now),29.7,True,1,-0.015,True,True,0.152
+3 Cyprus test earthquakes,20251114_0000018_CQ.AKMS.mseed,Cyprus fine-tuned,29.7,True,1,0.025,True,True,0.117
+3 Cyprus test earthquakes,20251114_0000018_CQ.ALEF.mseed,regional model (app now),34.7,True,1,0.009,True,True,0.052
+3 Cyprus test earthquakes,20251114_0000018_CQ.ALEF.mseed,Cyprus fine-tuned,34.7,True,1,0.009,True,True,-0.488
+3 Cyprus test earthquakes,20251114_0000018_CQ.APOL.mseed,regional model (app now),32.1,True,1,0.167,True,True,0.152
+3 Cyprus test earthquakes,20251114_0000018_CQ.APOL.mseed,Cyprus fine-tuned,32.1,True,1,0.167,True,True,0.142
+3 Cyprus test earthquakes,20251114_0000018_CQ.ASGA.mseed,regional model (app now),61.4,True,1,-0.139,True,True,1.396
+3 Cyprus test earthquakes,20251114_0000018_CQ.ASGA.mseed,Cyprus fine-tuned,61.4,True,1,-0.049,True,True,1.396
+3 Cyprus test earthquakes,20251114_0000018_CQ.ATHA.mseed,regional model (app now),81.4,True,1,-0.056,True,True,0.709
+3 Cyprus test earthquakes,20251114_0000018_CQ.ATHA.mseed,Cyprus fine-tuned,81.4,True,1,-0.046,True,True,0.479
+3 Cyprus test earthquakes,20251114_0000018_GE.CSS.mseed,regional model (app now),69.8,True,1,0.455,True,True,-0.053
+3 Cyprus test earthquakes,20251114_0000018_GE.CSS.mseed,Cyprus fine-tuned,69.8,True,1,0.455,True,True,-0.053
+3 Cyprus test earthquakes,20251114_0000018_KO.LEF.mseed,regional model (app now),38.2,True,1,-0.06,True,True,0.5
+3 Cyprus test earthquakes,20251114_0000018_KO.LEF.mseed,Cyprus fine-tuned,38.2,True,1,-0.02,True,True,0.24
+3 Cyprus test earthquakes,20251114_0000018_KO.LFK.mseed,regional model (app now),99.6,True,1,-0.63,True,True,1.36
+3 Cyprus test earthquakes,20251114_0000018_KO.LFK.mseed,Cyprus fine-tuned,99.6,True,1,-0.56,True,True,0.49
+3 Cyprus test earthquakes,20251114_0000018_CQ.MVOU.mseed,regional model (app now),97.9,True,1,-0.203,True,True,-0.098
+3 Cyprus test earthquakes,20251114_0000018_CQ.MVOU.mseed,Cyprus fine-tuned,97.9,True,1,-0.163,True,True,-0.098
+3 Cyprus test earthquakes,20251114_0000018_CQ.NATA.mseed,regional model (app now),7.3,True,1,0.021,True,True,-0.231
+3 Cyprus test earthquakes,20251114_0000018_CQ.NATA.mseed,Cyprus fine-tuned,7.3,True,1,-0.009,True,True,-0.241
+3 Cyprus test earthquakes,20251114_0000018_CQ.TROD.mseed,regional model (app now),28.5,True,1,0.057,True,True,-0.894
+3 Cyprus test earthquakes,20251114_0000018_CQ.TROD.mseed,Cyprus fine-tuned,28.5,True,1,0.042,True,True,-0.834
+3 Cyprus test earthquakes,20251114_0000018_CQ.XYLS.mseed,regional model (app now),46.8,True,1,0.07,True,True,1.238
+3 Cyprus test earthquakes,20251114_0000018_CQ.XYLS.mseed,Cyprus fine-tuned,46.8,True,1,0.07,True,True,1.238
+3 Cyprus test earthquakes,20251122_0000098_CQ.AKMS.mseed,regional model (app now),30.6,True,1,0.008,True,True,0.07
+3 Cyprus test earthquakes,20251122_0000098_CQ.AKMS.mseed,Cyprus fine-tuned,30.6,True,1,0.033,True,True,-0.05
+3 Cyprus test earthquakes,20251122_0000098_CQ.ALEF.mseed,regional model (app now),40.8,True,1,-0.008,True,True,0.186
+3 Cyprus test earthquakes,20251122_0000098_CQ.ALEF.mseed,Cyprus fine-tuned,40.8,True,1,-0.008,True,True,0.386
+3 Cyprus test earthquakes,20251122_0000098_CQ.APOL.mseed,regional model (app now),33.5,True,1,0.777,True,True,0.918
+3 Cyprus test earthquakes,20251122_0000098_CQ.APOL.mseed,Cyprus fine-tuned,33.5,True,1,0.717,True,True,0.918
+3 Cyprus test earthquakes,20251122_0000098_GE.CSS.mseed,regional model (app now),75.7,True,1,-0.131,True,True,0.455
+3 Cyprus test earthquakes,20251122_0000098_GE.CSS.mseed,Cyprus fine-tuned,75.7,True,1,-0.131,True,True,-0.015
+3 Cyprus test earthquakes,20251122_0000098_KO.HSY.mseed,regional model (app now),75.9,False,0,,True,False,
+3 Cyprus test earthquakes,20251122_0000098_KO.HSY.mseed,Cyprus fine-tuned,75.9,False,0,,True,False,
+3 Cyprus test earthquakes,20251122_0000098_KO.LFK.mseed,regional model (app now),106.7,True,1,0.43,True,True,1.43
+3 Cyprus test earthquakes,20251122_0000098_KO.LFK.mseed,Cyprus fine-tuned,106.7,True,1,0.28,True,True,1.33
+3 Cyprus test earthquakes,20251122_0000098_CQ.NATA.mseed,regional model (app now),4.1,True,1,0.002,True,True,0.448
+3 Cyprus test earthquakes,20251122_0000098_CQ.NATA.mseed,Cyprus fine-tuned,4.1,True,1,0.002,True,True,0.418
+3 Cyprus test earthquakes,20251122_0000098_CQ.TROD.mseed,regional model (app now),35.3,True,1,-0.009,True,True,-4.348
+3 Cyprus test earthquakes,20251122_0000098_CQ.TROD.mseed,Cyprus fine-tuned,35.3,True,1,-0.009,True,True,0.102
+3 Cyprus test earthquakes,20251122_0000098_CQ.XYLS.mseed,regional model (app now),53.6,True,1,-0.16,True,True,0.157
+3 Cyprus test earthquakes,20251122_0000098_CQ.XYLS.mseed,Cyprus fine-tuned,53.6,True,1,-0.135,True,True,0.087
+3 Cyprus test earthquakes,20251212_0000339_KO.HSY.mseed,regional model (app now),78.3,True,1,0.08,True,True,0.32
+3 Cyprus test earthquakes,20251212_0000339_KO.HSY.mseed,Cyprus fine-tuned,78.3,True,1,0.08,True,True,0.19
+3 Cyprus test earthquakes,20251212_0000339_KO.LEF.mseed,regional model (app now),48.0,True,1,-0.87,True,True,-0.17
+3 Cyprus test earthquakes,20251212_0000339_KO.LEF.mseed,Cyprus fine-tuned,48.0,True,1,-0.85,True,True,-0.45
+3 Cyprus test earthquakes,20251216_0000108_CQ.AKMS.mseed,regional model (app now),68.5,True,1,-0.068,True,True,2.334
+3 Cyprus test earthquakes,20251216_0000108_CQ.AKMS.mseed,Cyprus fine-tuned,68.5,True,1,-0.113,True,True,2.214
+3 Cyprus test earthquakes,20251216_0000108_CQ.ALEF.mseed,regional model (app now),44.4,True,1,0.015,True,True,0.646
+3 Cyprus test earthquakes,20251216_0000108_CQ.ALEF.mseed,Cyprus fine-tuned,44.4,True,1,0.015,True,True,0.646
+3 Cyprus test earthquakes,20251216_0000108_CQ.APOL.mseed,regional model (app now),51.0,False,0,,True,False,
+3 Cyprus test earthquakes,20251216_0000108_CQ.APOL.mseed,Cyprus fine-tuned,51.0,False,0,,True,False,
+3 Cyprus test earthquakes,20251216_0000108_CQ.ASGA.mseed,regional model (app now),37.4,True,1,-0.087,True,True,0.092
+3 Cyprus test earthquakes,20251216_0000108_CQ.ASGA.mseed,Cyprus fine-tuned,37.4,True,1,-0.087,True,True,-0.348
+3 Cyprus test earthquakes,20251216_0000108_CQ.ATHA.mseed,regional model (app now),29.2,True,1,0.002,True,True,0.149
+3 Cyprus test earthquakes,20251216_0000108_CQ.ATHA.mseed,Cyprus fine-tuned,29.2,True,1,-0.028,True,True,0.139
+3 Cyprus test earthquakes,20251216_0000108_GE.CSS.mseed,regional model (app now),27.2,True,2,-0.091,True,True,-0.063
+3 Cyprus test earthquakes,20251216_0000108_GE.CSS.mseed,Cyprus fine-tuned,27.2,True,2,-0.091,True,True,-0.063
+3 Cyprus test earthquakes,20251216_0000108_KO.HSY.mseed,regional model (app now),22.0,True,3,0.14,True,True,0.1
+3 Cyprus test earthquakes,20251216_0000108_KO.HSY.mseed,Cyprus fine-tuned,22.0,True,3,0.15,True,True,0.1
+3 Cyprus test earthquakes,20251216_0000108_KO.LEF.mseed,regional model (app now),21.7,True,3,0.2,True,True,0.3
+3 Cyprus test earthquakes,20251216_0000108_KO.LEF.mseed,Cyprus fine-tuned,21.7,True,2,0.2,True,True,0.29
+3 Cyprus test earthquakes,20251216_0000108_KO.LFK.mseed,regional model (app now),46.3,True,1,-0.1,True,True,1.75
+3 Cyprus test earthquakes,20251216_0000108_KO.LFK.mseed,Cyprus fine-tuned,46.3,True,1,-0.11,True,True,1.06
+3 Cyprus test earthquakes,20251216_0000108_CQ.MVOU.mseed,regional model (app now),51.0,True,1,-0.012,True,True,0.869
+3 Cyprus test earthquakes,20251216_0000108_CQ.MVOU.mseed,Cyprus fine-tuned,51.0,True,1,-0.017,True,True,0.759
+3 Cyprus test earthquakes,20251216_0000108_CQ.TROD.mseed,regional model (app now),25.5,True,2,-0.014,True,True,-3.285
+3 Cyprus test earthquakes,20251216_0000108_CQ.TROD.mseed,Cyprus fine-tuned,25.5,True,3,-0.004,True,True,0.305
+3 Cyprus test earthquakes,20251229_0000231_CQ.AKMS.mseed,regional model (app now),65.2,True,2,0.076,True,True,1.383
+3 Cyprus test earthquakes,20251229_0000231_CQ.AKMS.mseed,Cyprus fine-tuned,65.2,True,1,0.076,True,True,1.353
+3 Cyprus test earthquakes,20251229_0000231_CQ.ALEF.mseed,regional model (app now),58.2,True,1,0.086,True,True,1.451
+3 Cyprus test earthquakes,20251229_0000231_CQ.ALEF.mseed,Cyprus fine-tuned,58.2,True,1,0.126,True,True,1.176
+3 Cyprus test earthquakes,20251229_0000231_CQ.APOL.mseed,regional model (app now),9.3,True,1,-0.024,True,True,0.111
+3 Cyprus test earthquakes,20251229_0000231_CQ.APOL.mseed,Cyprus fine-tuned,9.3,True,1,-0.024,True,True,0.081
+3 Cyprus test earthquakes,20251229_0000231_CQ.ASGA.mseed,regional model (app now),28.5,True,1,-0.048,True,True,-0.34
+3 Cyprus test earthquakes,20251229_0000231_CQ.ASGA.mseed,Cyprus fine-tuned,28.5,True,1,-0.048,True,True,-0.44
+3 Cyprus test earthquakes,20251229_0000231_CQ.ATHA.mseed,regional model (app now),62.4,True,1,-0.664,True,True,-0.416
+3 Cyprus test earthquakes,20251229_0000231_CQ.ATHA.mseed,Cyprus fine-tuned,62.4,True,1,-0.594,True,True,-0.456
+3 Cyprus test earthquakes,20251229_0000231_GE.CSS.mseed,regional model (app now),44.3,True,1,-0.18,True,True,-0.306
+3 Cyprus test earthquakes,20251229_0000231_GE.CSS.mseed,Cyprus fine-tuned,44.3,True,1,0.26,True,True,-0.346
+3 Cyprus test earthquakes,20251229_0000231_CQ.MVOU.mseed,regional model (app now),70.8,True,1,-0.054,True,True,-0.437
+3 Cyprus test earthquakes,20251229_0000231_CQ.MVOU.mseed,Cyprus fine-tuned,70.8,True,1,-0.054,True,True,-0.837
+3 Cyprus test earthquakes,20251229_0000231_CQ.NATA.mseed,regional model (app now),35.3,True,1,0.078,True,True,-1.444
+3 Cyprus test earthquakes,20251229_0000231_CQ.NATA.mseed,Cyprus fine-tuned,35.3,True,1,0.108,True,True,0.106
+3 Cyprus test earthquakes,20251229_0000231_CQ.PARA.mseed,regional model (app now),104.5,True,1,-0.025,True,True,-0.275
+3 Cyprus test earthquakes,20251229_0000231_CQ.PARA.mseed,Cyprus fine-tuned,104.5,True,1,-0.105,True,True,-0.305
+3 Cyprus test earthquakes,20251229_0000231_CQ.TROD.mseed,regional model (app now),26.6,True,1,-0.019,True,True,-0.218
+3 Cyprus test earthquakes,20251229_0000231_CQ.TROD.mseed,Cyprus fine-tuned,26.6,True,1,0.011,True,True,0.092
+3 Cyprus test earthquakes,20251229_0000231_CQ.XYLS.mseed,regional model (app now),34.2,True,1,-0.032,True,True,2.69
+3 Cyprus test earthquakes,20251229_0000231_CQ.XYLS.mseed,Cyprus fine-tuned,34.2,True,1,-0.032,True,True,2.35
+3 Cyprus test earthquakes,20260418_0000135_GE.CSS.mseed,regional model (app now),52.3,True,2,-0.031,True,True,2.358
+3 Cyprus test earthquakes,20260418_0000135_GE.CSS.mseed,Cyprus fine-tuned,52.3,True,2,-0.021,True,False,
+3 Cyprus test earthquakes,20260508_0000239_KO.LFK.mseed,regional model (app now),121.5,True,1,-0.32,True,True,-1.27
+3 Cyprus test earthquakes,20260508_0000239_KO.LFK.mseed,Cyprus fine-tuned,121.5,True,1,-0.24,True,True,-1.3
+3 Cyprus test earthquakes,20260508_0000239_KO.MAGT.mseed,regional model (app now),143.4,True,1,0.02,True,True,1.73
+3 Cyprus test earthquakes,20260508_0000239_KO.MAGT.mseed,Cyprus fine-tuned,143.4,True,1,0.02,True,True,0.32
+3 Cyprus test earthquakes,20260608_0000026_GE.CSS.mseed,regional model (app now),28.6,True,1,-0.163,True,True,0.268
+3 Cyprus test earthquakes,20260608_0000026_GE.CSS.mseed,Cyprus fine-tuned,28.6,True,1,-0.133,True,True,0.128
+3 Cyprus test earthquakes,20260608_0000026_KO.EREN.mseed,regional model (app now),92.6,True,1,-0.305,True,True,1.7
+3 Cyprus test earthquakes,20260608_0000026_KO.EREN.mseed,Cyprus fine-tuned,92.6,True,1,-0.22,True,True,1.395
+3 Cyprus test earthquakes,20260929_0000334_GE.CSS.mseed,regional model (app now),58.7,True,1,-0.036999,True,True,-1.547999
+3 Cyprus test earthquakes,20260929_0000334_GE.CSS.mseed,Cyprus fine-tuned,58.7,True,1,-0.036999,True,True,-1.587999
+"1 raw test Oct 2026, quiet recordings",noise_20261017T122257_KO.HDMB.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T122257_KO.HDMB.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261019T003749_GE.CSS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261019T003749_GE.CSS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T224617_KO.MAGT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T224617_KO.MAGT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261011T120209_KO.LFK.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261011T120209_KO.LFK.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261002T121625_KO.MERS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261002T121625_KO.MERS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261015T230213_KO.MERS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261015T230213_KO.MERS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261009T093043_GE.CSS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261009T093043_GE.CSS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261012T011700_KO.KOZT.mseed,regional model (app now),,,2,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261012T011700_KO.KOZT.mseed,Cyprus fine-tuned,,,1,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T041437_KO.CEYT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T041437_KO.CEYT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261018T151917_KO.IKL.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261018T151917_KO.IKL.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261012T025341_KO.TAHT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261012T025341_KO.TAHT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T204315_KO.HDMB.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T204315_KO.HDMB.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261011T082835_KO.EREN.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261011T082835_KO.EREN.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261008T093255_KO.MERS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261008T093255_KO.MERS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261020T012535_KO.MERS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261020T012535_KO.MERS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T035545_KO.KARA.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T035545_KO.KARA.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261019T151711_KO.MAGT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261019T151711_KO.MAGT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T164853_KO.LFK.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T164853_KO.LFK.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261019T114554_KO.KRMN.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261019T114554_KO.KRMN.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261012T034613_KO.MERS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261012T034613_KO.MERS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T004622_KO.LEF.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T004622_KO.LEF.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261011T081346_KO.TAHT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261011T081346_KO.TAHT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261010T161225_KO.HDMB.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261010T161225_KO.HDMB.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261006T125815_KO.MERS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261006T125815_KO.MERS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T161355_KO.CEYT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T161355_KO.CEYT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261014T043658_KO.KRMN.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261014T043658_KO.KRMN.mseed,Cyprus fine-tuned,,,1,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T173540_KO.MAGT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T173540_KO.MAGT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261010T145922_KO.KARA.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261010T145922_KO.KARA.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261018T023516_KO.MERS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261018T023516_KO.MERS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261015T221505_KO.LEF.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261015T221505_KO.LEF.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261003T190428_KO.IKL.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261003T190428_KO.IKL.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T134244_KO.KOZT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T134244_KO.KOZT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T232844_KO.HSY.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261017T232844_KO.HSY.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261007T104430_GE.CSS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261007T104430_GE.CSS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T090215_GE.CSS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T090215_GE.CSS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261008T055419_KO.MAGT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261008T055419_KO.MAGT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261021T065352_KO.LEF.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261021T065352_KO.LEF.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261018T230828_KO.KOZT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261018T230828_KO.KOZT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T092218_KO.LFK.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T092218_KO.LFK.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261010T202039_GE.CSS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261010T202039_GE.CSS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261004T100850_KO.LFK.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261004T100850_KO.LFK.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261005T005753_GE.CSS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261005T005753_GE.CSS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T215011_KO.TAHT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T215011_KO.TAHT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261009T050936_KO.LEF.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261009T050936_KO.LEF.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261014T235231_KO.HSY.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261014T235231_KO.HSY.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261023T165035_KO.CEYT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261023T165035_KO.CEYT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261012T123656_KO.LFK.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261012T123656_KO.LFK.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261023T050331_KO.KOZT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261023T050331_KO.KOZT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261014T125809_KO.KRMN.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261014T125809_KO.KRMN.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T052234_KO.KOZT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T052234_KO.KOZT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261003T134251_KO.LFK.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261003T134251_KO.LFK.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261007T155110_KO.LFK.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261007T155110_KO.LFK.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261019T045352_KO.IKL.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261019T045352_KO.IKL.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261020T153903_GE.CSS.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261020T153903_GE.CSS.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261020T032431_KO.TAHT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261020T032431_KO.TAHT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261007T212126_KO.IKL.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261007T212126_KO.IKL.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261011T071830_KO.TAHT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261011T071830_KO.TAHT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261018T173026_KO.TAHT.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261018T173026_KO.TAHT.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T021929_KO.HDMB.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261022T021929_KO.HDMB.mseed,Cyprus fine-tuned,,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T160513_KO.KARA.mseed,regional model (app now),,,0,,,,
+"1 raw test Oct 2026, quiet recordings",noise_20261016T160513_KO.KARA.mseed,Cyprus fine-tuned,,,0,,,,

@@ -1,0 +1,15 @@
+Measure,Value
+Period (new to the project),2026-10-01 to 2026-10-27
+"Earthquakes (EMSC, Cyprus region, M >= 2.0)","17 in the catalogue, 17 with analyst picks and recordings"
+"Earthquake recordings (whole 4 min, raw)",108
+"Noise recordings (whole 4 min, raw)",60
+Recall: earthquakes found (P within 3 s of the analyst),0.843 (91 of 108)
+Precision,0.989
+F1,0.910
+False alarms on noise recordings,1 of 60
+Accuracy (earthquake and noise recordings),0.893
+P error: median |model - analyst|,0.38 s
+P within 0.5 s of the analyst (found earthquakes),0.549
+S given by the model and the analyst,34
+S error: median |model - analyst|,0.94 s
+S within 1 s of the analyst,0.529

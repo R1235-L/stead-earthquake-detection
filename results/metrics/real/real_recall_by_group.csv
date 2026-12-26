@@ -1,0 +1,113 @@
+group,bin,scenario,model,recall,n
+snr_db,"(-50, 0]",standard,Model 1: Random Forest,0.10810810810810811,74.0
+snr_db,"(0, 5]",standard,Model 1: Random Forest,0.23857868020304568,197.0
+snr_db,"(5, 10]",standard,Model 1: Random Forest,0.5793650793650794,126.0
+snr_db,"(10, 20]",standard,Model 1: Random Forest,0.8858447488584474,219.0
+snr_db,"(20, 100]",standard,Model 1: Random Forest,0.9657320872274143,321.0
+snr_db,"(-50, 0]",standard,Model 2: CNN 1D,0.06756756756756757,74.0
+snr_db,"(0, 5]",standard,Model 2: CNN 1D,0.17766497461928935,197.0
+snr_db,"(5, 10]",standard,Model 2: CNN 1D,0.5317460317460317,126.0
+snr_db,"(10, 20]",standard,Model 2: CNN 1D,0.9269406392694064,219.0
+snr_db,"(20, 100]",standard,Model 2: CNN 1D,1.0,321.0
+snr_db,"(-50, 0]",standard,Model 3: CNN + BiLSTM,0.10810810810810811,74.0
+snr_db,"(0, 5]",standard,Model 3: CNN + BiLSTM,0.3147208121827411,197.0
+snr_db,"(5, 10]",standard,Model 3: CNN + BiLSTM,0.8095238095238095,126.0
+snr_db,"(10, 20]",standard,Model 3: CNN + BiLSTM,0.9817351598173516,219.0
+snr_db,"(20, 100]",standard,Model 3: CNN + BiLSTM,0.9968847352024922,321.0
+snr_db,"(-50, 0]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.16216216216216217,74.0
+snr_db,"(0, 5]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.38071065989847713,197.0
+snr_db,"(5, 10]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9047619047619048,126.0
+snr_db,"(10, 20]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9954337899543378,219.0
+snr_db,"(20, 100]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9968847352024922,321.0
+snr_db,"(-50, 0]",shifted,Model 1: Random Forest,0.2191780821917808,73.0
+snr_db,"(0, 5]",shifted,Model 1: Random Forest,0.375,200.0
+snr_db,"(5, 10]",shifted,Model 1: Random Forest,0.776,125.0
+snr_db,"(10, 20]",shifted,Model 1: Random Forest,0.9638009049773756,221.0
+snr_db,"(20, 100]",shifted,Model 1: Random Forest,0.9905660377358491,318.0
+snr_db,"(-50, 0]",shifted,Model 2: CNN 1D,0.0684931506849315,73.0
+snr_db,"(0, 5]",shifted,Model 2: CNN 1D,0.1,200.0
+snr_db,"(5, 10]",shifted,Model 2: CNN 1D,0.336,125.0
+snr_db,"(10, 20]",shifted,Model 2: CNN 1D,0.7104072398190046,221.0
+snr_db,"(20, 100]",shifted,Model 2: CNN 1D,0.9591194968553459,318.0
+snr_db,"(-50, 0]",shifted,Model 3: CNN + BiLSTM,0.0,73.0
+snr_db,"(0, 5]",shifted,Model 3: CNN + BiLSTM,0.015,200.0
+snr_db,"(5, 10]",shifted,Model 3: CNN + BiLSTM,0.024,125.0
+snr_db,"(10, 20]",shifted,Model 3: CNN + BiLSTM,0.01809954751131222,221.0
+snr_db,"(20, 100]",shifted,Model 3: CNN + BiLSTM,0.48427672955974843,318.0
+snr_db,"(-50, 0]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.136986301369863,73.0
+snr_db,"(0, 5]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.315,200.0
+snr_db,"(5, 10]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.768,125.0
+snr_db,"(10, 20]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9819004524886877,221.0
+snr_db,"(20, 100]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9968553459119497,318.0
+magnitude,"(2.4, 2.75]",standard,Model 1: Random Forest,0.5267175572519084,393.0
+magnitude,"(2.75, 3.0]",standard,Model 1: Random Forest,0.6074766355140186,214.0
+magnitude,"(3.0, 3.5]",standard,Model 1: Random Forest,0.8435754189944135,179.0
+magnitude,"(3.5, 4.0]",standard,Model 1: Random Forest,0.9397590361445783,83.0
+magnitude,"(4.0, 6.0]",standard,Model 1: Random Forest,0.9705882352941176,68.0
+magnitude,"(2.4, 2.75]",standard,Model 2: CNN 1D,0.49872773536895676,393.0
+magnitude,"(2.75, 3.0]",standard,Model 2: CNN 1D,0.6448598130841121,214.0
+magnitude,"(3.0, 3.5]",standard,Model 2: CNN 1D,0.8715083798882681,179.0
+magnitude,"(3.5, 4.0]",standard,Model 2: CNN 1D,0.9156626506024096,83.0
+magnitude,"(4.0, 6.0]",standard,Model 2: CNN 1D,0.9558823529411765,68.0
+magnitude,"(2.4, 2.75]",standard,Model 3: CNN + BiLSTM,0.6030534351145038,393.0
+magnitude,"(2.75, 3.0]",standard,Model 3: CNN + BiLSTM,0.7336448598130841,214.0
+magnitude,"(3.0, 3.5]",standard,Model 3: CNN + BiLSTM,0.9329608938547486,179.0
+magnitude,"(3.5, 4.0]",standard,Model 3: CNN + BiLSTM,0.9879518072289156,83.0
+magnitude,"(4.0, 6.0]",standard,Model 3: CNN + BiLSTM,0.9411764705882353,68.0
+magnitude,"(2.4, 2.75]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.648854961832061,393.0
+magnitude,"(2.75, 3.0]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.7757009345794392,214.0
+magnitude,"(3.0, 3.5]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9497206703910615,179.0
+magnitude,"(3.5, 4.0]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",1.0,83.0
+magnitude,"(4.0, 6.0]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9558823529411765,68.0
+magnitude,"(2.4, 2.75]",shifted,Model 1: Random Forest,0.6116751269035533,394.0
+magnitude,"(2.75, 3.0]",shifted,Model 1: Random Forest,0.7746478873239436,213.0
+magnitude,"(3.0, 3.5]",shifted,Model 1: Random Forest,0.9217877094972067,179.0
+magnitude,"(3.5, 4.0]",shifted,Model 1: Random Forest,0.9518072289156626,83.0
+magnitude,"(4.0, 6.0]",shifted,Model 1: Random Forest,0.9705882352941176,68.0
+magnitude,"(2.4, 2.75]",shifted,Model 2: CNN 1D,0.41878172588832485,394.0
+magnitude,"(2.75, 3.0]",shifted,Model 2: CNN 1D,0.48826291079812206,213.0
+magnitude,"(3.0, 3.5]",shifted,Model 2: CNN 1D,0.7150837988826816,179.0
+magnitude,"(3.5, 4.0]",shifted,Model 2: CNN 1D,0.8433734939759037,83.0
+magnitude,"(4.0, 6.0]",shifted,Model 2: CNN 1D,0.9117647058823529,68.0
+magnitude,"(2.4, 2.75]",shifted,Model 3: CNN + BiLSTM,0.050761421319796954,394.0
+magnitude,"(2.75, 3.0]",shifted,Model 3: CNN + BiLSTM,0.09859154929577464,213.0
+magnitude,"(3.0, 3.5]",shifted,Model 3: CNN + BiLSTM,0.26256983240223464,179.0
+magnitude,"(3.5, 4.0]",shifted,Model 3: CNN + BiLSTM,0.3855421686746988,83.0
+magnitude,"(4.0, 6.0]",shifted,Model 3: CNN + BiLSTM,0.6470588235294118,68.0
+magnitude,"(2.4, 2.75]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.6065989847715736,394.0
+magnitude,"(2.75, 3.0]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.7370892018779343,213.0
+magnitude,"(3.0, 3.5]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9273743016759777,179.0
+magnitude,"(3.5, 4.0]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9397590361445783,83.0
+magnitude,"(4.0, 6.0]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9264705882352942,68.0
+distance_km,"(0, 50]",standard,Model 1: Random Forest,1.0,93.0
+distance_km,"(50, 100]",standard,Model 1: Random Forest,0.8986784140969163,227.0
+distance_km,"(100, 150]",standard,Model 1: Random Forest,0.6690647482014388,278.0
+distance_km,"(150, 200]",standard,Model 1: Random Forest,0.43952802359882004,339.0
+distance_km,"(0, 50]",standard,Model 2: CNN 1D,1.0,93.0
+distance_km,"(50, 100]",standard,Model 2: CNN 1D,0.8237885462555066,227.0
+distance_km,"(100, 150]",standard,Model 2: CNN 1D,0.6762589928057554,278.0
+distance_km,"(150, 200]",standard,Model 2: CNN 1D,0.4808259587020649,339.0
+distance_km,"(0, 50]",standard,Model 3: CNN + BiLSTM,1.0,93.0
+distance_km,"(50, 100]",standard,Model 3: CNN + BiLSTM,0.9074889867841409,227.0
+distance_km,"(100, 150]",standard,Model 3: CNN + BiLSTM,0.7482014388489209,278.0
+distance_km,"(150, 200]",standard,Model 3: CNN + BiLSTM,0.5899705014749262,339.0
+distance_km,"(0, 50]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",1.0,93.0
+distance_km,"(50, 100]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.947136563876652,227.0
+distance_km,"(100, 150]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.7841726618705036,278.0
+distance_km,"(150, 200]",standard,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.6283185840707964,339.0
+distance_km,"(0, 50]",shifted,Model 1: Random Forest,1.0,92.0
+distance_km,"(50, 100]",shifted,Model 1: Random Forest,0.9559471365638766,227.0
+distance_km,"(100, 150]",shifted,Model 1: Random Forest,0.762589928057554,278.0
+distance_km,"(150, 200]",shifted,Model 1: Random Forest,0.5735294117647058,340.0
+distance_km,"(0, 50]",shifted,Model 2: CNN 1D,1.0,92.0
+distance_km,"(50, 100]",shifted,Model 2: CNN 1D,0.7797356828193832,227.0
+distance_km,"(100, 150]",shifted,Model 2: CNN 1D,0.5539568345323741,278.0
+distance_km,"(150, 200]",shifted,Model 2: CNN 1D,0.31176470588235294,340.0
+distance_km,"(0, 50]",shifted,Model 3: CNN + BiLSTM,0.4782608695652174,92.0
+distance_km,"(50, 100]",shifted,Model 3: CNN + BiLSTM,0.24669603524229075,227.0
+distance_km,"(100, 150]",shifted,Model 3: CNN + BiLSTM,0.14388489208633093,278.0
+distance_km,"(150, 200]",shifted,Model 3: CNN + BiLSTM,0.07058823529411765,340.0
+distance_km,"(0, 50]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",1.0,92.0
+distance_km,"(50, 100]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.9251101321585903,227.0
+distance_km,"(100, 150]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.7553956834532374,278.0
+distance_km,"(150, 200]",shifted,"Model 3 v2: CNN + BiLSTM, realistic shifts",0.5617647058823529,340.0

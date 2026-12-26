@@ -1,0 +1,14 @@
+# Tested with Python 3.11.9 and the versions below (CPU). Training ran on Kaggle GPUs with the same code.
+numpy>=2.4
+pandas>=3.0
+scipy>=1.17
+scikit-learn>=1.9
+torch>=2.14
+h5py>=3.14
+obspy>=1.5
+flask>=3.1
+plotly>=7.1
+matplotlib>=3.11
+joblib>=1.6
+openpyxl>=3.1
+requests>=2.31
